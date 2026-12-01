@@ -3,7 +3,7 @@ I. Allgemeine Geschäfts- und Buchungsbedingungen
 
 _Die_ [_Beförderungsbedingungen_](https://www.flixbus.de/abb) _können auf der entsprechenden Seite aufgerufen werden._
 
-Stand: 22.04.2025
+Stand: 01.12.2026
 
 ### 1 Geltungsbereich
 
@@ -128,7 +128,7 @@ Storno-Gutscheine, die vor dem 09.11.2019 erstellt wurden unterliegen der gesetz
 
 ### 6 Servicegebühr
 
-Für jede Buchung wird eine Servicegebühr von 0,99 EUR (oder den entsprechenden Betrag in der jeweiligen Landeswährung) erhoben. Die Gebühr wird pro Buchung erhoben und gilt für die Nutzung der Buchungswebsite oder der App sowie für andere kundenorientierte Tools, wie z. B. „Meine Buchung verwalten / Selbstbedienungstool zum Ändern von Reisen, Hinzufügen von Gepäck“.
+Für jede Buchung wird eine Servicegebühr von 1,39 EUR (oder den entsprechenden Betrag in der jeweiligen Landeswährung) erhoben. Die Gebühr wird pro Buchung erhoben und gilt für die Nutzung der Buchungswebsite oder der App sowie für andere kundenorientierte Tools, wie z. B. „Meine Buchung verwalten / Selbstbedienungstool zum Ändern von Reisen, Hinzufügen von Gepäck“.
 
 Im Falle einer Stornierung von Seiten des Fahrgastes wird die Servicegebühr nicht zurückerstattet. Bei telefonischen Buchungen (über den Kundendienst) oder in einer unserer Agenturen und offiziellen Offline-Ticketverkaufsstellen können zusätzliche Gebühren anfallen.
 
@@ -155,7 +155,7 @@ II Abweichende Länderbestimmungen
 *   **zu 4.4.1, 4.4.2, 5.6:** Diese Bestimmungen finden keine Anwendung für Verbindungen, die von der FlixBus Polska sp. z.o.o. durchgeführt werden.
 *   **zu 5.1**: Der Beförderungsvertrag kann nur durch eine Stornierung der Reise oder den Kauf eines neuen Tickets geändert werden. Eine Stornierung kann nicht durch die Nichtbenutzung des Tickets und anschließender Erstattung für Verbindungen erfolgen, die von der FlixBus Polska sp. z o.o. oder einem anderen Beförderer mit eingetragenem Firmensitz in Polen durchgeführt werden.
 *   **zu 5.3**: Fahrgäste in Polen können zwischen einem Gutschein und einer Rückerstattung wählen. Die Rückerstattung wird über die ursprüngliche Zahlungsmethode ausgezahlt.
-*   **zu 6:** Für Zahlungen in polnischen Zloty beträgt die Servicegebühr 3,99 PLN.
+*   **zu 6:** Für Zahlungen in polnischen Zloty beträgt die Servicegebühr 5,69 PLN.
 
 **3. Tschechische Republik**
 

@@ -97,11 +97,6 @@ Die DB Vertrieb GmbH ist Verantwortliche für das Forderungsmanagement im Person
 *   **Bei Bezahlung mit Bonvoyo ist das:**  
     PAYONE GmbH, Lyoner Straße 9, 60528 Frankfurt am Main. Wie PAYONE Ihre Daten verarbeitet, finden Sie im [Datenschutzhinweis von PAYONE](https://www.payone.com/DE-de/dsgvo).  
     Die Erfassung der Daten für die Zahlung oder für die Hinterlegung im eigenen Kundenkonto sowie etwaige Sicherheitsmaßnahmen wie 3D-Secure und starke Kundenauthentifizierung erfolgen unmittelbar beim Zahlungsdienstleister. Wir erhalten keinen Zugang zu Ihren vollständigen Kunden- und Kontendaten. 
-*   **Anmeldung zum SEPA-Lastschriftverfahren:**   
-    Bei der Anmeldung zum SEPA Lastschriftverfahren erteilen Sie ein SEPA-Mandat, auf dessen Basis die Zahlungen von Ihrem Bankkonto mittels SEPA-Lastschrift eingezogen werden, wenn Sie dieses Zahlungsmittel auswählen. Die Speicherung erfolgt in einem hierfür erforderlichen Kundenkonto.
-*   **Online-Freischaltung des SEPA-Lastschriftverfahrens:**   
-    Für die sichere Zahlung mit dem SEPA-Lastschriftverfahren stellen wir Ihnen Methoden zur Online-Überprüfung des Kontozugriffs per OpenBanking über die Tink Germany GmbH (Gottfried-Keller-Straße 33, 81245 München) oder Verimi GmbH (Oranienstraße 91, 10969 Berlin) oder zur Online-Identitätsprüfung über die Verimi GmbH bereit. In Abhängigkeit davon, welche Prüfmethode Sie auswählen, werden Ihre personenbezogenen Daten (die angegebene Bankverbindung, Name und Email-Adresse) unter Ihrer Anleitung an den Dienstleister übermittelt. Im sich automatisch öffnenden Dialog des Dienstleisters werden Sie durch die ausgewählte Funktion geführt und über jeden einzelnen Schritt der Datenverarbeitung informiert. Sobald Sie die Prüfung erfolgreich durchgeführt haben, können Sie mit dem Lastschriftverfahren bezahlen. Beide Dienstleister sind selbständig als Verantwortliche tätig. Die Verimi GmbH wird Ihnen die Nutzung Ihres Verimi Kundenkontos, falls vorhanden, oder die Anlage eines neuen Verimi Kundenkontos anbieten, dass Ihnen später auch bei anderen Identitätsprüfungsverfahren behilflich ist. Die Tink Germany GmbH und Verimi GmbH sind zugelassene Kontoinformationsdienste, die auch für Banken tätig sind, und verarbeiten Ihre Daten nur für die wenigen Minuten der Kontozugriffsprüfung.   
-    Weitere Informationen erhalten Sie auch im Datenschutzhinweis im Dialogfenster des jeweiligen Anbieters. 
 
 Für Zwecke der Betrugsprävention wird mithilfe eines Auftragsverarbeiters ein Fingerprint Ihres Gerätes oder Browsers zusammen mit den Zahlungsdaten verarbeitet. Dies dient Ihrem und unserem Schutz, um der missbräuchlichen Verwendung Ihres Zahlungsmittels zur Zahlung bei [bahn.de](http://bahn.de/) vorbeugen zu können. Rechtsgrundlage hierfür ist Art. 6 Abs. 1 lit. f) DSGVO.
 
@@ -132,11 +127,11 @@ Für den Erwerb und die Nutzung vertragsgebundener Angebote und Abonnements ist 
 **Kontaktformular**   
 Wenn Sie uns ein Anliegen über das Kontaktformular unter "Hilfe & Kontakt" melden, werden Ihre Daten zur Bearbeitung der Anfrage und für den Fall von Anschlussfragen auf Grundlage von Art. 6 Abs. 1 lit. b) DSGVO durch uns verarbeitet. 
 
-**Sicherheitsmaßnahmen**  
-Für die Sicherheit und Verfügbarkeit unserer IT-Systeme haben wir Schutzmaßnahmen implementiert. Zu ihnen gehören Web Application Firewall, Ratelimiting und DOS-Schutz auf Basis von Technologien der Dienstleister Akamai Technologies GmbH (Parkring 22, 85748 Garching) und F5 Inc. (Lehrer-Wirth-Straße 2, 81829 München). Alle Anfragen an unsere Systeme werden dahingehend geprüft, ob sie definierten technischen Regeln genügen. Abweichende Anfragen können wir blockieren oder für die weitere Analyse inklusive IP-Adresse zwischenspeichern. Wir nutzen Dienste des Anbieters Akamai Technologies GmbH auch, um automatisierten und missbräuchlichen Zugriffsversuchen zu erkennen und zu unterbinden. Durch maschinelles Lernen und Prüfen der Verbindungsparameter können Bots erkannt und abgewehrt werden, damit unsere Webseite menschlichen Besucherinnen und Besuchern uneingeschränkt zur Verfügung steht. Rechtsgrundlage für den Einsatz der Technologie ist § 25 Abs. 2 Nr. 2 TDDDG in Verbindung mit Art. 6 Abs. 1 lit. f) DSGVO. Das berechtigte Interesse besteht im Schutz der Daten der betroffenen Personen und der Infrastruktur vor automatisierten und missbräuchlichen Zugriffsversuchen.
-
 **Komfortfunktionen**  
 Wir nutzen den Gerätespeicher moderner Browser dazu, Ihnen die Historie der zuletzt in den Eingabefeldern "von" und "nach" benutzten Ortsangaben für nachfolgende Reisesuchen bereitzuhalten. Alle Angaben sind nur im einzelnen Gerät gespeichert und können an dieser Stelle auch wieder gelöscht werden.
+
+**Chatbot DB Kiana (Beta)**  
+Wenn Sie an der Beta-Version des Chatbots DB Kiana teilnehmen möchten, melden Sie sich bitte mit Ihrem privaten DB Kundenkonto an. Über die bereitstehenden Funktionen und die damit verbundene Datenverarbeitung informieren wir Sie im [Datenschutzhinweis zum DB Kundenkonto](https://www.bahn.de/datenschutz/datenschutz-kundenkonto).
 
 ### Werden Daten weitergegeben?
 
@@ -265,7 +260,7 @@ Wenn Sie einen Link auf eine externe Seite anklicken, bewegen Sie sich außerhal
 
 Wir passen den Datenschutzhinweis an veränderte Funktionalitäten oder geänderte Rechtslagen an. Daher empfehlen wir, den Datenschutzhinweis in regelmäßigen Abständen zur Kenntnis zu nehmen.
 
-Stand: November 2026
+Stand: Dezember 2026
 
 Datenschutzhinweise Video-Technologien / BodyCams
 -------------------------------------------------

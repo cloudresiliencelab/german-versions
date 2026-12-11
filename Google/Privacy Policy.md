@@ -15,7 +15,7 @@ Sie möchten Ihre Datenschutzeinstellungen ändern?
 
 [Privatsphärecheck machen](https://myaccount.google.com/privacycheckup?utm_source=pp&utm_medium=Promo-in-product&utm_campaign=pp_intro&hl=de)
 
-Wirksam ab dem 30. November 2026 | [Archivierte Versionen](https://policies.google.com/privacy/archive?hl=de&fg=1) | [PDF herunterladen](https://www.gstatic.com/policies/privacy/pdf/20261130/62esu3kz/google_privacy_policy_de_eu.pdf)
+Wirksam ab dem 10. Dezember 2026 | [Archivierte Versionen](https://policies.google.com/privacy/archive?hl=de&fg=1) | [PDF herunterladen](https://www.gstatic.com/policies/privacy/pdf/20261210/q4k9m2x7/google_privacy_policy_de_eu.pdf)
 
 Inhalt
 ------
@@ -121,7 +121,7 @@ Die durch uns erhobenen Arten von Standortdaten und wie lange wir diese speicher
 
 * * *
 
-In manchen Fällen erhebt Google auch Daten über Sie aus [öffentlich zugänglichen Quellen](https://policies.google.com/privacy?hl=de&fg=1#footnote-sources). Wenn beispielsweise Ihr Name in Ihrer lokalen Zeitung erwähnt wird, kann die Google-Suchmaschine diesen Artikel indexieren und anderen Personen zeigen, wenn sie nach Ihrem Namen suchen. Unter Umständen erhalten wir auch Daten über Sie von vertrauenswürdigen Partnern. Dazu zählen Verzeichnisdienste, die uns in Google-Diensten anzuzeigende Informationen zu Unternehmen liefern, Marketingpartner, die uns Daten über potenzielle Kunden unserer Geschäftsdienste bereitstellen, und Sicherheitspartner, die uns Daten liefern, mit denen wir uns [vor Missbrauch schützen](https://policies.google.com/privacy?hl=de&fg=1#footnote-against-abuse) können. Wir erhalten auch Daten von [Partnern, damit wir in deren Auftrag Werbung und Recherchedienste zur Verfügung stellen können](https://policies.google.com/privacy?hl=de&fg=1#footnote-ad-services).
+In manchen Fällen erhebt Google auch Daten über Sie aus [öffentlich zugänglichen Quellen](https://policies.google.com/privacy?hl=de&fg=1#footnote-sources). Wenn beispielsweise Ihr Name in Ihrer lokalen Zeitung erwähnt wird, kann die Google-Suchmaschine diesen Artikel indexieren und anderen Personen zeigen, wenn sie nach Ihrem Namen suchen. Unter Umständen erhalten wir auch Daten über Sie von vertrauenswürdigen Partnern. Dazu zählen Verzeichnisdienste, die uns in Google-Diensten anzuzeigende Informationen zu Unternehmen liefern, Marketingpartner, die uns Daten über potenzielle Kunden unserer Geschäftsdienste bereitstellen, und Sicherheitspartner, die uns Daten liefern, mit denen wir uns [vor Missbrauch schützen](https://policies.google.com/privacy?hl=de&fg=1#footnote-against-abuse) können. Wir erhalten auch Daten von [Partnern, damit wir in deren Namen Werbung und Recherchedienste zur Verfügung stellen können](https://policies.google.com/privacy?hl=de&fg=1#footnote-ad-services). Nicht zuletzt können wir auch von Dritten bestimmte Informationen über Sie erhalten, etwa Ihre ungefähre Altersgruppe. Diese nutzen wir, um Ihnen ein möglichst altersgerechtes Nutzungserlebnis zu bieten.
 
 Zum Erheben und Speichern von Daten verwenden wir verschiedene Technologien. Dazu zählen [Cookies](https://policies.google.com/privacy?hl=de&fg=1#footnote-cookies), [Pixel-Tags](https://policies.google.com/privacy?hl=de&fg=1#footnote-pixel), die lokale Speicherung wie etwa [Browser-Webspeicher](https://policies.google.com/privacy?hl=de&fg=1#footnote-browser-storage) oder [Anwendungsdaten-Caches](https://policies.google.com/privacy?hl=de&fg=1#footnote-application-data-cache), Datenbanken und [Serverprotokolle](https://policies.google.com/privacy?hl=de&fg=1#footnote-server-logs).
 
@@ -139,7 +139,7 @@ Wir nutzen Ihre Daten zur [Bereitstellung unserer Dienste](https://policies.goog
 
 ### Wartung und Verbesserung unserer Dienste
 
-Wir verwenden Ihre Daten, [um zu gewährleisten, dass unsere Dienste ordnungsgemäß funktionieren](https://policies.google.com/privacy?hl=de&fg=1#footnote-ensure-working). Beispielsweise verwenden wir sie zur Überprüfung von Störungen oder zur Beseitigung von Problemen, die Sie uns gemeldet haben. Außerdem nutzen wir Ihre Daten, um [unsere Dienste zu verbessern](https://policies.google.com/privacy?hl=de&fg=1#footnote-make-improvements). Dazu zählt beispielsweise die Feststellung, welche Suchbegriffe am häufigsten falsch geschrieben werden, damit wir die in unseren Diensten verwendete Rechtschreibprüfung verbessern können.
+Wir verwenden Ihre Daten, [um zu gewährleisten, dass unsere Dienste ordnungsgemäß funktionieren](https://policies.google.com/privacy?hl=de&fg=1#footnote-ensure-working). Beispielsweise verwenden wir sie zur Erfassung von Ausfällen oder zur Beseitigung von Problemen, die Sie uns gemeldet haben. Außerdem nutzen wir Ihre Daten, um [unsere Dienste zu verbessern](https://policies.google.com/privacy?hl=de&fg=1#footnote-make-improvements). Dazu zählt beispielsweise die Feststellung, welche Suchbegriffe am häufigsten falsch geschrieben werden, damit wir die in unseren Diensten verwendete Rechtschreibprüfung verbessern können. Soweit möglich, anonymisieren wir Ihre Daten, bevor wir sie für diese Zwecke verwenden.
 
 ### Entwicklung neuer Dienste
 
@@ -169,7 +169,7 @@ Wir nutzen die von uns erhobenen Daten, wie Ihre E-Mail-Adresse, um uns direkt m
 
 ### Schutz von Google, unserer Nutzer und der Öffentlichkeit
 
-Wir nutzen Daten, um die Verbesserung der [Sicherheit und Zuverlässigkeit](https://policies.google.com/privacy?hl=de&fg=1#footnote-safety-reliability) unserer Dienste zu unterstützen. Dazu zählen das Erkennen, Verhindern und Bekämpfen von Betrug, Missbrauch, Sicherheitsrisiken und technischen Problemen, die Google, unseren Nutzern oder [der Öffentlichkeit](https://policies.google.com/privacy?hl=de&fg=1#footnote-the-public) schaden könnten.
+Wir nutzen Daten, um die Verbesserung der [Sicherheit und Zuverlässigkeit](https://policies.google.com/privacy?hl=de&fg=1#footnote-safety-reliability) unserer Dienste zu unterstützen. Dazu zählen das Erkennen, Verhindern und Bekämpfen von Betrug, Missbrauch, Sicherheitsrisiken und technischen Problemen, die Google, unseren [Nutzern](https://policies.google.com/privacy?hl=de&fg=1#footnote-our-users) oder [der Öffentlichkeit](https://policies.google.com/privacy?hl=de&fg=1#footnote-the-public) schaden könnten.
 
 * * *
 
@@ -322,7 +322,7 @@ Wir geben personenbezogene Daten an Unternehmen, Organisationen oder Personen au
 
 ### Mit Ihrer Einwilligung
 
-Wir geben personenbezogene Daten außerhalb von Google weiter, wenn wir Ihre Einwilligung dazu haben. Wenn Sie beispielsweise [Google Home verwenden, um eine Tischreservierung vorzunehmen](https://support.google.com/googlehome?p=privpol_homedata&hl=de), holen wir Ihre Zustimmung ein, bevor wir dem Restaurant Ihren Namen oder Ihre Telefonnummer weitergeben. Wir bieten Ihnen außerdem Steuerungsmöglichkeiten, damit Sie [Drittanbieter-Apps und -Websites einsehen und verwalten](https://myaccount.google.com/permissions?hl=de) können, denen Sie Zugriff auf Daten in Ihrem Google-Konto gewährt haben. Vor der Weitergabe von [sensiblen personenbezogenen Daten](https://policies.google.com/privacy?hl=de&fg=1#footnote-sensitive-info) holen wir Ihre ausdrückliche Einwilligung ein.
+Wir geben personenbezogene Daten außerhalb von Google weiter, wenn wir Ihre Einwilligung dazu haben. Wenn Sie beispielsweise [Google Home verwenden, um über einen Buchungsdienst eine Tischreservierung vorzunehmen](https://support.google.com/googlehome?p=privpol_homedata&hl=de), holen wir Ihre Einwilligung ein, bevor wir dem Restaurant Ihren Namen oder Ihre Telefonnummer weitergeben. Wenn Sie uns entsprechend anweisen, geben wir Informationen zu bestimmten YouTube-Inhalten an Partner weiter, um Contentanbieter zu unterstützen und die Relevanz von Werbung zu verbessern. Wir bieten Ihnen Steuerungsmöglichkeiten, damit Sie [Drittanbieter-Apps und -Websites einsehen und verwalten](https://myaccount.google.com/permissions?hl=de) können, denen Sie Zugriff auf Daten in Ihrem Google-Konto gewährt haben. Vor der Weitergabe von [sensiblen personenbezogenen Daten](https://policies.google.com/privacy?hl=de&fg=1#footnote-sensitive-info) holen wir Ihre ausdrückliche Einwilligung ein.
 
 ### Im Falle von Domain-Administratoren
 
@@ -344,9 +344,9 @@ Wir stellen personenbezogene Daten unseren [verbundenen Unternehmen](https://pol
 Wir geben personenbezogene Daten an Stellen außerhalb von Google weiter, wenn wir nach Treu und Glauben davon ausgehen dürfen, dass die Offenlegung dieser Daten vernünftigerweise notwendig ist, um folgende Zwecke zu erfüllen:
 
 *   Geltende Gesetze, Vorschriften oder [gerichtliche Verfahren einzuhalten oder einer vollstreckbaren behördlichen Anordnung nachzukommen](https://policies.google.com/privacy?hl=de&fg=1#footnote-legal). In unserem [Transparenzbericht](https://transparencyreport.google.com/user-data/overview?hl=de) veröffentlichen wir Daten über die Anzahl und die Art der Anfragen, die wir von Behörden erhalten.
-*   Geltende Nutzungsbedingungen durchzusetzen, einschließlich der Untersuchung möglicher Verstöße.
+*   Geltende Nutzungsbedingungen durchzusetzen, einschließlich der Untersuchung möglicher [Verstöße](https://policies.google.com/privacy?hl=de&fg=1#footnote-violations).
 *   Betrug, Sicherheitsmängel oder technische Probleme aufzudecken, zu verhindern oder anderweitig zu bekämpfen.
-*   Die Rechte, das Eigentum oder die Sicherheit von Google, [unserer Nutzer](https://policies.google.com/privacy?hl=de&fg=1#footnote-our-users) oder der Öffentlichkeit vor Schaden zu schützen.
+*   Schutz der Rechte, des Eigentums oder der Sicherheit von Google, unserer Nutzer (einschließlich Maßnahmen zum Anbieten altersgerechter Nutzungserlebnisse) oder der Öffentlichkeit vor Schaden.
 
 Wir geben möglicherweise [nicht personenbezogene Daten](https://policies.google.com/privacy?hl=de&fg=1#footnote-info) an die Öffentlichkeit und unsere Partner, beispielsweise an Publisher, Werbetreibende, Entwickler oder Rechteinhaber, weiter. Beispielsweise veröffentlichen wir Daten, [um Trends bezüglich der allgemeinen Nutzung unserer Dienste aufzuzeigen](https://policies.google.com/privacy?hl=de&fg=1#footnote-trends). Darüber hinaus erlauben wir [bestimmten Partnern](https://policies.google.com/privacy?hl=de&fg=1#footnote-specific-partners), Daten von Ihrem Browser oder Gerät unter Verwendung ihrer eigenen Cookies oder ähnlicher Technologien zu Werbe- und Messzwecken zu erheben.
 
@@ -689,7 +689,7 @@ Wir können beispielsweise Informationen von Ihren Geräten nutzen, um Ihnen bei
 
 ### Gerichtliches Verfahren oder vollstreckbares behördliches Ersuchen
 
-Wie andere Technologie- und Kommunikationsunternehmen auch erhält Google regelmäßig Anfragen von staatlichen Behörden und Gerichten auf der ganzen Welt, in denen wir zur Offenlegung von Nutzerdaten aufgefordert werden. Die Achtung Ihrer Privatsphäre und die Sicherheit Ihrer gespeicherten Daten sind zwei wesentliche Aspekte, an denen wir uns bei der Frage orientieren, ob wir diesen rechtlichen Anfragen nachkommen. Unsere Rechtsabteilung prüft jede einzelne Anfrage unabhängig von ihrer Art. Häufig werden Anfragen abgelehnt, die zu allgemein gehalten sind oder bei denen das korrekte Verfahren nicht eingehalten wurde. Weitere Informationen finden Sie in unserem [Transparenzbericht](https://transparencyreport.google.com/user-data/overview?hl=de).
+Wie andere Technologie- und Kommunikationsunternehmen erhält Google regelmäßig Auskunftsersuchen von Behörden und Gerichten auf der ganzen Welt, in denen wir aufgefordert werden, Nutzerdaten offenzulegen. Der Datenschutz und die Sicherheit Ihrer gespeicherten Daten sind zwei maßgebliche Faktoren, an denen wir uns bei der Frage orientieren, ob wir diesen rechtlichen Ersuchen nachkommen. Weitere Informationen dazu, wie Google auf solche Ersuchen reagiert, finden Sie in unseren [Richtlinien zur Offenlegung von Daten](https://policies.google.com/terms/information-requests?hl=de&fg=1).
 
 ### Gewährleisten und verbessern
 
@@ -811,6 +811,10 @@ Beispielsweise können wir anhand von Cookies analysieren, wie Nutzer mit unsere
 ### unserer Nutzer
 
 Beispielsweise gibt Google Daten zu Ersuchen um Entfernung von Inhalten aus unseren Diensten an Lumen weiter, um Missbrauch zu verhindern und die Transparenz und Rechenschaft in Bezug auf unsere Moderation von Online-Inhalten zu verbessern. Lumen erfasst und analysiert diese Ersuchen, um Forschung zu ermöglichen, mit deren Hilfe Internetnutzer ihre Rechte besser verstehen. [Weitere Informationen](https://support.google.com/legal/answer/12158374?hl=de)
+
+### Verstöße
+
+Dazu gehört das Erkennen und Bekämpfen illegaler Aktivitäten, etwa von Aktivitäten im Zusammenhang mit Darstellungen des sexuellen Missbrauchs von Kindern.
 
 ### Vor Missbrauch schützen
 

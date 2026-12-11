@@ -6,25 +6,63 @@ Datenschutzerklärung
 
 
 
-Mit dieser Datenschutzerklärung informiert die N26 Bank SE (nachfolgend: „N26“, „wir“, „unser“) dich über dieErhebung, Nutzung und Verarbeitung personenbezogener Daten bei Verwendung unserer Website unterhttps://n26.com (nachfolgend: „Website“), unserer Web-Applikation (nachfolgend: „Web-App“) und unsererMobile-App (nachfolgend: „App“; gemeinschaftlich bezeichnet als: „Dienste“) und unsere Social-Media-Seiten(zusammen: "Dienste"). Wir werden ausdrücklich darauf hinweisen, wenn sich eine Information dieserDatenschutzerklärung ausschließlich auf einen unserer Dienste bezieht. Informationen über die Verwendungvon Cookies oder ähnlichen Technologien auf unserer Website, Web-App oder App findest du in den jeweiligenCookie-Richtlinien für die Website und die App im Abschnitt Rechtliche Dokumente deiner App oder auf unsererWebsite.
+Mit dieser Datenschutzerklärung informiert die N26 Bank SE (nachfolgend: „N26“, „wir“, „unser“) dich über die
+
+Erhebung, Nutzung und Verarbeitung personenbezogener Daten bei Verwendung unserer Website unter
+
+https://n26.com (nachfolgend: „Website“), unserer Web-Applikation (nachfolgend: „Web-App“) und unserer
+
+Mobile-App (nachfolgend: „App“; gemeinschaftlich bezeichnet als: „Dienste“) und unsere Social-Media-Seiten
+
+(zusammen: "Dienste"). Wir werden ausdrücklich darauf hinweisen, wenn sich eine Information dieser
+
+Datenschutzerklärung ausschließlich auf einen unserer Dienste bezieht. Informationen über die Verwendung
+
+von Cookies oder ähnlichen Technologien auf unserer Website, Web-App oder App findest du in den jeweiligen
+
+Cookie-Richtlinien für die Website und die App im Abschnitt Rechtliche Dokumente deiner App oder auf unserer
+
+Website.
 
 
 
-Personenbezogene Daten in diesem Zusammenhang sind alle Einzelangaben über persönliche oder sachlicheVerhältnisse einer bestimmten oder bestimmbaren natürlichen Person, wie z. B. Name, Telefonnummer oderAnschrift. Wir verarbeiten deine personenbezogenen Daten entweder im Rahmen unserer Geschäftsbeziehung,wenn du N26-Kunde bist oder wenn du unsere Website zu Informationszwecken besuchst, wenn du aufunseren Social-Media-Seiten surfst oder mit uns in Kontakt trittst. Darüber hinaus verarbeiten wirpersonenbezogene Daten aus öffentlich zugänglichen Quellen (z.B. Schuldnerverzeichnisse, Handels- undVereinsregister, Medien, Presse, Internet), wenn wir eine gesetzliche Grundlage haben, die uns dies erlaubt.
+Personenbezogene Daten in diesem Zusammenhang sind alle Einzelangaben über persönliche oder sachliche
+
+Verhältnisse einer bestimmten oder bestimmbaren natürlichen Person, wie z. B. Name, Telefonnummer oder
+
+Anschrift. Wir verarbeiten deine personenbezogenen Daten entweder im Rahmen unserer Geschäftsbeziehung,
+
+wenn du N26-Kunde bist oder wenn du unsere Website zu Informationszwecken besuchst, wenn du auf
+
+unseren Social-Media-Seiten surfst oder mit uns in Kontakt trittst. Darüber hinaus verarbeiten wir
+
+personenbezogene Daten aus öffentlich zugänglichen Quellen (z.B. Schuldnerverzeichnisse, Handels- und
+
+Vereinsregister, Medien, Presse, Internet), wenn wir eine gesetzliche Grundlage haben, die uns dies erlaubt.
 
 
 
-Bei Nutzung von weiteren N26 Produkten oder Produkten unserer Geschäftspartner können weiterepersonenbezogene Daten erhoben, verarbeitet und gespeichert werden. Nähere Informationen zurVerarbeitung weiterer Daten findest du unter der jeweiligen Produktkategorie unten.
+Bei Nutzung von weiteren N26 Produkten oder Produkten unserer Geschäftspartner können weitere
+
+personenbezogene Daten erhoben, verarbeitet und gespeichert werden. Nähere Informationen zur
+
+Verarbeitung weiterer Daten findest du unter der jeweiligen Produktkategorie unten.
 
 
 
-I. Verantwortlicher, Auftragsverarbeiter und getrennteVerantwortliche
+I. Verantwortlicher, Auftragsverarbeiter und getrennte
+
+Verantwortliche
 
 Die verantwortliche Stelle für die Erhebung, Verarbeitung und Nutzung deiner personenbezogenen Daten ist:
 
 
 
-N26 Bank SEVoltairestraße 810179 Berlin
+N26 Bank SE
+
+Voltairestraße 8
+
+10179 Berlin
 
 
 
@@ -36,9 +74,21 @@ Nähere Informationen zu N26 findest du im Impressum.
 
 
 
-Unsere Datenverarbeitungsaktivitäten können zum Teil von einem Dritten im Auftrag von N26 durchgeführtwerden. Sofern die Verarbeitung personenbezogener Daten im Auftrag von N26 erfolgt, schließen wir gemäßArt. 28 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zumSchutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zurAufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (nachfolgend: „DSGVO“) einen gesondertenVertrag mit dem Auftragsverarbeiter.
+Unsere Datenverarbeitungsaktivitäten können zum Teil von einem Dritten im Auftrag von N26 durchgeführt
 
-Unsere Liste der Auftragsverarbeiter umfasst reine Datenverarbeiter, also Anbieter technischerDienstleistungen, die unter die folgenden Kategorien fallen:
+werden. Sofern die Verarbeitung personenbezogener Daten im Auftrag von N26 erfolgt, schließen wir gemäß
+
+Art. 28 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27\. April 2016 zum
+
+Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur
+
+Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (nachfolgend: „DSGVO“) einen gesonderten
+
+Vertrag mit dem Auftragsverarbeiter.
+
+Unsere Liste der Auftragsverarbeiter umfasst reine Datenverarbeiter, also Anbieter technischer
+
+Dienstleistungen, die unter die folgenden Kategorien fallen:
 
 ● IT-Infrastruktur- und Verbindungsanbieter
 
@@ -68,7 +118,9 @@ Unsere Liste der Auftragsverarbeiter umfasst reine Datenverarbeiter, also Anbiet
 
 ● Adressüberprüfungsanbieter
 
-● Anbieter von Informations-/Dokumentationsautomatisierungs-, -Management und-Vernichtungsdiensten
+● Anbieter von Informations-/Dokumentationsautomatisierungs-, -Management und
+
+-Vernichtungsdiensten
 
 ● Anbieter von Käuferreichweite-/Folgenabschätzungen
 
@@ -78,85 +130,251 @@ Unsere Liste der Auftragsverarbeiter umfasst reine Datenverarbeiter, also Anbiet
 
 
 
-Du wirst auch auf bestimmte Auftragsverarbeiter stoßen, auf die du bei Verwendung unserer Diensteausdrücklich hingewiesen wirst. Uns ist bewusst, dass diese bestimmten Auftragsverarbeiter für dich vonInteresse sein können, falls du ihnen gegenüber deine Rechte im Rahmen der DSGVO ausüben möchtest. Diesebestimmten Auftragsverarbeiter werden außerdem für jedes einzelne Produkt bzw. jeden einzelnen Dienst indieser Datenschutzerklärung erwähnt.
+Du wirst auch auf bestimmte Auftragsverarbeiter stoßen, auf die du bei Verwendung unserer Dienste
+
+ausdrücklich hingewiesen wirst. Uns ist bewusst, dass diese bestimmten Auftragsverarbeiter für dich von
+
+Interesse sein können, falls du ihnen gegenüber deine Rechte im Rahmen der DSGVO ausüben möchtest. Diese
+
+bestimmten Auftragsverarbeiter werden außerdem für jedes einzelne Produkt bzw. jeden einzelnen Dienst in
+
+dieser Datenschutzerklärung erwähnt.
 
 
 
-N26 kann deine personenbezogenen Daten an andere Institutionen übermitteln, beispielsweise an andereFinanzinstitute, Kontroll- und Aufsichtsbehörden sowie öffentliche und staatliche Stellen, darunter die EZB(Europäische Zentralbank), die EBA (Europäische Bankenaufsichtsbehörde), die deutsche Bundesbank, dieBaFin (deutsche Bundesanstalt für Finanzdienstleistungsaufsicht) sowie andere Institutionen, die für folgendeZwecke als getrennte Verantwortliche hinsichtlich deiner personenbezogenen Daten agieren:
+N26 kann deine personenbezogenen Daten an andere Institutionen übermitteln, beispielsweise an andere
 
-● Durchsetzung von Forderungen und Verteidigung bei Rechtsstreitigkeiten auf der Grundlage desberechtigten Interesses von N26 an der Ausübung ihres Rechts auf Verteidigung vorGerichten/zuständigen Behörden;
+Finanzinstitute, Kontroll- und Aufsichtsbehörden sowie öffentliche und staatliche Stellen, darunter die EZB
 
-● Erfüllung gesetzlicher Pflichten im Zusammenhang mit aufsichtsrechtlichen, steuerlichenAnforderungen sowie Meldepflichten im Rahmen der Geldwäschebekämpfung;
+(Europäische Zentralbank), die EBA (Europäische Bankenaufsichtsbehörde), die deutsche Bundesbank, die
 
-● Betrugsprävention auf der Grundlage des berechtigten Interesses von N26, mit potenziellen Kunden,die mit Betrug in Verbindung stehen, keine Verträge zu schließen bzw. ihnen keine Dienstebereitzustellen;
+BaFin (deutsche Bundesanstalt für Finanzdienstleistungsaufsicht) sowie andere Institutionen, die für folgende
 
-● Prävention krimineller Handlungen auf der Grundlage des berechtigten Interesses von N26, mitpotenziellen Kunden, die mit Straftaten in Verbindung stehen, keine Verträge zu schließen bzw. ihnenkeine Dienste bereitzustellen;
+Zwecke als getrennte Verantwortliche hinsichtlich deiner personenbezogenen Daten agieren:
 
-N26 kann deine Daten an externe Anwälte und Berater übermitteln, die für die oben beschriebenen Zweckegetrennte Verantwortliche sind und an ihre berufliche Schweigepflicht gebunden sind.
+● Durchsetzung von Forderungen und Verteidigung bei Rechtsstreitigkeiten auf der Grundlage des
 
-Ferner übermittelt N26 deine personenbezogenen Daten an Dritte, also an andere Verantwortliche hinsichtlichdeiner personenbezogenen Daten, sofern dies im Rahmen der Bereitstellung unserer Dienste an dich von dirausgelöst wird. In den folgenden Abschnitten unserer Datenschutzerklärung werden bestimmte getrennteVerantwortliche für die verschiedenen Verarbeitungsaktivitäten ausführlicher beschrieben.
+berechtigten Interesses von N26 an der Ausübung ihres Rechts auf Verteidigung vor
+
+Gerichten/zuständigen Behörden;
+
+● Erfüllung gesetzlicher Pflichten im Zusammenhang mit aufsichtsrechtlichen, steuerlichen
+
+Anforderungen sowie Meldepflichten im Rahmen der Geldwäschebekämpfung;
+
+● Betrugsprävention auf der Grundlage des berechtigten Interesses von N26, mit potenziellen Kunden,
+
+die mit Betrug in Verbindung stehen, keine Verträge zu schließen bzw. ihnen keine Dienste
+
+bereitzustellen;
+
+● Prävention krimineller Handlungen auf der Grundlage des berechtigten Interesses von N26, mit
+
+potenziellen Kunden, die mit Straftaten in Verbindung stehen, keine Verträge zu schließen bzw. ihnen
+
+keine Dienste bereitzustellen;
+
+N26 kann deine Daten an externe Anwälte und Berater übermitteln, die für die oben beschriebenen Zwecke
+
+getrennte Verantwortliche sind und an ihre berufliche Schweigepflicht gebunden sind.
+
+Ferner übermittelt N26 deine personenbezogenen Daten an Dritte, also an andere Verantwortliche hinsichtlich
+
+deiner personenbezogenen Daten, sofern dies im Rahmen der Bereitstellung unserer Dienste an dich von dir
+
+ausgelöst wird. In den folgenden Abschnitten unserer Datenschutzerklärung werden bestimmte getrennte
+
+Verantwortliche für die verschiedenen Verarbeitungsaktivitäten ausführlicher beschrieben.
 
 
 
-Darüber hinaus können wir zusammen mit dem jeweiligen Social Media Netzwerk (wie in Abschnitt VII untendefiniert) gemeinsam für bestimmte Verarbeitungstätigkeiten verantwortlich sein. Dies wird im Folgendenausdrücklich angegeben, zusammen mit Informationen über die jeweiligen Verantwortlichkeiten.
+Darüber hinaus können wir zusammen mit dem jeweiligen Social Media Netzwerk (wie in Abschnitt VII unten
+
+definiert) gemeinsam für bestimmte Verarbeitungstätigkeiten verantwortlich sein. Dies wird im Folgenden
+
+ausdrücklich angegeben, zusammen mit Informationen über die jeweiligen Verantwortlichkeiten.
 
 
 
 II. Zwecke der Datenverarbeitung und Rechtsgrundlage
 
-Wir verarbeiten deine personenbezogenen Daten im Einklang mit den Bestimmungen der DSGVO sowieetwaiger nationaler Gesetze, darunter das deutsche Bundesdatenschutzgesetz (nachfolgend:„Datenschutzbestimmungen“).
+Wir verarbeiten deine personenbezogenen Daten im Einklang mit den Bestimmungen der DSGVO sowie
 
-Gemäß dieser Datenschutzbestimmungen verarbeitet N26 deine personenbezogenen Daten nur dann, wennmindestens eine der folgenden Rechtsgrundlagen, wie unten in Abschnitt III. näher erläutert, auf unserebestimmten Datenverarbeitungsaktivitäten zutrifft:
+etwaiger nationaler Gesetze, darunter das deutsche Bundesdatenschutzgesetz (nachfolgend:
 
-● Die Verarbeitung ist für die Erfüllung eines Vertrags, dessen Vertragspartei die betroffenePerson ist, oder zur Durchführung vorvertraglicher Maßnahmen erforderlich, die auf Anfrageder betroffenen Person erfolgen (Art. 6 (1) b) DSGVO).
+„Datenschutzbestimmungen“).
 
-Die Verarbeitung personenbezogener Daten erfolgt zur Erbringung von Finanzdienstleistungen undBanktransaktionen im Rahmen der Erfüllung unserer Verträge oder zur Durchführung vorvertraglicherMaßnahmen.
+Gemäß dieser Datenschutzbestimmungen verarbeitet N26 deine personenbezogenen Daten nur dann, wenn
 
+mindestens eine der folgenden Rechtsgrundlagen, wie unten in Abschnitt III. näher erläutert, auf unsere
 
+bestimmten Datenverarbeitungsaktivitäten zutrifft:
 
-● Die betroffene Person hat ihre Einwilligung zu der Verarbeitung der sie betreffendenpersonenbezogenen Daten für einen oder mehrere bestimmte Zwecke gegeben (Art. 6 (1) a)DSGVO).
+● Die Verarbeitung ist für die Erfüllung eines Vertrags, dessen Vertragspartei die betroffene
 
-Soweit wir deine Einwilligung zur Verarbeitung deiner personenbezogenen Daten für bestimmteZwecke erhalten haben, ist die Rechtmäßigkeit dieser Verarbeitung auf Basis deiner Einwilligunggegeben. Deine Einwilligung kann jederzeit widerrufen werden, wie in Abschnitt XV. unten beschrieben.
+Person ist, oder zur Durchführung vorvertraglicher Maßnahmen erforderlich, die auf Anfrage
 
+der betroffenen Person erfolgen (Art. 6 (1) b) DSGVO).
 
+Die Verarbeitung personenbezogener Daten erfolgt zur Erbringung von Finanzdienstleistungen und
 
-● Die Verarbeitung ist zur Wahrung der berechtigten Interessen des Verantwortlichen oder einesDritten erforderlich, sofern nicht die Interessen oder Grundrechte und Grundfreiheiten derbetroffenen Person, die den Schutz personenbezogener Daten erfordern, überwiegen (Art. 6 (1)f) DSGVO).
+Banktransaktionen im Rahmen der Erfüllung unserer Verträge oder zur Durchführung vorvertraglicher
 
-
-
-Wir verarbeiten deine personenbezogenen Daten, um unsere berechtigten Interessen oder die einesDritten zu wahren, sofern diese berechtigten Interessen deine Rechte überwiegen und dieVerarbeitungstätigkeiten erforderlich sind, um diese berechtigten Interessen zu erfüllen. In diesenFällen haben wir eine Bewertung der berechtigten Interessen durchgeführt, in deren Rahmen dieseberechtigten Interessen, die Folgen und Garantien beurteilt wurden. Diese Fälle sind folgende:
-
-
-
-● Optimierung unserer Prozesse und Service-Levels im Zusammenhang mit der Bereitstellungvon Bankdienstleistungen auf der Grundlage des berechtigten Interesses von N26 an derOptimierung ihrer internen Prozesse und Dienste für Kunden sowie der Optimierung derKundenerfahrung.
-
-● Direktmarketing für N26 Produkte und Partnerschaftsangebote auf der Grundlage desberechtigten Interesses von N26 daran, Kunden Informationen zu Änderungen anbestehenden Produkten, der Einführung neuer Produkte sowie zu Produkten, die zusammenmit Partnern angeboten werden, und zu Aktionsangeboten zu senden, einschließlich Markt-und Meinungsanalysen. Zu diesem Zweck nutzen wir Kundensegmentierung. In Einzelfällenkann die Verarbeitung zur Kundensegmentierung ein Profiling darstellen.
-
-● Das Senden von relevanten Informationen an Kunden, die im Zusammenhang mit ihrerNutzung von N26 Produkten und Dienstleistungen stehen, soweit es erforderlich ist, dieseInformationen bereitzustellen. Zu diesem Zweck nutzen wir Kundensegmentierung. InEinzelfällen kann die Verarbeitung zur Kundensegmentierung ein Profiling darstellen.
-
-● Verbesserung des Nutzererlebnisses für unsere Fanpage-Besucher auf unserenSocial-Media-Seiten (wie unten in Abschnitt VII. definiert) in einer zielgruppenorientiertenWeise und Angebot von Gewinnspielen und Verlosungen zu Marketingzwecken auf unserenSocial-Media-Seiten.
-
-● Das Ermöglichen der Personalisierung des N26 Kontos durch Kunden bei der Nutzung derApp, basierend auf dem berechtigten Interesse von N26, ein verbessertes undmaßgeschneidertes Kundenerlebnis zu bieten.
-
-● Durchsetzung von Forderungen und Verteidigung bei Rechtsstreitigkeiten auf der Grundlagedes berechtigten Interesses von N26 an der Ausübung ihres Rechts auf Verteidigung vorGerichten/zuständigen Behörden.
-
-● Gewährleistung der IT-Sicherheit auf der Grundlage des berechtigten Interesses von N26daran, die Sicherheit der IT-Infrastruktur zu gewährleisten, die für die Bereitstellung ihrerDienste und Produkte genutzt wird.
-
-● Betrugsprävention auf der Grundlage des berechtigten Interesses von N26, mit potenziellenKunden, die mit Betrug in Verbindung stehen, keine Verträge zu schließen bzw. ihnen keineDienste bereitzustellen, und um Kunden vor betrugsbezogenen Straftaten undCyberkriminalität zu schützen.
-
-● Prävention krimineller Handlungen auf der Grundlage des berechtigten Interesses von N26,mit potenziellen Kunden, die mit Straftaten in Verbindung stehen, keine Verträge zu schließenbzw. ihnen keine Dienste bereitzustellen.
-
-● Risikomanagement innerhalb der N26 Gruppe auf der Grundlage des berechtigten Interessesvon N26 am Management des Finanzrisikos, das sie in Bezug auf die Erbringung vonFinanzdienstleistungen eingehen kann.
-
-● Durchführung und Erstellung anonymisierter Studien und Berichte auf der Grundlage desberechtigten Interesses von N26 daran, Studien und Analysen zur Nutzung der von N26bereitgestellten Produkte und Funktionen seitens der Kunden durchzuführen.
-
-● Produktanalyse, welche die Analyse von Nutzerverhalten in Bezug auf bestimmte Produkteund Aktionsangebote enthalten kann, auf der Grundlage des berechtigten Interesses von N26,Produkte und Dienste zu entwickeln, testen und optimieren. Soweit möglich, werden dieDaten in einem ersten Schritt anonymisiert, d.h. anschließend werden keinepersonenbezogenen Daten mehr verarbeitet. In Einzelfällen kann die Verarbeitung einProfiling darstellen.
+Maßnahmen.
 
 
 
-● Die Verarbeitung ist zur Erfüllung einer rechtlichen Verpflichtung erforderlich, der dieVerantwortliche unterliegt (Art. 6 (1) c) DSGVO).
+● Die betroffene Person hat ihre Einwilligung zu der Verarbeitung der sie betreffenden
 
-N26 unterliegt diversen rechtlichen Verpflichtungen sowie aufsichtsrechtlichen Vorgaben, die N26 zurVerarbeitung personenbezogener Daten verpflichten, unter anderem zur Verifizierung deiner Identitätund deines Alters, zur Verhinderung von Geldwäsche und Betrug, zur Teilnahme an Gerichtsverfahrenoder im Rahmen gerichtlicher oder polizeilicher Aktivitäten, zur Prüfung deiner Kreditwürdigkeit, fürKontroll- und Meldepflichten aufgrund von Vorschriften der Aufsichtsbehörden oder vonSteuergesetzen sowie zur Risikobewertung von N26. Diese Pflichten ergeben sich aus den geltendenBankgesetzen und aufsichtsrechtlichen Vorschriften, darunter aus den Gesetzen zurGeldwäschebekämpfung, den Gesetzen zur Bekämpfung von Terrorismusfinanzierung, Bankgesetzen,Steuergesetzen sowie anderen verbindlichen Maßnahmen für Finanzangelegenheiten.
+personenbezogenen Daten für einen oder mehrere bestimmte Zwecke gegeben (Art. 6 (1) a)
+
+DSGVO).
+
+Soweit wir deine Einwilligung zur Verarbeitung deiner personenbezogenen Daten für bestimmte
+
+Zwecke erhalten haben, ist die Rechtmäßigkeit dieser Verarbeitung auf Basis deiner Einwilligung
+
+gegeben. Deine Einwilligung kann jederzeit widerrufen werden, wie in Abschnitt XV. unten beschrieben.
+
+
+
+● Die Verarbeitung ist zur Wahrung der berechtigten Interessen des Verantwortlichen oder eines
+
+Dritten erforderlich, sofern nicht die Interessen oder Grundrechte und Grundfreiheiten der
+
+betroffenen Person, die den Schutz personenbezogener Daten erfordern, überwiegen (Art. 6 (1)
+
+f) DSGVO).
+
+
+
+Wir verarbeiten deine personenbezogenen Daten, um unsere berechtigten Interessen oder die eines
+
+Dritten zu wahren, sofern diese berechtigten Interessen deine Rechte überwiegen und die
+
+Verarbeitungstätigkeiten erforderlich sind, um diese berechtigten Interessen zu erfüllen. In diesen
+
+Fällen haben wir eine Bewertung der berechtigten Interessen durchgeführt, in deren Rahmen diese
+
+berechtigten Interessen, die Folgen und Garantien beurteilt wurden. Diese Fälle sind folgende:
+
+
+
+● Optimierung unserer Prozesse und Service-Levels im Zusammenhang mit der Bereitstellung
+
+von Bankdienstleistungen auf der Grundlage des berechtigten Interesses von N26 an der
+
+Optimierung ihrer internen Prozesse und Dienste für Kunden sowie der Optimierung der
+
+Kundenerfahrung.
+
+● Direktmarketing für N26 Produkte und Partnerschaftsangebote auf der Grundlage des
+
+berechtigten Interesses von N26 daran, Kunden Informationen zu Änderungen an
+
+bestehenden Produkten, der Einführung neuer Produkte sowie zu Produkten, die zusammen
+
+mit Partnern angeboten werden, und zu Aktionsangeboten zu senden, einschließlich Markt-
+
+und Meinungsanalysen. Zu diesem Zweck nutzen wir Kundensegmentierung. In Einzelfällen
+
+kann die Verarbeitung zur Kundensegmentierung ein Profiling darstellen.
+
+● Das Senden von relevanten Informationen an Kunden, die im Zusammenhang mit ihrer
+
+Nutzung von N26 Produkten und Dienstleistungen stehen, soweit es erforderlich ist, diese
+
+Informationen bereitzustellen. Zu diesem Zweck nutzen wir Kundensegmentierung. In
+
+Einzelfällen kann die Verarbeitung zur Kundensegmentierung ein Profiling darstellen.
+
+● Verbesserung des Nutzererlebnisses für unsere Fanpage-Besucher auf unseren
+
+Social-Media-Seiten (wie unten in Abschnitt VII. definiert) in einer zielgruppenorientierten
+
+Weise und Angebot von Gewinnspielen und Verlosungen zu Marketingzwecken auf unseren
+
+Social-Media-Seiten.
+
+● Das Ermöglichen der Personalisierung des N26 Kontos durch Kunden bei der Nutzung der
+
+App, basierend auf dem berechtigten Interesse von N26, ein verbessertes und
+
+maßgeschneidertes Kundenerlebnis zu bieten.
+
+● Durchsetzung von Forderungen und Verteidigung bei Rechtsstreitigkeiten auf der Grundlage
+
+des berechtigten Interesses von N26 an der Ausübung ihres Rechts auf Verteidigung vor
+
+Gerichten/zuständigen Behörden.
+
+● Gewährleistung der IT-Sicherheit auf der Grundlage des berechtigten Interesses von N26
+
+daran, die Sicherheit der IT-Infrastruktur zu gewährleisten, die für die Bereitstellung ihrer
+
+Dienste und Produkte genutzt wird.
+
+● Betrugsprävention auf der Grundlage des berechtigten Interesses von N26, mit potenziellen
+
+Kunden, die mit Betrug in Verbindung stehen, keine Verträge zu schließen bzw. ihnen keine
+
+Dienste bereitzustellen, und um Kunden vor betrugsbezogenen Straftaten und
+
+Cyberkriminalität zu schützen.
+
+● Prävention krimineller Handlungen auf der Grundlage des berechtigten Interesses von N26,
+
+mit potenziellen Kunden, die mit Straftaten in Verbindung stehen, keine Verträge zu schließen
+
+bzw. ihnen keine Dienste bereitzustellen.
+
+● Risikomanagement innerhalb der N26 Gruppe auf der Grundlage des berechtigten Interesses
+
+von N26 am Management des Finanzrisikos, das sie in Bezug auf die Erbringung von
+
+Finanzdienstleistungen eingehen kann.
+
+● Durchführung und Erstellung anonymisierter Studien und Berichte auf der Grundlage des
+
+berechtigten Interesses von N26 daran, Studien und Analysen zur Nutzung der von N26
+
+bereitgestellten Produkte und Funktionen seitens der Kunden durchzuführen.
+
+● Produktanalyse, welche die Analyse von Nutzerverhalten in Bezug auf bestimmte Produkte
+
+und Aktionsangebote enthalten kann, auf der Grundlage des berechtigten Interesses von N26,
+
+Produkte und Dienste zu entwickeln, testen und optimieren. Soweit möglich, werden die
+
+Daten in einem ersten Schritt anonymisiert, d.h. anschließend werden keine
+
+personenbezogenen Daten mehr verarbeitet. In Einzelfällen kann die Verarbeitung ein
+
+Profiling darstellen.
+
+
+
+● Die Verarbeitung ist zur Erfüllung einer rechtlichen Verpflichtung erforderlich, der die
+
+Verantwortliche unterliegt (Art. 6 (1) c) DSGVO).
+
+N26 unterliegt diversen rechtlichen Verpflichtungen sowie aufsichtsrechtlichen Vorgaben, die N26 zur
+
+Verarbeitung personenbezogener Daten verpflichten, unter anderem zur Verifizierung deiner Identität
+
+und deines Alters, zur Verhinderung von Geldwäsche und Betrug, zur Teilnahme an Gerichtsverfahren
+
+oder im Rahmen gerichtlicher oder polizeilicher Aktivitäten, zur Prüfung deiner Kreditwürdigkeit, für
+
+Kontroll- und Meldepflichten aufgrund von Vorschriften der Aufsichtsbehörden oder von
+
+Steuergesetzen sowie zur Risikobewertung von N26. Diese Pflichten ergeben sich aus den geltenden
+
+Bankgesetzen und aufsichtsrechtlichen Vorschriften, darunter aus den Gesetzen zur
+
+Geldwäschebekämpfung, den Gesetzen zur Bekämpfung von Terrorismusfinanzierung, Bankgesetzen,
+
+Steuergesetzen sowie anderen verbindlichen Maßnahmen für Finanzangelegenheiten.
 
 
 
@@ -164,9 +382,17 @@ III. Datenverarbeitung im Rahmen der N26 Produkte
 
 
 
-1. Datenerhebung und Verarbeitung bei Eröffnung und Nutzung des N26Girokontos
+1. Datenerhebung und Verarbeitung bei Eröffnung und Nutzung des N26
 
-Zum Zwecke der Eröffnung eines Girokontos bei N26 (nachfolgend: „Sign-up“) und der Nutzung der Dienste vonN26 werden personenbezogene Daten im Zusammenhang mit deiner Identifizierung, Kontaktdaten,wirtschaftliche und finanzielle Daten von N26 verarbeitet. Die Rechtsgrundlage für die Verarbeitung dieserDaten ist Art. 6 (1) b) DSGVO. Zu diesen Daten gehören unter anderem folgende personenbezogene Daten:
+Girokontos
+
+Zum Zwecke der Eröffnung eines Girokontos bei N26 (nachfolgend: „Sign-up“) und der Nutzung der Dienste von
+
+N26 werden personenbezogene Daten im Zusammenhang mit deiner Identifizierung, Kontaktdaten,
+
+wirtschaftliche und finanzielle Daten von N26 verarbeitet. Die Rechtsgrundlage für die Verarbeitung dieser
+
+Daten ist Art. 6 (1) b) DSGVO. Zu diesen Daten gehören unter anderem folgende personenbezogene Daten:
 
 
 
@@ -190,61 +416,175 @@ Zum Zwecke der Eröffnung eines Girokontos bei N26 (nachfolgend: „Sign-up“) 
 
 ● Geschlecht
 
-● Ausweisdokument, einschließlich Art des Ausweisdokuments, Ausstellungsdatum, Gültigkeitsdatum,Dokumentnummer und ausstellende Behörde
+● Ausweisdokument, einschließlich Art des Ausweisdokuments, Ausstellungsdatum, Gültigkeitsdatum,
 
-● Daten zu deiner wirtschaftlichen Situation sowie zu deiner bisherigen Nutzung von N26 Produkten undDiensten, nämlich deine IBAN-Kunden-ID, Kartendetails, Übersetzungsdetails (Kartenzahlungs- undÜberweisungsbeträge und -empfänger) basierend auf Produkten und Diensten, die vertraglich mit N26vereinbart wurden.
+Dokumentnummer und ausstellende Behörde
 
+● Daten zu deiner wirtschaftlichen Situation sowie zu deiner bisherigen Nutzung von N26 Produkten und
 
+Diensten, nämlich deine IBAN-Kunden-ID, Kartendetails, Übersetzungsdetails (Kartenzahlungs- und
 
-Wir möchten dich darauf hinweisen, dass es nicht möglich ist, ein Girokonto zu eröffnen, wenn du die obengenannten personenbezogenen Daten nicht zur Verfügung stellst.
+Überweisungsbeträge und -empfänger) basierend auf Produkten und Diensten, die vertraglich mit N26
 
-
-
-Zum Zwecke der Verarbeitung von Transaktionen erhält N26 personenbezogene Daten und übermittelt dieseim Einklang mit den geltenden gesetzlichen und aufsichtsrechtlichen Vorschriften an Zahlende,EmpfängerInnen und andere Finanzinstitute. Die personenbezogenen Daten, die andere Rechtsträger indiesem Zusammenhang erhalten, betreffen deinen Vor- und Nachnamen, einschließlich Transaktionsdetails wiedie Zahlungsreferenz und die registrierte IBAN.
-
-Während der Eröffnung deines N26 Girokontos, und in manchen Fällen bei der Verknüpfung eines neuenGeräts mit deinem Konto, benötigen wir Zugriff auf deinen Standort in den Einstellungen deines Smartphones.Nähere Informationen findest du in der Datenschutzerklärung für das Betriebssystem deines Smartphones.Die Rechtsgrundlage dieser Verarbeitung ist unser berechtigtes Interesse an der Bestätigung, dass du dich imLand deines Wohnsitzes aufhältst, damit wir unseren rechtlichen Verpflichtungen im Zusammenhang mit derBetrugsprävention nachkommen können (Art. 6 (1) f) DSGVO). Nähere Informationen zum berechtigtenInteresse als Rechtsgrundlage für die Datenverarbeitung findest du in Abschnitt II. oben.
+vereinbart wurden.
 
 
 
-Zudem bitten wir dich unter Umständen, weitere Dokumente zur Überprüfung vorzulegen. DieRechtsgrundlage für diese Verarbeitung ist Art. 6 (1) c) DSGVO, da die Verarbeitung erforderlich ist, damit wirdie rechtlichen Verpflichtungen erfüllen können, die aus Gesetzen zur Bekämpfung von Geldwäsche undTerrorismusfinanzierung herrühren.
+Wir möchten dich darauf hinweisen, dass es nicht möglich ist, ein Girokonto zu eröffnen, wenn du die oben
 
-Welche personenbezogenen Daten wir verarbeiten, hängt vom Dokument ab, das wir von dir anfordern underhalten.
-
-Solche Dokumente können sein: der Nachweis deines Wohnsitzes (z. B. eine Gas-, Wasser- oderStromabrechnung, die nicht älter als drei Monate ist oder eine Meldebescheinigung), ein Gehaltsnachweis (z. B.ein Arbeitsvertrag, eine Gehaltsabrechnung oder eine Vermögens- und Einkommenserklärung; solltest du unseines der beiden letzten Dokumente schicken, bitten wir dich, jegliche Daten, die mit deinerReligionszugehörigkeit und deinem Familienstand zusammenhängen, zu schwärzen, falls diese Daten dortenthalten sind), deine Visa-Dokumente oder einen Studiennachweis, der den Grund angibt, weshalb du in demLand wohnst, das du als Wohnsitzland angegeben hast, oder eine Vermögensauskunft (Verträge,Kontoauszüge, Informationen zur Veräußerung von Vermögenswerten, Kapitalgewinne oder Erbe).
-
-Sobald du uns eines der genannten Dokumente zusendest, wird dieses manuell von N26 geprüft. Diesgeschieht, um zu verifizieren und zu bestätigen, dass uns alle Daten über dich vorliegen, die wir benötigen,damit wir dein Girokonto bei uns eröffnen oder dir die weitere Nutzung unserer Dienste ermöglichen können.
-
-Sollten die Informationen, die du uns auf unsere Anfrage hin gesendet hast, unzureichend sein, werden wir unsbei dir melden und dich um weitere Dokumente bitten. Die oben genannten Anforderungen gelten für diesenVorgang gleichermaßen.
+genannten personenbezogenen Daten nicht zur Verfügung stellst.
 
 
 
-Um dir bei der Personalisierung deines Kontos zu helfen, hast du die Möglichkeit, freiwillig ein Profilbildhochzuladen. Wir speichern und zeigen das von dir hochgeladene Bild basierend auf unserem berechtigtenInteresse gemäß Art. 6 (1) f) DSGVO an, dir ein verbessertes, individuelles Kundenerlebnis innerhalb der App zubieten. Du kannst dieser Verarbeitung jederzeit widersprechen, indem du das Profilbild einfach in denApp-Einstellungen löschst.
+Zum Zwecke der Verarbeitung von Transaktionen erhält N26 personenbezogene Daten und übermittelt diese
 
-Zusätzlich prüfen wir das hochgeladene Bild auf schädliche oder rechtswidrige Inhalte. Diese Prüfung basiertauf unserem berechtigten Interesse an der Gewährleistung der IT-Sicherheit, nämlich der Aufrechterhaltungeiner sicheren Umgebung für alle unsere Kunden und dem Schutz unserer Plattform vor Missbrauch, gemäßArt. 6 (1) f) DSGVO. Weitere Informationen zum berechtigten Interesse als Rechtsgrundlage für dieDatenverarbeitung findest du oben in Abschnitt II.
+im Einklang mit den geltenden gesetzlichen und aufsichtsrechtlichen Vorschriften an Zahlende,
+
+EmpfängerInnen und andere Finanzinstitute. Die personenbezogenen Daten, die andere Rechtsträger in
+
+diesem Zusammenhang erhalten, betreffen deinen Vor- und Nachnamen, einschließlich Transaktionsdetails wie
+
+die Zahlungsreferenz und die registrierte IBAN.
+
+Während der Eröffnung deines N26 Girokontos, und in manchen Fällen bei der Verknüpfung eines neuen
+
+Geräts mit deinem Konto, benötigen wir Zugriff auf deinen Standort in den Einstellungen deines Smartphones.
+
+Nähere Informationen findest du in der Datenschutzerklärung für das Betriebssystem deines Smartphones.
+
+Die Rechtsgrundlage dieser Verarbeitung ist unser berechtigtes Interesse an der Bestätigung, dass du dich im
+
+Land deines Wohnsitzes aufhältst, damit wir unseren rechtlichen Verpflichtungen im Zusammenhang mit der
+
+Betrugsprävention nachkommen können (Art. 6 (1) f) DSGVO). Nähere Informationen zum berechtigten
+
+Interesse als Rechtsgrundlage für die Datenverarbeitung findest du in Abschnitt II. oben.
 
 
 
-2\. Datenerhebung und -verarbeitung bei der Eröffnung und Nutzung einesN26 Gemeinschaftskontos
+Zudem bitten wir dich unter Umständen, weitere Dokumente zur Überprüfung vorzulegen. Die
 
-Zum Zwecke der Eröffnung und Nutzung eines N26 Gemeinschaftskonto, müssen wir die im vorherigenAbschnitt (Abschnitt III.1) bezeichneten personenbezogenen Daten verarbeiten. Außerdem:
+Rechtsgrundlage für diese Verarbeitung ist Art. 6 (1) c) DSGVO, da die Verarbeitung erforderlich ist, damit wir
+
+die rechtlichen Verpflichtungen erfüllen können, die aus Gesetzen zur Bekämpfung von Geldwäsche und
+
+Terrorismusfinanzierung herrühren.
+
+Welche personenbezogenen Daten wir verarbeiten, hängt vom Dokument ab, das wir von dir anfordern und
+
+erhalten.
+
+Solche Dokumente können sein: der Nachweis deines Wohnsitzes (z. B. eine Gas-, Wasser- oder
+
+Stromabrechnung, die nicht älter als drei Monate ist oder eine Meldebescheinigung), ein Gehaltsnachweis (z. B.
+
+ein Arbeitsvertrag, eine Gehaltsabrechnung oder eine Vermögens- und Einkommenserklärung; solltest du uns
+
+eines der beiden letzten Dokumente schicken, bitten wir dich, jegliche Daten, die mit deiner
+
+Religionszugehörigkeit und deinem Familienstand zusammenhängen, zu schwärzen, falls diese Daten dort
+
+enthalten sind), deine Visa-Dokumente oder einen Studiennachweis, der den Grund angibt, weshalb du in dem
+
+Land wohnst, das du als Wohnsitzland angegeben hast, oder eine Vermögensauskunft (Verträge,
+
+Kontoauszüge, Informationen zur Veräußerung von Vermögenswerten, Kapitalgewinne oder Erbe).
+
+Sobald du uns eines der genannten Dokumente zusendest, wird dieses manuell von N26 geprüft. Dies
+
+geschieht, um zu verifizieren und zu bestätigen, dass uns alle Daten über dich vorliegen, die wir benötigen,
+
+damit wir dein Girokonto bei uns eröffnen oder dir die weitere Nutzung unserer Dienste ermöglichen können.
+
+Sollten die Informationen, die du uns auf unsere Anfrage hin gesendet hast, unzureichend sein, werden wir uns
+
+bei dir melden und dich um weitere Dokumente bitten. Die oben genannten Anforderungen gelten für diesen
+
+Vorgang gleichermaßen.
+
+
+
+Um dir bei der Personalisierung deines Kontos zu helfen, hast du die Möglichkeit, freiwillig ein Profilbild
+
+hochzuladen. Wir speichern und zeigen das von dir hochgeladene Bild basierend auf unserem berechtigten
+
+Interesse gemäß Art. 6 (1) f) DSGVO an, dir ein verbessertes, individuelles Kundenerlebnis innerhalb der App zu
+
+bieten. Du kannst dieser Verarbeitung jederzeit widersprechen, indem du das Profilbild einfach in den
+
+App-Einstellungen löschst.
+
+Zusätzlich prüfen wir das hochgeladene Bild auf schädliche oder rechtswidrige Inhalte. Diese Prüfung basiert
+
+auf unserem berechtigten Interesse an der Gewährleistung der IT-Sicherheit, nämlich der Aufrechterhaltung
+
+einer sicheren Umgebung für alle unsere Kunden und dem Schutz unserer Plattform vor Missbrauch, gemäß
+
+Art. 6 (1) f) DSGVO. Weitere Informationen zum berechtigten Interesse als Rechtsgrundlage für die
+
+Datenverarbeitung findest du oben in Abschnitt II.
+
+
+
+2. Datenerhebung und -verarbeitung bei der Eröffnung und Nutzung eines
+
+N26 Gemeinschaftskontos
+
+Zum Zwecke der Eröffnung und Nutzung eines N26 Gemeinschaftskonto, müssen wir die im vorherigen
+
+Abschnitt (Abschnitt III.1) bezeichneten personenbezogenen Daten verarbeiten. Außerdem:
 
 
 
 ● Wenn du das Gemeinschaftskonto eröffnest:
 
-Um dein Geld gemeinsam mit einem anderen N26 Kunden zu verwalten, kannst du entweder einGemeinschaftskonto einrichten und einen anderen N26 Kunden einladen, sich dir anzuschließen, oder dukannst eine Einladung eines anderen N26 Kunden annehmen, sich einem von diesem eingerichtetenGemeinschaftskonto anzuschließen.
+Um dein Geld gemeinsam mit einem anderen N26 Kunden zu verwalten, kannst du entweder ein
 
-Damit andere N26 Kunden dich finden können (damit sie dich einladen können) oder damit sie erfahrenkönnen, dass du N26 beigetreten bist und bereit bist, einem Gemeinschaftskonto beizutreten, musst du dich"sichtbar" machen und den Zugriff auf deine Kontaktliste erlauben. Du kannst aber auch dann andereMitglieder einladen, wenn du nicht sichtbar bist. Weitere Informationen hierzu findest du in Abschnitt III. 3 und4. Solltest du derjenige sein, der ein Gemeinschaftskonto einrichtet, beachte bitte, dass als zusätzlicheSicherheitsmaßnahme zur Betrugsprävention deine Kontaktdaten an den Eingeladenen weitergegeben werden,wenn du einen anderen Kunden zu einem Gemeinschaftskonto einlädst.
+Gemeinschaftskonto einrichten und einen anderen N26 Kunden einladen, sich dir anzuschließen, oder du
+
+kannst eine Einladung eines anderen N26 Kunden annehmen, sich einem von diesem eingerichteten
+
+Gemeinschaftskonto anzuschließen.
+
+Damit andere N26 Kunden dich finden können (damit sie dich einladen können) oder damit sie erfahren
+
+können, dass du N26 beigetreten bist und bereit bist, einem Gemeinschaftskonto beizutreten, musst du dich
+
+"sichtbar" machen und den Zugriff auf deine Kontaktliste erlauben. Du kannst aber auch dann andere
+
+Mitglieder einladen, wenn du nicht sichtbar bist. Weitere Informationen hierzu findest du in Abschnitt III. 3 und
+
+4. Solltest du derjenige sein, der ein Gemeinschaftskonto einrichtet, beachte bitte, dass als zusätzliche
+
+Sicherheitsmaßnahme zur Betrugsprävention deine Kontaktdaten an den Eingeladenen weitergegeben werden,
+
+wenn du einen anderen Kunden zu einem Gemeinschaftskonto einlädst.
 
 
 
 ● Wenn du das Konto gemeinsam mit einem anderen N26 Kunden hast:
 
-Beide Kontoinhaber sind gleichberechtigte Inhaber des Kontos und beide sind berechtigt, individuell auf allepersonenbezogenen Daten und Transaktionen im Zusammenhang mit dem Gemeinschaftskonto zuzugreifen,einschließlich der Transaktionen des anderen Inhabers in Bezug auf das Gemeinschaftskonto. Der andereKontoinhaber hat keinen Zugriff auf deine Daten, die sich auf dein anderes N26 Konto bzw. andere N26 Kontenvon dir beziehen.
+Beide Kontoinhaber sind gleichberechtigte Inhaber des Kontos und beide sind berechtigt, individuell auf alle
+
+personenbezogenen Daten und Transaktionen im Zusammenhang mit dem Gemeinschaftskonto zuzugreifen,
+
+einschließlich der Transaktionen des anderen Inhabers in Bezug auf das Gemeinschaftskonto. Der andere
+
+Kontoinhaber hat keinen Zugriff auf deine Daten, die sich auf dein anderes N26 Konto bzw. andere N26 Konten
+
+von dir beziehen.
 
 
 
-Die Erhebung und Verarbeitung dieser Daten sind für die Durchführung des Vertrages zwischen N26 und direrforderlich (Art. 6 (1) b) DSGVO). Sie entsprechen ferner dem berechtigten Interesse von N26, den unsgesetzlich auferlegten Pflichten in Zusammenhang mit Geldwäsche- und Betrugsprävention nachzukommen(Art. 6 (1) f) DSGVO). Nähere Informationen über unser berechtigtes Interesse als Rechtsgrundlage für dieDatenverarbeitung findest du in Abschnitt Il.
+Die Erhebung und Verarbeitung dieser Daten sind für die Durchführung des Vertrages zwischen N26 und dir
+
+erforderlich (Art. 6 (1) b) DSGVO). Sie entsprechen ferner dem berechtigten Interesse von N26, den uns
+
+gesetzlich auferlegten Pflichten in Zusammenhang mit Geldwäsche- und Betrugsprävention nachzukommen
+
+(Art. 6 (1) f) DSGVO). Nähere Informationen über unser berechtigtes Interesse als Rechtsgrundlage für die
+
+Datenverarbeitung findest du in Abschnitt Il.
 
 
 
@@ -252,13 +592,19 @@ Informationen zur Übermittlung personenbezogener Daten an die SCHUFA findest du
 
 
 
-3\. Datenverarbeitung bei Eröffnung und Nutzung eines N26 Geschäftskontos
+3. Datenverarbeitung bei Eröffnung und Nutzung eines N26 Geschäftskontos
 
-N26 verarbeitet personenbezogene Daten über dich zum Zwecke der Eröffnung und Nutzung eines N26Geschäftskontos, das du als alleiniger Geschäftsführer eines Unternehmens beantragst, eröffnest und nutzt.
+N26 verarbeitet personenbezogene Daten über dich zum Zwecke der Eröffnung und Nutzung eines N26
+
+Geschäftskontos, das du als alleiniger Geschäftsführer eines Unternehmens beantragst, eröffnest und nutzt.
 
 
 
-Wenn du dich im Namen eines Unternehmens für ein N26 Geschäftskonto registrierst, erheben wir dieInformationen direkt von dir sowie aus den relevanten Transparenz- und Handelsregistern, um festzustellen,ob das Unternehmen die Voraussetzungen erfüllt. Diese Informationen umfassen:
+Wenn du dich im Namen eines Unternehmens für ein N26 Geschäftskonto registrierst, erheben wir die
+
+Informationen direkt von dir sowie aus den relevanten Transparenz- und Handelsregistern, um festzustellen,
+
+ob das Unternehmen die Voraussetzungen erfüllt. Diese Informationen umfassen:
 
 
 
@@ -272,7 +618,9 @@ Wenn du dich im Namen eines Unternehmens für ein N26 Geschäftskonto registrier
 
 ○ Geschäftsbereich.
 
-● Personenbezogene Daten der gesetzlichen Vertreter, Geschäftsführer, bevollmächtigten Personen undwirtschaftlich Berechtigten:
+● Personenbezogene Daten der gesetzlichen Vertreter, Geschäftsführer, bevollmächtigten Personen und
+
+wirtschaftlich Berechtigten:
 
 ○ Name
 
@@ -282,7 +630,9 @@ Wenn du dich im Namen eines Unternehmens für ein N26 Geschäftskonto registrier
 
 ○ Registrierungsdaten aus deinem persönlichen Konto.
 
-Darüber hinaus können wir dich auffordern, zusätzliche Dokumente zur Verifizierung des Unternehmenseinzureichen. Diese Dokumente, die personenbezogene Daten enthalten, können Folgendes umfassen:
+Darüber hinaus können wir dich auffordern, zusätzliche Dokumente zur Verifizierung des Unternehmens
+
+einzureichen. Diese Dokumente, die personenbezogene Daten enthalten, können Folgendes umfassen:
 
 
 
@@ -294,165 +644,507 @@ Darüber hinaus können wir dich auffordern, zusätzliche Dokumente zur Verifizi
 
 
 
-Wir können außerdem Informationen über das Unternehmen verarbeiten, die in der Presse oder in sozialenMedien veröffentlicht werden und personenbezogene Daten über dich enthalten können.
+Wir können außerdem Informationen über das Unternehmen verarbeiten, die in der Presse oder in sozialen
+
+Medien veröffentlicht werden und personenbezogene Daten über dich enthalten können.
 
 
 
-Die Rechtsgrundlage für die Verarbeitung ist Art. 6 Abs. 1 lit. c) DSGVO, da die Verarbeitung erforderlich ist, umgesetzlichen Verpflichtungen aus den Gesetzen zur Bekämpfung von Geldwäsche und Terrorismusfinanzierungnachzukommen. Zudem erfolgt die Verarbeitung auf Grundlage von Art. 6 Abs. 1 lit. b) DSGVO, sofern sienotwendig ist, um auf deinen Antrag hin Maßnahmen vor Vertragsschluss zu ergreifen oder den Vertrag zuerfüllen.
+Die Rechtsgrundlage für die Verarbeitung ist Art. 6 Abs. 1 lit. c) DSGVO, da die Verarbeitung erforderlich ist, um
+
+gesetzlichen Verpflichtungen aus den Gesetzen zur Bekämpfung von Geldwäsche und Terrorismusfinanzierung
+
+nachzukommen. Zudem erfolgt die Verarbeitung auf Grundlage von Art. 6 Abs. 1 lit. b) DSGVO, sofern sie
+
+notwendig ist, um auf deinen Antrag hin Maßnahmen vor Vertragsschluss zu ergreifen oder den Vertrag zu
+
+erfüllen.
 
 
 
-N26 verarbeitet alle relevanten Transaktionen des Geschäftskontos, wenn du dieses als Geschäftsführer desUnternehmens nutzt. In diesem Zusammenhang erhält und übermittelt N26 Informationen gemäß dengeltenden gesetzlichen und regulatorischen Bestimmungen und teilt relevante Informationen mit Zahlenden,Empfängern und anderen Finanzinstituten, die personenbezogene Daten über dich enthalten können. DieRechtsgrundlage für diese Verarbeitung ist Art. 6 Abs. 1 lit. b) DSGVO, da sie für die Vertragserfüllungerforderlich ist.
+N26 verarbeitet alle relevanten Transaktionen des Geschäftskontos, wenn du dieses als Geschäftsführer des
+
+Unternehmens nutzt. In diesem Zusammenhang erhält und übermittelt N26 Informationen gemäß den
+
+geltenden gesetzlichen und regulatorischen Bestimmungen und teilt relevante Informationen mit Zahlenden,
+
+Empfängern und anderen Finanzinstituten, die personenbezogene Daten über dich enthalten können. Die
+
+Rechtsgrundlage für diese Verarbeitung ist Art. 6 Abs. 1 lit. b) DSGVO, da sie für die Vertragserfüllung
+
+erforderlich ist.
 
 
 
-4\. Datenverarbeitung im Rahmen von MoneyBeam
+4. Datenverarbeitung im Rahmen von MoneyBeam
 
-Der Dienst MoneyBeam steht dir im Rahmen der Nutzung deines Girokontos zur Verfügung. Über MoneyBeamkannst du von deinem mobilen Endgerät aus Geld an deine Kontakte senden, welche N26 Kunden sind, ohnederen Bankverbindung zu kennen. Um MoneyBeam bereitstellen zu können, müssen wir Daten von SenderInund EmpfängerIn sowie bestimmte Transaktionsdaten auf der Grundlage von Art. 6 (1) b) DSGVO verarbeiten.Die Transaktionsdaten entsprechen denen einer normalen Überweisung, mit dem Unterschied, dass keineIBAN, sondern nur eine E-Mail-Adresse oder Telefonnummer notwendig ist und keine Daten an Dritteweitergegeben werden. Um MoneyBeam nutzen zu können, müssen sich die Kunden als N26 kunden „sichtbar“machen und wo eine Telefonnummer oder eine Email-Adresse genutzt wird, den Zugriff auf ihre Kontaktlistedes Mobilgeräts erlauben. Um dies zu ermöglichen, greift N26 auf die Kontakte zu, die du auf deinem Endgerätgespeichert hast. N26 darf nur auf deine gespeicherten Kontakte zugreifen, wenn du zuvor darin eingewilligthast. Mehr dazu erfährst du unten in Abschnitt III.3.
+Der Dienst MoneyBeam steht dir im Rahmen der Nutzung deines Girokontos zur Verfügung. Über MoneyBeam
+
+kannst du von deinem mobilen Endgerät aus Geld an deine Kontakte senden, welche N26 Kunden sind, ohne
+
+deren Bankverbindung zu kennen. Um MoneyBeam bereitstellen zu können, müssen wir Daten von SenderIn
+
+und EmpfängerIn sowie bestimmte Transaktionsdaten auf der Grundlage von Art. 6 (1) b) DSGVO verarbeiten.
+
+Die Transaktionsdaten entsprechen denen einer normalen Überweisung, mit dem Unterschied, dass keine
+
+IBAN, sondern nur eine E-Mail-Adresse oder Telefonnummer notwendig ist und keine Daten an Dritte
+
+weitergegeben werden. Um MoneyBeam nutzen zu können, müssen sich die Kunden als N26 kunden „sichtbar“
+
+machen und wo eine Telefonnummer oder eine Email-Adresse genutzt wird, den Zugriff auf ihre Kontaktliste
+
+des Mobilgeräts erlauben. Um dies zu ermöglichen, greift N26 auf die Kontakte zu, die du auf deinem Endgerät
+
+gespeichert hast. N26 darf nur auf deine gespeicherten Kontakte zugreifen, wenn du zuvor darin eingewilligt
+
+hast. Mehr dazu erfährst du unten in Abschnitt III.3.
 
 
 
-5\. Sichtbarkeit als N26 Kunde bei Nutzung bestimmter Funktionen von N26
+5. Sichtbarkeit als N26 Kunde bei Nutzung bestimmter Funktionen von N26
 
-Im Rahmen der Nutzung bestimmter N26 Funktionen wie MoneyBeam, MoneyBeam Anfragen, Shared Spaces,Split the Bill, Ausgaben teilen, MoneyQR Code oder Wero bitten wir dich im Einklang mit Art. 6 (1) a) DSGVO, unsdie Einwilligung zu erteilen, dass du für andere N26 NutzerInnen als N26 Kunde sichtbar bist. Indem du N26 dieErlaubnis erteilst, deinen Status als N26 Kunde zu teilen, können wir diese Information (dies umfasst auchdeinen Namen, deine Telefonnummer oder die mit deinem Konto verknüpfte E-Mail-Adresse sowie deinProfilbild, falls du eines hochgeladen hast) anderen N26 Kunden, sofern du in ihrer Kontaktliste auf ihremEndgerät enthalten bist und im Rahmen der Nutzung der N26 Features, anzeigen. Du bist in dem Fall für deineKontakte sichtbar, sofern sie ebenfalls Kunden von N26 sind. Diese Einwilligung kannst du jederzeit in der Appwiderrufen. Öffne dazu Mein Konto \> Einstellungen \> Persönliche Einstellungen \> Persönliche Daten, und
+Im Rahmen der Nutzung bestimmter N26 Funktionen wie MoneyBeam, MoneyBeam Anfragen, Shared Spaces,
+
+Split the Bill, Ausgaben teilen, MoneyQR Code oder Wero bitten wir dich im Einklang mit Art. 6 (1) a) DSGVO, uns
+
+die Einwilligung zu erteilen, dass du für andere N26 NutzerInnen als N26 Kunde sichtbar bist. Indem du N26 die
+
+Erlaubnis erteilst, deinen Status als N26 Kunde zu teilen, können wir diese Information (dies umfasst auch
+
+deinen Namen, deine Telefonnummer oder die mit deinem Konto verknüpfte E-Mail-Adresse sowie dein
+
+Profilbild, falls du eines hochgeladen hast) anderen N26 Kunden, sofern du in ihrer Kontaktliste auf ihrem
+
+Endgerät enthalten bist und im Rahmen der Nutzung der N26 Features, anzeigen. Du bist in dem Fall für deine
+
+Kontakte sichtbar, sofern sie ebenfalls Kunden von N26 sind. Diese Einwilligung kannst du jederzeit in der App
+
+widerrufen. Öffne dazu Mein Konto \> Einstellungen \> Persönliche Einstellungen \> Persönliche Daten, und
 
 verwalte deine Sichtbarkeit, wie hier näher beschrieben.
 
-6\. Datenverarbeitung im Rahmen der Nutzung von N26 Features mit deinerKontaktliste
+6. Datenverarbeitung im Rahmen der Nutzung von N26 Features mit deiner
 
-Um die Nutzung der N26 Features zusammen mit deiner Kontaktliste zu ermöglichen zu können, rufen wir dieKontaktliste deines Smartphones ab und laden die Kontakte in dein N26 Konto hoch. Dazu gehört auch dieregelmäßige Synchronisierung mit deinem Smartphone, um sicherzustellen, dass deine Kontaktdaten auf demneuesten Stand sind. Voraussetzung dafür ist deine Einwilligung nach Art. 6 (1) a) DSGVO. Diese kannst dujederzeit in den Einstellungen deines Smartphones widerrufen. Du kannst alle deine Kontakte in dein N26Konto sehen, einschließlich derer, die auch N26 Kunden sind und sich für uns "sichtbar" gemacht haben. Wirspeichern deine Kontakte, um sie dir in deinem N26 Konto anzuzeigen und kombinieren sie mit anderenKontaktinformationen, die du bei der Nutzung unserer Dienste angibst. Damit wird dir die Suche nachKontaktdaten im Zusammenhang mit einer Transaktion oder anderen Funktionen erleichtert. Um dir eineverbesserte Servicefunktionalität und ein besseres Kundenerlebnis bieten zu können, erfolgt dieDatenverarbeitung auf der Grundlage des berechtigten Interesses von N26 gemäß Art. 6 (1) f) DSGVO. NähereInformationen zum berechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung findest du inAbschnitt II. oben.
+Kontaktliste
+
+Um die Nutzung der N26 Features zusammen mit deiner Kontaktliste zu ermöglichen zu können, rufen wir die
+
+Kontaktliste deines Smartphones ab und laden die Kontakte in dein N26 Konto hoch. Dazu gehört auch die
+
+regelmäßige Synchronisierung mit deinem Smartphone, um sicherzustellen, dass deine Kontaktdaten auf dem
+
+neuesten Stand sind. Voraussetzung dafür ist deine Einwilligung nach Art. 6 (1) a) DSGVO. Diese kannst du
+
+jederzeit in den Einstellungen deines Smartphones widerrufen. Du kannst alle deine Kontakte in dein N26
+
+Konto sehen, einschließlich derer, die auch N26 Kunden sind und sich für uns "sichtbar" gemacht haben. Wir
+
+speichern deine Kontakte, um sie dir in deinem N26 Konto anzuzeigen und kombinieren sie mit anderen
+
+Kontaktinformationen, die du bei der Nutzung unserer Dienste angibst. Damit wird dir die Suche nach
+
+Kontaktdaten im Zusammenhang mit einer Transaktion oder anderen Funktionen erleichtert. Um dir eine
+
+verbesserte Servicefunktionalität und ein besseres Kundenerlebnis bieten zu können, erfolgt die
+
+Datenverarbeitung auf der Grundlage des berechtigten Interesses von N26 gemäß Art. 6 (1) f) DSGVO. Nähere
+
+Informationen zum berechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung findest du in
+
+Abschnitt II. oben.
 
 
 
-7\. Datenverarbeitung im Rahmen von Shared Spaces
+7. Datenverarbeitung im Rahmen von Shared Spaces
 
-Um Shared Spaces bereitstellen zu können, müssen wir gemäß Art. 6 (1) b) DSGVO Daten zur Identifizierung derMitglieder eines Shared Spaces und bestimmte Transaktionsdaten im Zusammenhang mit der Nutzung dieserFunktion verarbeiten. Grundlage hierfür ist der Abschluss des Vertrags zwischen N26 und dir. Es werden keineDaten an Dritte übermittelt. Um Shared Spaces nutzen zu können, müssen sich die Mitglieder „sichtbar“gemacht und den Zugriff auf ihre Kontaktliste erlaubt haben. Weitere Informationen dazu findest du inAbschnitt III.3.
+Um Shared Spaces bereitstellen zu können, müssen wir gemäß Art. 6 (1) b) DSGVO Daten zur Identifizierung der
+
+Mitglieder eines Shared Spaces und bestimmte Transaktionsdaten im Zusammenhang mit der Nutzung dieser
+
+Funktion verarbeiten. Grundlage hierfür ist der Abschluss des Vertrags zwischen N26 und dir. Es werden keine
+
+Daten an Dritte übermittelt. Um Shared Spaces nutzen zu können, müssen sich die Mitglieder „sichtbar“
+
+gemacht und den Zugriff auf ihre Kontaktliste erlaubt haben. Weitere Informationen dazu findest du in
+
+Abschnitt III.3.
 
 
 
-8\. Datenübermittlung im Rahmen des Versicherungsschutzes bei manchenN26-Mitgliedschaften
+8. Datenübermittlung im Rahmen des Versicherungsschutzes bei manchen
 
-Um deinen Versicherungsschutz im Zusammenhang mit deiner N26-Mitgliedschaft gemäß den von dir mit N26unterzeichneten Allgemeinen Geschäftsbedingungen zu ermöglichen. arbeiten wir mit der AWP P\&C S.A.(Niederlassung für die Niederlande) zusammen, die unter den Marken Allianz Global Assistance Europe undAllianz Assistance firmiert und Teil der Allianz Gruppe sind (folgend “Allianz Assistance”). Allianz Assistanceagiert als Verantwortlicher hinsichtlich der Datenverarbeitung. Mehr Informationen dazu findest du in der
+N26-Mitgliedschaften
+
+Um deinen Versicherungsschutz im Zusammenhang mit deiner N26-Mitgliedschaft gemäß den von dir mit N26
+
+unterzeichneten Allgemeinen Geschäftsbedingungen zu ermöglichen. arbeiten wir mit der AWP P\&C S.A.
+
+(Niederlassung für die Niederlande) zusammen, die unter den Marken Allianz Global Assistance Europe und
+
+Allianz Assistance firmiert und Teil der Allianz Gruppe sind (folgend “Allianz Assistance”). Allianz Assistance
+
+agiert als Verantwortlicher hinsichtlich der Datenverarbeitung. Mehr Informationen dazu findest du in der
 
 Allianz Assistance Privacy Notice in der Rubrik “Rechtliche Dokumente”.
 
 N26 übermittelt deine Daten an Allianz Assistance:
 
-● um den Versicherungsschutz sicherzustellen, sobald du dich für die entsprechende N26-Mitgliedschaftentschieden hast. Wir übermitteln deinen Vor- und Nachnamen, dein Geburtsdatum, deineE-Mail-Adresse, N26 Referenznummer und Meldeadresse an Allianz Assistance zur Erfüllung desjeweiligen Vertrags gemäß Art. 6 (1) b) DSGVO.
+● um den Versicherungsschutz sicherzustellen, sobald du dich für die entsprechende N26-Mitgliedschaft
 
-● um die Bearbeitung eines von dir bei Allianz Assistance gemeldeten Schadens zu ermöglichen. Indiesem Rahmen werden gemäß den Versicherungsbedingungen eventuell weitere Daten von N26 anAllianz Assistance übermittelt. Dazu gehören uA abhängig von der Art des gemeldeten SchadensInformationen wie Transaktionsdaten. Diese werden auf der Grundlage des mit dir geschlossenenVertrages gem. Artikel 6 1 (b) sowie um unseren und den rechtlichen Verpflichtungen von AllianzAssistance gemäß Artikel 6 (1) c) DSGVO nachzukommen.
+entschieden hast. Wir übermitteln deinen Vor- und Nachnamen, dein Geburtsdatum, deine
 
-9\. Datenverarbeitung im Rahmen von N26-Fremdwährungsüberweisungen
+E-Mail-Adresse, N26 Referenznummer und Meldeadresse an Allianz Assistance zur Erfüllung des
+
+jeweiligen Vertrags gemäß Art. 6 (1) b) DSGVO.
+
+● um die Bearbeitung eines von dir bei Allianz Assistance gemeldeten Schadens zu ermöglichen. In
+
+diesem Rahmen werden gemäß den Versicherungsbedingungen eventuell weitere Daten von N26 an
+
+Allianz Assistance übermittelt. Dazu gehören uA abhängig von der Art des gemeldeten Schadens
+
+Informationen wie Transaktionsdaten. Diese werden auf der Grundlage des mit dir geschlossenen
+
+Vertrages gem. Artikel 6 1 (b) sowie um unseren und den rechtlichen Verpflichtungen von Allianz
+
+Assistance gemäß Artikel 6 (1) c) DSGVO nachzukommen.
+
+9. Datenverarbeitung im Rahmen von N26-Fremdwährungsüberweisungen
 
 
 
-Um N26-Fremdwährungsüberweisungen zu ermöglichen, arbeiten wir mit Wise Payments Limited, Tea Building,6\. Stock, 56 Shoreditch High Street, London, EI 6JJ, Vereinigtes Königreich („Wise“) zusammen. Wise ermöglichtes dir, Transaktionen in Fremdwährungen mit deinem N26-Konto auszuführen. Auf deine Anfrage hin wird derÜberweisungsbetrag in die Zielwährung umgerechnet und an das Bankkonto des Empfängers im Ziellandgesendet. Zu diesem Zweck verarbeiten und teilen wir mit Wise deinen Namen, deine Adresse, deineKunden-ID, dein Geburtsdatum, deine IBAN sowie den Zeitstempel der Überweisung, denZahlungsreferenztext, den Quellwährungscode, den Überweisungsbetrag in der Quellwährung, denZielwährungscode, den Wechselkurswert, den Überweisungsbetrag in der Zielwährung, den Namen desEmpfängers und die Bankkontonummer. Wise verarbeitet diese Daten weisungsgebunden als unserAuftragsverarbeiter, um die Überweisung zu ermöglichen. Deine personenbezogenen Daten zu Zwecken derDurchführung unserer Vereinbarung mit dir verarbeitet, gemäß Art. 6 (1) b) DSGVO.
+Um N26-Fremdwährungsüberweisungen zu ermöglichen, arbeiten wir mit Wise Payments Limited, Tea Building,
+
+6. Stock, 56 Shoreditch High Street, London, EI 6JJ, Vereinigtes Königreich („Wise“) zusammen. Wise ermöglicht
+
+es dir, Transaktionen in Fremdwährungen mit deinem N26-Konto auszuführen. Auf deine Anfrage hin wird der
+
+Überweisungsbetrag in die Zielwährung umgerechnet und an das Bankkonto des Empfängers im Zielland
+
+gesendet. Zu diesem Zweck verarbeiten und teilen wir mit Wise deinen Namen, deine Adresse, deine
+
+Kunden-ID, dein Geburtsdatum, deine IBAN sowie den Zeitstempel der Überweisung, den
+
+Zahlungsreferenztext, den Quellwährungscode, den Überweisungsbetrag in der Quellwährung, den
+
+Zielwährungscode, den Wechselkurswert, den Überweisungsbetrag in der Zielwährung, den Namen des
+
+Empfängers und die Bankkontonummer. Wise verarbeitet diese Daten weisungsgebunden als unser
+
+Auftragsverarbeiter, um die Überweisung zu ermöglichen. Deine personenbezogenen Daten zu Zwecken der
+
+Durchführung unserer Vereinbarung mit dir verarbeitet, gemäß Art. 6 (1) b) DSGVO.
 
 
 
-Darüber hinaus verarbeiten wir deine Daten wie oben beschrieben, um unseren rechtlichen Verpflichtungengemäß den geltenden Gesetzen und regulatorischen Anforderungen nachzukommen, im Sinne des Art. 6 (1) c)DSGVO, wie in Abschnitt II. oben angegeben. Außerdem verarbeiten wir die Daten, um Betrug und kriminelleHandlungen zu erkennen und zu verhindern und Risiken zu mitigieren, basierend auf unseren berechtigtenInteressen gemäß Art. 6 (1) f) DSGVO. Weitere Informationen zu unserem berechtigten Interesse alsRechtsgrundlage für die Datenverarbeitung findest du in Abschnitt II. oben.
+Darüber hinaus verarbeiten wir deine Daten wie oben beschrieben, um unseren rechtlichen Verpflichtungen
+
+gemäß den geltenden Gesetzen und regulatorischen Anforderungen nachzukommen, im Sinne des Art. 6 (1) c)
+
+DSGVO, wie in Abschnitt II. oben angegeben. Außerdem verarbeiten wir die Daten, um Betrug und kriminelle
+
+Handlungen zu erkennen und zu verhindern und Risiken zu mitigieren, basierend auf unseren berechtigten
+
+Interessen gemäß Art. 6 (1) f) DSGVO. Weitere Informationen zu unserem berechtigten Interesse als
+
+Rechtsgrundlage für die Datenverarbeitung findest du in Abschnitt II. oben.
 
 
 
-Wise verarbeitet die oben genannten Daten auch als separater Verantwortlicher im Sinne der DSGVO für eigeneZwecke, insbesondere zur Erfüllung rechtlicher und regulatorischer Verpflichtungen, wie beispielsweiseÜberprüfungen zur Geldwäscheprävention und zur Einhaltung von Bankensanktionen. Zu diesem Zweck undauf rechtmäßige Anfrage von Wise können wir auch zusätzliche Informationen über dich an Wise weitergeben,einschließlich des angegebenen Zwecks der Überweisung, der Herkunft der Mittel, des Geburtsortes, derTelefonnummer, der E-Mail-Adresse, des Berufs, des Adressnachweises und der Daten im Zusammenhang mitdeinem Identitätsprüfungsprozess, einschließlich einer Kopie deines Identifikationsdokuments, das bei derEröffnung deines N26-Kontos verwendet wurde. Wise wird deine Daten 5 Jahre nach dem Datum der jeweiligenÜberweisung aufbewahren, sofern nicht gesetzliche Vorschriften eine längere Aufbewahrung erfordern.
+Wise verarbeitet die oben genannten Daten auch als separater Verantwortlicher im Sinne der DSGVO für eigene
+
+Zwecke, insbesondere zur Erfüllung rechtlicher und regulatorischer Verpflichtungen, wie beispielsweise
+
+Überprüfungen zur Geldwäscheprävention und zur Einhaltung von Bankensanktionen. Zu diesem Zweck und
+
+auf rechtmäßige Anfrage von Wise können wir auch zusätzliche Informationen über dich an Wise weitergeben,
+
+einschließlich des angegebenen Zwecks der Überweisung, der Herkunft der Mittel, des Geburtsortes, der
+
+Telefonnummer, der E-Mail-Adresse, des Berufs, des Adressnachweises und der Daten im Zusammenhang mit
+
+deinem Identitätsprüfungsprozess, einschließlich einer Kopie deines Identifikationsdokuments, das bei der
+
+Eröffnung deines N26-Kontos verwendet wurde. Wise wird deine Daten 5 Jahre nach dem Datum der jeweiligen
+
+Überweisung aufbewahren, sofern nicht gesetzliche Vorschriften eine längere Aufbewahrung erfordern.
 
 Weitere Informationen findest du in der Datenschutzerklärung von Wise.
 
 
 
-10\. Datenverarbeitung im Rahmen von Cash26
+10. Datenverarbeitung im Rahmen von Cash26
 
-Die Cash26-Funktion ermöglicht es dir, Bargeld bei teilnehmenden Filialen ausgewählter Handelspartner (z. B.Supermärkte) auf dein Girokonto einzuzahlen oder abzuheben. Dieser Service wird in Zusammenarbeit mitviafintech GmbH, Budapester Straße 50, 10787 Berlin, Deutschland („viafintech“) und Grenke Bank AG, NeuerMarkt 2, 76532 Baden-Baden, Deutschland („Grenke Bank“) bereitgestellt.
+Die Cash26-Funktion ermöglicht es dir, Bargeld bei teilnehmenden Filialen ausgewählter Handelspartner (z. B.
+
+Supermärkte) auf dein Girokonto einzuzahlen oder abzuheben. Dieser Service wird in Zusammenarbeit mit
+
+viafintech GmbH, Budapester Straße 50, 10787 Berlin, Deutschland („viafintech“) und Grenke Bank AG, Neuer
+
+Markt 2, 76532 Baden-Baden, Deutschland („Grenke Bank“) bereitgestellt.
 
 
 
-Um deine Bargeldein- oder -auszahlung auf deinen Wunsch hin zu erleichtern, verarbeiten und teilen wir diefolgenden Daten mit viafintech und der Grenke Bank: deine Benutzer-ID, Transaktions-ID, Transaktionstyp(Einzahlung oder Auszahlung), Datum und Uhrzeit. Diese Datenverarbeitung ist erforderlich, um unserenVertrag mit dir zu erfüllen, gemäß Art. 6 Abs. 1 lit. b) DSGVO. In diesem Zusammenhang handelt die GrenkeBank als Zahlungsdienstleister und verarbeitet deine Daten als unabhängige Verantwortliche, um dieTransaktion zu oder von deinem Konto bei dem Handelspartner auszuführen. viafintech handelt im Auftrag derGrenke Bank und stellt die operative Infrastruktur bereit, indem sie den Barcode generiert und die Verbindungzu den Handelspartnern im viafintech-Netzwerk erleichtert. Weitere Informationen zu den
+Um deine Bargeldein- oder -auszahlung auf deinen Wunsch hin zu erleichtern, verarbeiten und teilen wir die
+
+folgenden Daten mit viafintech und der Grenke Bank: deine Benutzer-ID, Transaktions-ID, Transaktionstyp
+
+(Einzahlung oder Auszahlung), Datum und Uhrzeit. Diese Datenverarbeitung ist erforderlich, um unseren
+
+Vertrag mit dir zu erfüllen, gemäß Art. 6 Abs. 1 lit. b) DSGVO. In diesem Zusammenhang handelt die Grenke
+
+Bank als Zahlungsdienstleister und verarbeitet deine Daten als unabhängige Verantwortliche, um die
+
+Transaktion zu oder von deinem Konto bei dem Handelspartner auszuführen. viafintech handelt im Auftrag der
+
+Grenke Bank und stellt die operative Infrastruktur bereit, indem sie den Barcode generiert und die Verbindung
+
+zu den Handelspartnern im viafintech-Netzwerk erleichtert. Weitere Informationen zu den
 
 Datenverarbeitungspraktiken der Grenke Bank findest du in deren Datenschutzhinweisen.
 
-Um dir in deiner N26-App verfügbare Cash26-Standorte in deiner Nähe anzuzeigen, verarbeiten wir dieGeolokalisierung deines mobilen Geräts sowie die Geräte-ID. Diese Verarbeitung erfolgt nur mit deinerEinwilligung gemäß Art. 6 Abs. 1 lit. a) DSGVO. Deine Geolokalisierungsdaten werden ausschließlich dazuverwendet, verfügbare Cash26-Standorte anzuzeigen, und nicht mit Cash26-Partnern geteilt. Wir verarbeitendiese Daten nur vorübergehend und nur für die Dauer der Nutzung der Funktion, jedes Mal, wenn du sieverwendest. Du kannst deine Einwilligung jederzeit über die Einstellungen deines mobilen Geräts widerrufen.
+Um dir in deiner N26-App verfügbare Cash26-Standorte in deiner Nähe anzuzeigen, verarbeiten wir die
+
+Geolokalisierung deines mobilen Geräts sowie die Geräte-ID. Diese Verarbeitung erfolgt nur mit deiner
+
+Einwilligung gemäß Art. 6 Abs. 1 lit. a) DSGVO. Deine Geolokalisierungsdaten werden ausschließlich dazu
+
+verwendet, verfügbare Cash26-Standorte anzuzeigen, und nicht mit Cash26-Partnern geteilt. Wir verarbeiten
+
+diese Daten nur vorübergehend und nur für die Dauer der Nutzung der Funktion, jedes Mal, wenn du sie
+
+verwendest. Du kannst deine Einwilligung jederzeit über die Einstellungen deines mobilen Geräts widerrufen.
 
 
 
-11\. Datenverarbeitung im Zusammenhang mit digitalen Zahlungsmethoden
+11. Datenverarbeitung im Zusammenhang mit digitalen Zahlungsmethoden
 
-Wenn du mit deiner N26 Karte eine Zahlung über eine digitale Geldbörse (wie Apple Pay, Google Pay; oderSamsung Pay und Garmin Pay über Mastercard Wallet Express) oder einen Online-Zahlungsdienst (wieMastercard Click to Pay) tätigst, haben wir unseren Auftragsverarbeiter Mastercard Europe S.A., Chaussée deTervuren 198/A, 1410 Waterloo, Belgien („Mastercard“) eingebunden, der uns im Rahmen der Verarbeitung derTransaktionsdaten zwecks Zahlungsabwicklung als Auftragsverarbeiter unterstützt. So werden bei Mastercarddie Transaktionsdaten tokenisiert, bevor Mastercard diese in unserem Auftrag an den Anbieter der gewähltenZahlungsmethode als separaten Verantwortlichen übermittelt. Token werden verwendet, um Transaktionenbeim Zahlungsdienstanbieter zu autorisieren und durchzuführen, und diese Token gewährleisten dieVertraulichkeit deiner personenbezogenen Daten. Auf diese Weise werden deine Kartendetails weder mit demHändler geteilt noch auf deinem Gerät gespeichert.
+Wenn du mit deiner N26 Karte eine Zahlung über eine digitale Geldbörse (wie Apple Pay, Google Pay; oder
+
+Samsung Pay und Garmin Pay über Mastercard Wallet Express) oder einen Online-Zahlungsdienst (wie
+
+Mastercard Click to Pay) tätigst, haben wir unseren Auftragsverarbeiter Mastercard Europe S.A., Chaussée de
+
+Tervuren 198/A, 1410 Waterloo, Belgien („Mastercard“) eingebunden, der uns im Rahmen der Verarbeitung der
+
+Transaktionsdaten zwecks Zahlungsabwicklung als Auftragsverarbeiter unterstützt. So werden bei Mastercard
+
+die Transaktionsdaten tokenisiert, bevor Mastercard diese in unserem Auftrag an den Anbieter der gewählten
+
+Zahlungsmethode als separaten Verantwortlichen übermittelt. Token werden verwendet, um Transaktionen
+
+beim Zahlungsdienstanbieter zu autorisieren und durchzuführen, und diese Token gewährleisten die
+
+Vertraulichkeit deiner personenbezogenen Daten. Auf diese Weise werden deine Kartendetails weder mit dem
+
+Händler geteilt noch auf deinem Gerät gespeichert.
 
 
 
-Die vorstehenden Datenverarbeitungsvorgänge (d.h. Bereitstellung der Transaktionsdaten sowie Tokenisierungund Übermittlung der tokenisierten Transaktionsdaten an den Anbieter der Zahlungsmethode) stützen wir aufden Vertrag zwischen uns und dir als Kunden der N26 gemäß Art. 6 (1) b) DSGVO.
+Die vorstehenden Datenverarbeitungsvorgänge (d.h. Bereitstellung der Transaktionsdaten sowie Tokenisierung
+
+und Übermittlung der tokenisierten Transaktionsdaten an den Anbieter der Zahlungsmethode) stützen wir auf
+
+den Vertrag zwischen uns und dir als Kunden der N26 gemäß Art. 6 (1) b) DSGVO.
 
 
 
-12\. Datenverarbeitung im Rahmen von Open Banking
+12. Datenverarbeitung im Rahmen von Open Banking
 
 12.1. Daten, die wir mit externen Anbietern teilen
 
-Wenn du einen externen Anbieter – wie beispielsweise eine andere Bank oder einen lizenziertenZahlungsauslöse- oder Kontoinformationsdienstleister – autorisierst, über regulierteOpen-Banking-Schnittstellen („Open Banking“) auf deine N26-Kontoinformationen zuzugreifen oder Zahlungenauszulösen, übermitteln wir relevante personenbezogene Daten an diesen Anbieter. Dies geschiehtbeispielsweise, wenn du eine Zahlung auslösen, Kontoinformationen abrufen oder die Verfügbarkeit vonGeldern bestätigen möchtest. Je nach angefordertem Service können die übermittelten Daten deineKontoinformationen, wie deine IBAN und deinen Kontostatus, sowie deine Kontostände undTransaktionshistorie umfassen.
+Wenn du einen externen Anbieter – wie beispielsweise eine andere Bank oder einen lizenzierten
+
+Zahlungsauslöse- oder Kontoinformationsdienstleister – autorisierst, über regulierte
+
+Open-Banking-Schnittstellen („Open Banking“) auf deine N26-Kontoinformationen zuzugreifen oder Zahlungen
+
+auszulösen, übermitteln wir relevante personenbezogene Daten an diesen Anbieter. Dies geschieht
+
+beispielsweise, wenn du eine Zahlung auslösen, Kontoinformationen abrufen oder die Verfügbarkeit von
+
+Geldern bestätigen möchtest. Je nach angefordertem Service können die übermittelten Daten deine
+
+Kontoinformationen, wie deine IBAN und deinen Kontostatus, sowie deine Kontostände und
+
+Transaktionshistorie umfassen.
 
 
 
-Wir teilen diese Daten, da dies erforderlich ist, um unseren gesetzlichen und regulatorischen Verpflichtungenzur Bereitstellung einer Kommunikationsschnittstelle für autorisierte Drittanbieter deiner Wahl nachzukommen(Art. 6 Abs. 1 lit. c) DSGVO) sowie um unseren Vertrag mit dir zu erfüllen (Art. 6 Abs. 1 lit. b) DSGVO).
+Wir teilen diese Daten, da dies erforderlich ist, um unseren gesetzlichen und regulatorischen Verpflichtungen
+
+zur Bereitstellung einer Kommunikationsschnittstelle für autorisierte Drittanbieter deiner Wahl nachzukommen
+
+(Art. 6 Abs. 1 lit. c) DSGVO) sowie um unseren Vertrag mit dir zu erfüllen (Art. 6 Abs. 1 lit. b) DSGVO).
 
 
 
 12.2. Daten, auf die wir bei externen Anbietern zugreifen
 
-Wenn du dich dafür entscheidest, ein externes Konto zu verknüpfen, und uns autorisierst, über Open Bankingauf deine Daten zuzugreifen, rufen wir relevante personenbezogene Daten von diesem Anbieter ab. Dies istbeispielsweise relevant, wenn du einen Kredit beantragst und dich dafür entscheidest, Daten von einer anderenBank oder einem anderen Zahlungsdienstleister zu teilen, wie in Abschnitt 27 näher beschrieben. Je nachUmfang deiner Autorisierung können die abgerufenen Daten deine Kontoinformationen, Kontostände undTransaktionshistorie umfassen.
+Wenn du dich dafür entscheidest, ein externes Konto zu verknüpfen, und uns autorisierst, über Open Banking
 
-Wir verarbeiten diese personenbezogenen Daten, soweit dies erforderlich ist, um einen Vertrag mit dir zuschließen oder zu erfüllen (Art. 6 Abs. 1 lit. b) DSGVO), sowie zur Wahrung unserer berechtigten Interessen ander Steuerung von Kreditrisiken (Art. 6 Abs. 1 lit. f) DSGVO).
+auf deine Daten zuzugreifen, rufen wir relevante personenbezogene Daten von diesem Anbieter ab. Dies ist
+
+beispielsweise relevant, wenn du einen Kredit beantragst und dich dafür entscheidest, Daten von einer anderen
+
+Bank oder einem anderen Zahlungsdienstleister zu teilen, wie in Abschnitt 27 näher beschrieben. Je nach
+
+Umfang deiner Autorisierung können die abgerufenen Daten deine Kontoinformationen, Kontostände und
+
+Transaktionshistorie umfassen.
+
+Wir verarbeiten diese personenbezogenen Daten, soweit dies erforderlich ist, um einen Vertrag mit dir zu
+
+schließen oder zu erfüllen (Art. 6 Abs. 1 lit. b) DSGVO), sowie zur Wahrung unserer berechtigten Interessen an
+
+der Steuerung von Kreditrisiken (Art. 6 Abs. 1 lit. f) DSGVO).
 
 
 
-Nach dem geltenden Open-Banking-Rechtsrahmen bleibt unser fortlaufender Zugriff auf dein externes Kontofür bis zu 180 Tage aktiv, bevor eine erneute Authentifizierung erforderlich ist. Du kannst diesen Zugriffjederzeit in deiner N26-App oder direkt bei deinem externen Anbieter widerrufen. Der Widerruf des Zugriffsverhindert die Erhebung neuer Daten, berührt jedoch nicht die weitere Verarbeitung bereits abgerufenerDaten, soweit wir gesetzlich verpflichtet oder berechtigt sind, diese zu Kreditrisiko- und Compliance-Zweckenaufzubewahren.
+Nach dem geltenden Open-Banking-Rechtsrahmen bleibt unser fortlaufender Zugriff auf dein externes Konto
+
+für bis zu 180 Tage aktiv, bevor eine erneute Authentifizierung erforderlich ist. Du kannst diesen Zugriff
+
+jederzeit in deiner N26-App oder direkt bei deinem externen Anbieter widerrufen. Der Widerruf des Zugriffs
+
+verhindert die Erhebung neuer Daten, berührt jedoch nicht die weitere Verarbeitung bereits abgerufener
+
+Daten, soweit wir gesetzlich verpflichtet oder berechtigt sind, diese zu Kreditrisiko- und Compliance-Zwecken
+
+aufzubewahren.
 
 
 
-Um eine sichere Verbindung zu deinem gewählten externen Anbieter herzustellen, arbeiten wir mit der PlaidB.V., Muiderstraat 1, 1011 PZ Amsterdam, Niederlande („Plaid“), zusammen. Die Schnittstelle von Plaid ist in dieN26-App integriert und stellt die technische Infrastruktur bereit, um dein Konto zu verknüpfen und die Datenan uns zu übermitteln. Plaid ist ein in der EU lizenzierter Kontoinformationsdienstleister und agiert hinsichtlichseiner Verbindungs- und Übermittlungsdienste als unabhängiger Verantwortlicher. Weitere Informationen
+Um eine sichere Verbindung zu deinem gewählten externen Anbieter herzustellen, arbeiten wir mit der Plaid
+
+B.V., Muiderstraat 1, 1011 PZ Amsterdam, Niederlande („Plaid“), zusammen. Die Schnittstelle von Plaid ist in die
+
+N26-App integriert und stellt die technische Infrastruktur bereit, um dein Konto zu verknüpfen und die Daten
+
+an uns zu übermitteln. Plaid ist ein in der EU lizenzierter Kontoinformationsdienstleister und agiert hinsichtlich
+
+seiner Verbindungs- und Übermittlungsdienste als unabhängiger Verantwortlicher. Weitere Informationen
 
 darüber, wie Plaid deine Daten verarbeitet, findest du in der Datenschutzerklärung von Plaid.
 
 
 
-13\. Datenübermittlung im Rahmen des Stripe Top Up Features
+13. Datenübermittlung im Rahmen des Stripe Top Up Features
 
-Das Stripe Top Up Feature (nachfolgend: „Top Up Feature“) ist für Kunden eine einfache Methode, umumgehend Geld auf ihr Konto einzuzahlen. Stripe Payments Europe Ltd. (nachfolgend: „Stripe“), The OneBuilding, 1 Grand Canal Street Lower, Dublin 2, Irland, stellt als Verarbeiter die technische Einrichtung undIntegration mit den betreffenden Zahlungsverarbeitern bereit. Um das Top Up Feature nutzen zu können,übermittelt N26 Informationen über Zahlungsdetails (Name des Karteninhabers, E-Mail-Adresse, einmaligeKundenkennung, Auftrags-ID, Kontodaten, Zahlungskarteninformationen, Ablaufdatum der Karte, CVC-Code,Datum, Uhrzeit und Betrag der Transaktion, Händlername/ID und Standort) an Stripe. Zudem verarbeitet Stripedeine Daten, um seinen gesetzlichen Verpflichtungen als getrennter Verantwortlicher nachzukommen, wie etwadie Überprügfung betrügerischer Zahlungstransaktionen, Know-Your-Customer-Verpflichtungen undMaßnahmen zur Bekämpfung von Geldwäsche. Stripe und N26 tauschen lediglich anonymisierte Token aus.N26 sieht oder speichert zu keinem Zeitpunkt die Informationen der für die Einzahlung verwendeten Karte. DieNutzung der Top Up Feature ist für berechtigte Kunden im Rahmen deines Vertrags mit N26 komplett freiwillig,und die entsprechende Datenverarbeitung erfolgt auf der Grundlage von Art. 6 (1) b) DSGVO.
+Das Stripe Top Up Feature (nachfolgend: „Top Up Feature“) ist für Kunden eine einfache Methode, um
 
+umgehend Geld auf ihr Konto einzuzahlen. Stripe Payments Europe Ltd. (nachfolgend: „Stripe“), The One
 
+Building, 1 Grand Canal Street Lower, Dublin 2, Irland, stellt als Verarbeiter die technische Einrichtung und
 
-14\. Datenverarbeitung im Rahmen von N26 Crypto Service
+Integration mit den betreffenden Zahlungsverarbeitern bereit. Um das Top Up Feature nutzen zu können,
 
-Um dir den N26 Crypto Service zur Verfügung stellen zu können, damit du die von Bitpanda GmbH,Stella-Klein-Löw-Weg 17, 1020 Wien, Österreich („Bitpanda“) bereitgestellten Krypto-Handelsdienste innerhalbdeiner N26-App nutzen kannst, verarbeiten wir zur Vorbereitung des dafür mit dir abzuschließenden Vertragesund auf dessen Grundlage die folgenden Daten (Art. 6 (1) b) DSGVO):
+übermittelt N26 Informationen über Zahlungsdetails (Name des Karteninhabers, E-Mail-Adresse, einmalige
 
+Kundenkennung, Auftrags-ID, Kontodaten, Zahlungskarteninformationen, Ablaufdatum der Karte, CVC-Code,
 
+Datum, Uhrzeit und Betrag der Transaktion, Händlername/ID und Standort) an Stripe. Zudem verarbeitet Stripe
 
-Daten, die erhoben werden, wenn du ein N26 Crypto Service Konto erstellst: Dein Name, deine E-Mail-Adresse,deine Mobiltelefonnummer, dein Geburtsdatum, dein Geburtsort, deine Anschrift, dein steuerlicher Wohnsitzund Steuer-ID(s), dein Geschlecht, deine Staatsangehörigkeit, deine Kunden-ID;
+deine Daten, um seinen gesetzlichen Verpflichtungen als getrennter Verantwortlicher nachzukommen, wie etwa
 
+die Überprügfung betrügerischer Zahlungstransaktionen, Know-Your-Customer-Verpflichtungen und
 
+Maßnahmen zur Bekämpfung von Geldwäsche. Stripe und N26 tauschen lediglich anonymisierte Token aus.
 
-Daten, die von dir im Rahmen der Anmeldung zum N26 Crypto Service erhoben werden: DeineEinkommensquellen für Investitionen in Kryptowährungen, dein derzeitiger Beschäftigungsstatus, deinjährliches Nettoeinkommen, dein ungefähres Nettovermögen, deine voraussichtliche Gesamtinvestition pro
+N26 sieht oder speichert zu keinem Zeitpunkt die Informationen der für die Einzahlung verwendeten Karte. Die
 
-Jahr, deine Kenntnisse und Erfahrungen mit Investitionen; deine Kenntnisse über die potenziellen Risiken undVerpflichtungen von Aktien und Derivaten.
+Nutzung der Top Up Feature ist für berechtigte Kunden im Rahmen deines Vertrags mit N26 komplett freiwillig,
 
-
-
-Wir verarbeiten diese Daten auch im Auftrag von Bitpanda (Art. 28 DSGVO) und übermitteln sie an Bitpandaund an die Bitpanda Asset Management GmbH, damit Bitpanda deinen N26 Crypto Service einrichten kann.Gemäß deiner Anfrage erfolgt diese Verarbeitung zum Zweck des Vertragsabschlusses gemäß Art. 6 (1) b)DSGVO.
-
-
-
-Wenn du deinen N26 Crypto Service nutzt, verarbeiten wir deine personenbezogenen Daten imZusammenhang mit Anlageaufträgen und Transaktionen, die du auf deinem N26 Crypto-Konto durchführenmöchtest (einschließlich Investitionsplänen). Wir übermitteln diesbezügliche Daten an Bitpanda, damit Bitpandadeine Aufträge und Transaktionen als separater Verantwortlicher ausführen kann. Diese Verarbeitung erfolgtauf Grundlage deiner Vereinbarung mit Bitpanda, gemäß Art. 6 (1) b) DSGVO.
-
-N26 bleibt der Verantwortliche für die Verarbeitung deiner personenbezogenen Daten, um dir diese Funktion indeiner N26 App bereitzustellen. Wenn du dich für den N26 Crypto Service anmeldest, wird automatisch einVerrechnungskonto („Portfolio Cash Space“) erstellt. Dieses ist darauf ausgelegt, dir eine klare Trennungzwischen deinem Anlagekapital und deinen alltäglichen Ausgaben zu ermöglichen. Die Verarbeitungpersonenbezogener Daten im Zusammenhang mit dem Portfolio Cash Space erfolgt gemäß Art. 6 (1) b) DSGVOauf Grundlage der Geschäftsbedingungen, die du mit N26 abgeschlossen hast. Die in dieserDatenschutzerklärung enthaltenen Informationen zur Nutzung deines Hauptkontos gelten auch für dieseVerarbeitung personenbezogener Daten durch N26 als Verantwortlicher.
+und die entsprechende Datenverarbeitung erfolgt auf der Grundlage von Art. 6 (1) b) DSGVO.
 
 
 
-15\. Datenverarbeitung im Rahmen von N26 Aktien \& ETFs
+14. Datenverarbeitung im Rahmen von N26 Crypto Service
 
-Damit du N26 Aktien \& ETFs (Exchange-Traded Funds), einschließlich ETCs (Exchange-Traded Commodities) unddie Trading-Angebote der Upvest Securities GmbH, Schlesische Straße 33/34, 10997 Berlin ("Upvest") innerhalbdeiner N26 App nutzen kannst, verarbeiten N26 und Upvest deine personenbezogenen Daten.
+Um dir den N26 Crypto Service zur Verfügung stellen zu können, damit du die von Bitpanda GmbH,
+
+Stella-Klein-Löw-Weg 17, 1020 Wien, Österreich („Bitpanda“) bereitgestellten Krypto-Handelsdienste innerhalb
+
+deiner N26-App nutzen kannst, verarbeiten wir zur Vorbereitung des dafür mit dir abzuschließenden Vertrages
+
+und auf dessen Grundlage die folgenden Daten (Art. 6 (1) b) DSGVO):
 
 
 
-Upvest ist für die Verarbeitung deiner personenbezogenen Daten zur Ausführung der von dir über die N26 Apperteilten Aufträge und Transaktionen verantwortlich (einschließlich dem Abonnement von verschiedenen Arten
+Daten, die erhoben werden, wenn du ein N26 Crypto Service Konto erstellst: Dein Name, deine E-Mail-Adresse,
+
+deine Mobiltelefonnummer, dein Geburtsdatum, dein Geburtsort, deine Anschrift, dein steuerlicher Wohnsitz
+
+und Steuer-ID(s), dein Geschlecht, deine Staatsangehörigkeit, deine Kunden-ID;
+
+
+
+Daten, die von dir im Rahmen der Anmeldung zum N26 Crypto Service erhoben werden: Deine
+
+Einkommensquellen für Investitionen in Kryptowährungen, dein derzeitiger Beschäftigungsstatus, dein
+
+jährliches Nettoeinkommen, dein ungefähres Nettovermögen, deine voraussichtliche Gesamtinvestition pro
+
+Jahr, deine Kenntnisse und Erfahrungen mit Investitionen; deine Kenntnisse über die potenziellen Risiken und
+
+Verpflichtungen von Aktien und Derivaten.
+
+
+
+Wir verarbeiten diese Daten auch im Auftrag von Bitpanda (Art. 28 DSGVO) und übermitteln sie an Bitpanda
+
+und an die Bitpanda Asset Management GmbH, damit Bitpanda deinen N26 Crypto Service einrichten kann.
+
+Gemäß deiner Anfrage erfolgt diese Verarbeitung zum Zweck des Vertragsabschlusses gemäß Art. 6 (1) b)
+
+DSGVO.
+
+
+
+Wenn du deinen N26 Crypto Service nutzt, verarbeiten wir deine personenbezogenen Daten im
+
+Zusammenhang mit Anlageaufträgen und Transaktionen, die du auf deinem N26 Crypto-Konto durchführen
+
+möchtest (einschließlich Investitionsplänen). Wir übermitteln diesbezügliche Daten an Bitpanda, damit Bitpanda
+
+deine Aufträge und Transaktionen als separater Verantwortlicher ausführen kann. Diese Verarbeitung erfolgt
+
+auf Grundlage deiner Vereinbarung mit Bitpanda, gemäß Art. 6 (1) b) DSGVO.
+
+
+
+N26 bleibt der Verantwortliche für die Verarbeitung deiner personenbezogenen Daten, um dir diese Funktion in
+
+deiner N26 App bereitzustellen. Wenn du dich für den N26 Crypto Service anmeldest, wird automatisch ein
+
+Verrechnungskonto („Portfolio Cash Space“) erstellt. Dieses ist darauf ausgelegt, dir eine klare Trennung
+
+zwischen deinem Anlagekapital und deinen alltäglichen Ausgaben zu ermöglichen. Die Verarbeitung
+
+personenbezogener Daten im Zusammenhang mit dem Portfolio Cash Space erfolgt gemäß Art. 6 (1) b) DSGVO
+
+auf Grundlage der Geschäftsbedingungen, die du mit N26 abgeschlossen hast. Die in dieser
+
+Datenschutzerklärung enthaltenen Informationen zur Nutzung deines Hauptkontos gelten auch für diese
+
+Verarbeitung personenbezogener Daten durch N26 als Verantwortlicher.
+
+
+
+15. Datenverarbeitung im Rahmen von N26 Aktien \& ETFs
+
+Damit du N26 Aktien \& ETFs (Exchange-Traded Funds), einschließlich ETCs (Exchange-Traded Commodities) und
+
+die Trading-Angebote der Upvest Securities GmbH, Schlesische Straße 33/34, 10997 Berlin ("Upvest") innerhalb
+
+deiner N26 App nutzen kannst, verarbeiten N26 und Upvest deine personenbezogenen Daten.
+
+
+
+Upvest ist für die Verarbeitung deiner personenbezogenen Daten zur Ausführung der von dir über die N26 App
+
+erteilten Aufträge und Transaktionen verantwortlich (einschließlich dem Abonnement von verschiedenen Arten
 
 von Fonds). Es gelten die Allgemeinen Geschäftsbedingungen von Upvest und die Datenschutzhinweise von
 
@@ -462,91 +1154,317 @@ Auftragsverarbeiter von Upvest im Sinne des Art. 28 DSGVO für die folgenden Zwe
 
 
 
-● Prüfung der Teilnahmeberechtigung: Die Nutzung von N26 Aktien \& ETFs ist für registrierte Kundenvöllig freiwillig. Die Prüfung der Berechtigung erfolgt gemäß den für dieses Produkt geltendenGeschäftsbedingungen und ist ein notwendiger Schritt vor dem Abschluss des Vertrages. Zu diesemZweck verarbeiten wir Informationen wie deinen steuerlichen Wohnsitz und deinen N26-Kontostatus.
+● Prüfung der Teilnahmeberechtigung: Die Nutzung von N26 Aktien \& ETFs ist für registrierte Kunden
+
+völlig freiwillig. Die Prüfung der Berechtigung erfolgt gemäß den für dieses Produkt geltenden
+
+Geschäftsbedingungen und ist ein notwendiger Schritt vor dem Abschluss des Vertrages. Zu diesem
+
+Zweck verarbeiten wir Informationen wie deinen steuerlichen Wohnsitz und deinen N26-Kontostatus.
 
 
 
-● Einrichtung eines Kontos bei Upvest gemäß den Allgemeinen Geschäftsbedingungen. Zu diesemZweck verarbeiten wir die folgende Informationen:
+● Einrichtung eines Kontos bei Upvest gemäß den Allgemeinen Geschäftsbedingungen. Zu diesem
 
-○ Informationen, die bei der Eröffnung deines N26-Kontos von dir erhoben wurden und die für dieEinrichtung deines Kontos bei Upvest erforderlich sind: Datum deines Identifizierungsverfahrens, deinvollständiger Name, deine E-Mail-Adresse, deine Mobiltelefonnummer, dein Geburtsdatum, deinGeburtsort, deine Anschrift, dein steuerlicher Wohnsitz, dein Geschlecht, deineStaatsangehörigkeit(en), eine Kopie deines Ausweisdokumentes und die Art des Ausweisdokumentes,die Nummer, das Ausstellungsdatum und das Ablaufdatum des Ausweisdokumentes, Fotos, die imRahmen des Identifizierungsverfahrens gemacht wurden.
+Zweck verarbeiten wir die folgende Informationen:
 
-○ Bestätigung der folgenden Informationen für Steuererklärungszwecke: steuerlicher Wohnsitz,Steuer-ID und geltende Steuerbefreiungen. Bitte beachte, dass du, wenn dein steuerlicher Wohnsitzund deine Steuer-ID nicht korrekt sind oder dein Identifizierungsverfahren älter als 24 Monate ist, eineBestätigung erforderlich ist, dass du immer noch in Deutschland steuerlich ansässig bist und deineSteuer-ID noch gültig ist - dazu kann es erforderlich sein, dass zusätzliche Informationen erhobenwerden.
+○ Informationen, die bei der Eröffnung deines N26-Kontos von dir erhoben wurden und die für die
 
+Einrichtung deines Kontos bei Upvest erforderlich sind: Datum deines Identifizierungsverfahrens, dein
 
+vollständiger Name, deine E-Mail-Adresse, deine Mobiltelefonnummer, dein Geburtsdatum, dein
 
-● Ausführung deiner Aufträge und Transaktionen durch Upvest: Verarbeitung der erforderlichenInformationen im Zusammenhang mit deinen Aufträgen und Transaktionen, d. h. Betrag, Art undHäufigkeit (insbesondere im Fall von Investitionsplänen) der von Ihnen erteilten Aufträge undTransaktionen. Dies schließt auch alle verschiedenen Arten von Fonds ein, auf die du abonniert hast.
+Geburtsort, deine Anschrift, dein steuerlicher Wohnsitz, dein Geschlecht, deine
 
+Staatsangehörigkeit(en), eine Kopie deines Ausweisdokumentes und die Art des Ausweisdokumentes,
 
+die Nummer, das Ausstellungsdatum und das Ablaufdatum des Ausweisdokumentes, Fotos, die im
 
-● Erfüllung gesetzlicher Verpflichtungen: Verarbeitung personenbezogener Daten zur Erfüllung derfür Upvest geltenden gesetzlichen Verpflichtungen, wie z. B. die Beurteilung Ihres Wissensstands inBezug auf den Handel, die Überwachung von Zahlungsvorgängen im Hinblick auf betrügerischeTransaktionen, die Verpflichtung zur Feststellung der Kundenidentität und die Überprüfung zurBekämpfung von Geldwäsche (hauptsächlich aufgrund der Verordnung (EU) Nr. 600/2014 desEuropäischen Parlaments und des Rates vom 15. Mai 2014 über Märkte für Finanzinstrumente und zurÄnderung der Verordnung (EU) Nr. 648/2012 („MiFIR"), die Richtlinie über Märkte fürFinanzinstrumente II – Richtlinie 2014/65/EU („MiFID II“) und des GwG).
+Rahmen des Identifizierungsverfahrens gemacht wurden.
 
+○ Bestätigung der folgenden Informationen für Steuererklärungszwecke: steuerlicher Wohnsitz,
 
+Steuer-ID und geltende Steuerbefreiungen. Bitte beachte, dass du, wenn dein steuerlicher Wohnsitz
 
-N26 bleibt für die Verarbeitung deiner personenbezogenen Daten verantwortlich für die Bereitstellung dieserFunktion in deiner N26-App. Bei der Anmeldung für N26 Stocks \& ETFs wird automatisch einVerrechnungskonto („Portfolio Cash Space“) erstellt. Dieses ist darauf ausgelegt, dir eine klare Trennungdeines Geldes für Investitionen von deinen alltäglichen Ausgaben zu ermöglichen. Die Verarbeitungpersonenbezogener Daten im Rahmen des Portfolio Cash Space erfolgt gemäß Art. 6 (1) b) DSGVO aufGrundlage der Geschäftsbedingungen, die du mit N26 abgeschlossen hast. Die in dieser Datenschutzerklärungenthaltenen Informationen über die Nutzung deines Hauptkontos gelten für die Verarbeitungpersonenbezogener Daten durch N26 als Verantwortlicher. N26 wird deine Daten auch als Verantwortlicherverarbeiten, um die unmittelbar auf N26 anwendbaren gesetzlichen Verpflichtungen aus der MiFIR, MiFID II unddem GWG zu erfüllen, gemäß Art. 6 (1) c) DSGVO.
+und deine Steuer-ID nicht korrekt sind oder dein Identifizierungsverfahren älter als 24 Monate ist, eine
 
+Bestätigung erforderlich ist, dass du immer noch in Deutschland steuerlich ansässig bist und deine
 
+Steuer-ID noch gültig ist - dazu kann es erforderlich sein, dass zusätzliche Informationen erhoben
 
-16\. Datenverarbeitung im Rahmen des Insights Features
-
-Das Insights Feature steht in der App zur Verfügung. Das Feature ordnet deine Transaktionen/Zahlungen undstellt deine Ausgaben in unterschiedlichen Kategorien grafisch dar, um dir wertvolle Einblicke in deinZahlungsverhalten zu geben. Damit wir dir das Insights Feature in der App zur Verfügung stellen können,verarbeiten wir im Rahmen deines Vertrags mit N26 Transaktionsdaten (also Daten, die sich auf SenderIn undEmpfängerIn einer Transaktion beziehen, z.B. Name des Händlers, Transaktionsbetrag, Betreff/Hashtag derTransaktion) und Daten, die sich auf bestimmte Aktionen des Nutzers/der Nutzerin beziehen (also Hashtags, dievom Nutzer/der Nutzerin zur Kategorisierung der Ausgaben erstellt wurden), wobei die jeweiligeDatenverarbeitung auf Art. 6 (1) b) DSGVO beruht.
-
-
-
-17\. Datenverarbeitung im Rahmen des KI-Insights Features
-
-KI-Insights ist eine optionale Funktion in deiner N26 App, die künstliche Intelligenz („KI”) nutzt, um deine letztenTransaktionen und Kontonutzung zu analysieren und dir personalisierte Insights anzuzeigen. Diese können
-
-Einblicke in dein Ausgabeverhalten oder Vorschläge zu N26 Produkten und Services enthalten, die für dichrelevant sein könnten.
+werden.
 
 
 
-Um diese Insights zu erstellen und anzuzeigen, verarbeiten wir Daten aus deinen letzten bis zu 50Transaktionen, einschließlich des Transaktionsbetrages, Datums, Typs, Status, des Namens des Absenders,Empfängers oder Händlers, der Händlerkategorie und, sofern verfügbar, des Standorts des Händlers.Außerdem verarbeiten wir deinen Kontostand (einschließlich, sofern vorhanden, der Kontostände in deinenSpaces und deinem Tagesgeldkonto) und Informationen über deine Nutzung von N26 Produkten und Services.
+● Ausführung deiner Aufträge und Transaktionen durch Upvest: Verarbeitung der erforderlichen
+
+Informationen im Zusammenhang mit deinen Aufträgen und Transaktionen, d. h. Betrag, Art und
+
+Häufigkeit (insbesondere im Fall von Investitionsplänen) der von Ihnen erteilten Aufträge und
+
+Transaktionen. Dies schließt auch alle verschiedenen Arten von Fonds ein, auf die du abonniert hast.
 
 
 
-Deine personenbezogenen Daten werden zum Zweck der Erstellung und Anzeige personalisierter Insightsmithilfe der KI in deiner N26 App verarbeitet, auf Grundlage deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Dukannst deine Einwilligung jederzeit in den Einstellungen der N26 App über Home \> Personalisieren \> KI-Insights\> Deaktivierung des entsprechenden Toggles widerrufen.
+● Erfüllung gesetzlicher Verpflichtungen: Verarbeitung personenbezogener Daten zur Erfüllung der
+
+für Upvest geltenden gesetzlichen Verpflichtungen, wie z. B. die Beurteilung Ihres Wissensstands in
+
+Bezug auf den Handel, die Überwachung von Zahlungsvorgängen im Hinblick auf betrügerische
+
+Transaktionen, die Verpflichtung zur Feststellung der Kundenidentität und die Überprüfung zur
+
+Bekämpfung von Geldwäsche (hauptsächlich aufgrund der Verordnung (EU) Nr. 600/2014 des
+
+Europäischen Parlaments und des Rates vom 15. Mai 2014 über Märkte für Finanzinstrumente und zur
+
+Änderung der Verordnung (EU) Nr. 648/2012 („MiFIR"), die Richtlinie über Märkte für
+
+Finanzinstrumente II – Richtlinie 2014/65/EU („MiFID II“) und des GwG).
 
 
 
-Wir speichern die für diese Funktion verarbeiteten Daten bis zu sechs Monate, um den ordnungsgemäßenBetrieb sicherzustellen und die Leistung der Funktion zu optimieren. Diese Verarbeitung erfolgt auf Grundlageunseres berechtigten Interesses an der Verbesserung unserer Servicequalität und der Nutzererfahrung (Art. 6Abs. 1 lit. f DSGVO). Wenn du deine Einwilligung widerrufst, werden die Daten unverzüglich gelöscht.
+N26 bleibt für die Verarbeitung deiner personenbezogenen Daten verantwortlich für die Bereitstellung dieser
+
+Funktion in deiner N26-App. Bei der Anmeldung für N26 Stocks \& ETFs wird automatisch ein
+
+Verrechnungskonto („Portfolio Cash Space“) erstellt. Dieses ist darauf ausgelegt, dir eine klare Trennung
+
+deines Geldes für Investitionen von deinen alltäglichen Ausgaben zu ermöglichen. Die Verarbeitung
+
+personenbezogener Daten im Rahmen des Portfolio Cash Space erfolgt gemäß Art. 6 (1) b) DSGVO auf
+
+Grundlage der Geschäftsbedingungen, die du mit N26 abgeschlossen hast. Die in dieser Datenschutzerklärung
+
+enthaltenen Informationen über die Nutzung deines Hauptkontos gelten für die Verarbeitung
+
+personenbezogener Daten durch N26 als Verantwortlicher. N26 wird deine Daten auch als Verantwortlicher
+
+verarbeiten, um die unmittelbar auf N26 anwendbaren gesetzlichen Verpflichtungen aus der MiFIR, MiFID II und
+
+dem GWG zu erfüllen, gemäß Art. 6 (1) c) DSGVO.
 
 
 
-18\. Datenverarbeitung bei der Anzeige von In-App Updates
+16. Datenverarbeitung im Rahmen des Insights Features
 
-Wenn du die App nutzt, werden sogenannte In-App Updates angezeigt. Die In-App Updates sollen dich überInhalte deines Vertrags, neue Funktionsweisen der App oder App-Updates und -Releases informieren und dirsomit Hinweise für eine optimierte Nutzung der App liefern. Um dir die für dich relevanten In-App Updatesanzeigen zu können, verarbeiten wir deine Nutzer- und Transaktionsdaten (z.B. kürzlich getätigte Einzahlungen,Zahlungen, Abhebungen, Freundeseinladungen). Wir verarbeiten deine Daten, soweit dies zur Anzeige von fürdich relevanten Informationen über den mit N26 bestehenden Vertrag oder die verbesserte Nutzung oder neueFunktionsweisen in der App erforderlich ist (Art. 6 (1) b) DSGVO).
+Das Insights Feature steht in der App zur Verfügung. Das Feature ordnet deine Transaktionen/Zahlungen und
 
+stellt deine Ausgaben in unterschiedlichen Kategorien grafisch dar, um dir wertvolle Einblicke in dein
 
+Zahlungsverhalten zu geben. Damit wir dir das Insights Feature in der App zur Verfügung stellen können,
 
-Darüber hinaus kannst du über die In-App Updates Informationen zu unseren neuen im Zusammenhang mitder App stehenden Diensten und Produkten finden. Um dir die für dich relevanten In-App Updates anzeigen zukönnen, werden deine Nutzer- und Transaktionsdaten verarbeitet (z.B. kürzlich getätigte Einzahlungen,Abhebungen, Zahlungen, Freundeseinladungen). Wir verarbeiten deine Daten im Rahmen unseres berechtigtenInteresses daran, dich über neu in unserer App eingefügten Dienste und Produkte zu informieren, soweit dieserforderlich ist, damit wir dir neue Funktionen, Dienste und Produkte anzeigen können, damit du diese beiInteresse nutzen kannst (Art. 6 (1) f) DSGVO). Nähere Informationen zum berechtigten Interesse alsRechtsgrundlage für die Datenverarbeitung findest du in Abschnitt II. oben.
+verarbeiten wir im Rahmen deines Vertrags mit N26 Transaktionsdaten (also Daten, die sich auf SenderIn und
 
+EmpfängerIn einer Transaktion beziehen, z.B. Name des Händlers, Transaktionsbetrag, Betreff/Hashtag der
 
+Transaktion) und Daten, die sich auf bestimmte Aktionen des Nutzers/der Nutzerin beziehen (also Hashtags, die
 
-19\. Datenverarbeitung bei Verwendung des Customer Chats
+vom Nutzer/der Nutzerin zur Kategorisierung der Ausgaben erstellt wurden), wobei die jeweilige
 
-Wenn du über unseren Customer Chat auf unserer Website oder in unserer App vertragliche Angelegenheitenmit uns besprichts (z.B. Informationen über deinem Konto oder deinen Transaktionen), werden deineIP-Adresse sowie solche Informationen von dir erhoben und verarbeitet, die du uns selbst im Rahmen deinerChat-Kommunikation mitteilst. Das gilt insoweit als dies notwendig ist, damit N26 dir die Produkte und Diensteim Rahmen des Vertrags zwischen dir und N26 zur Verfügung stellen kann, oder insoweit dies zurDurchführung vorvertraglicher Maßnahmen von N26 erforderlich oder von dir angefragt wurde, gemäß Art. 6(1) b) DSGVO.
-
-Darüber hinaus verarbeiten wir deine Daten im Rahmen unseres berechtigten Interesses, soweit dies zurBeantwortung deiner allgemeinen Fragen zu unseren Diensten und Produkten erforderlich ist oder um dir zuhelfen, Informationen zu unseren neuen im Zusammenhang mit der App stehenden Diensten und Produktenzu finden, damit du diese bei Interesse nutzen kannst, Art. 6 (1) f) DSGVO. Nähere Informationen zumberechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung findest du in Abschnitt II. oben.
-
-
-
-20\. Datenverarbeitung bei der Übermittlung einer Betrugsmeldung über dasWebformular
-
-Bei der Übermittlung einer Betrugsmeldung auf unserer Webseite werden dein Name und deine IBAN erhobenund verarbeitet, soweit dies erforderlich ist, damit N26 die betrügerische Transaktion mit hoher Sicherheitidentifizieren kann. Das ist der Fall wenn es mehrere Transaktionen mit demselben Betrag mit demselbenDatum oder eine Diskrepanz im Transaktionszeitpunkt gibt. Falls du einen Aspekt weiter klären und die Qualitätdes Berichts verbessern möchtest, verarbeiten wir auch die personenbezogenen Daten, die du inFreitextfeldern des Formulars angibst. Wir verarbeiten diese Daten im Rahmen unserer Ermittlungen zurBekämpfung von Finanzkriminalität auf Grundlage unseres berechtigten Interesses an der Einhaltung unserergesetzlichen Verpflichtungen zur Betrugsprävention gemäß Art. 6 (1) f) DSGVO. Nähere Informationen zumberechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung findest du in Abschnitt II. oben.
+Datenverarbeitung auf Art. 6 (1) b) DSGVO beruht.
 
 
 
-21. Datenverarbeitung im Rahmen transaktionaler \& informativerKommunikation
+17. Datenverarbeitung im Rahmen des KI-Insights Features
 
-Wir verwenden transaktionale E-Mails, SMS, Briefe, In-App-Nachrichten und Push-Nachrichten, um dich überTransaktionen, Abhebungen oder andere wichtige im Zusammenhang mit deiner Nutzung unserer Produkteund Dienstleistungen stehenden Prozesse zu informieren. Wir senden dir diese transaktionalen E-Mails, SMS,Briefe, In-App Nachrichten und Push-Nachrichten nur, wenn die Datenverarbeitung gem. Art. 6 (1) b) DSGVO zurVertragserfüllung erforderlich ist.
+KI-Insights ist eine optionale Funktion in deiner N26 App, die künstliche Intelligenz („KI”) nutzt, um deine letzten
+
+Transaktionen und Kontonutzung zu analysieren und dir personalisierte Insights anzuzeigen. Diese können
+
+Einblicke in dein Ausgabeverhalten oder Vorschläge zu N26 Produkten und Services enthalten, die für dich
+
+relevant sein könnten.
 
 
 
-Wir nutzen auch informative Emails, In-App-Nachrichten und Push-Nachrichten, um dich über andere relevanteInformationen im Zusammenhang mit deiner Nutzung unserer Produkte und Dienstleistungen zu informieren.Bei einigen informativen E-Mails, In-App-Nachrichten und Push-Nachrichten analysieren wir deinNutzerverhalten (Sign-up Status bei N26, kürzlich getätigte Transaktionen, Abhebungen, Interaktion mitangebotenen Dienstleistungen wie z.B. Freundeseinladungen), um dir andere relevante Informationen überdiese Vorgänge per E-Mail, In-App-Nachrichten oder Push-Nachrichten zu senden. Zu diesem Zweck nutzen wirKundensegmentierung auf der Grundlage unseres berechtigten Interesses gemäß Art. 6 (1) f DSGVO, dirInformationen zu senden, die für dich relevant sind. Wir senden dir diese E-Mails, In-App-Nachrichten undPush-Nachrichten im Rahmen unserer berechtigten Interessen, um dich über Transaktionen, Abhebungen undandere relevante Informationen im Zusammenhang mit deiner Nutzung unserer App zu informieren, soweit dieBereitstellung dieser Informationen erforderlich ist, gemäß Art. 6 (1) f) DSGVO. Nähere Informationen zumberechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung findest du in Abschnitt II. oben. Dukannst der Verarbeitung deiner personenbezogenen Daten zum Erhalt informativer Emails, In-App Nachrichtenund Push-Nachrichten in den App-Einstellungen widersprechen. Wähle dazu in der N26 App \> Mein Konto \>Einstellungen \> App-Einstellungen \> Kommunikation und deaktiviere den entsprechenden Toggle. Für alleanderen Kommunikationswege und dein Recht, der Verarbeitung deiner Daten zur Kundensegmentierung zuwidersprechen, siehe bitte Abschnitt XV.2 unten.
+Um diese Insights zu erstellen und anzuzeigen, verarbeiten wir Daten aus deinen letzten bis zu 50
 
-22\. Datenverarbeitung im Rahmen von „N26 Versicherungen“
+Transaktionen, einschließlich des Transaktionsbetrages, Datums, Typs, Status, des Namens des Absenders,
 
-In Zusammenarbeit mit simplesurance GmbH, Hallesches Ufer 60, 10963 Berlin (nachfolgend:„Simplesurance“) bieten wir N26 Kunden als individuelle Zusatzoptionen „N26 Versicherungen“ an. ZumZwecke der Durchführung dieses Dienstes übermitteln wir die hinsichtlich deiner personenbezogenenInformationen erhobenen Daten sowie deine Versicherungsdaten, also deinen Vor- und Nachnamen, deineMeldeadresse, Steueridentifikationsnummer, deine an N26 mitgeteilte E-Mail-Adresse, Identifizierungsnummerund andere Informationen über den versicherten Gegenstand, gemäß Art. 6 (1) f) DSGVO an Simplesurance,wobei Simplesurance als getrennter Verantwortlicher agiert. Simplesurance kann die erhobenen Daten an denVersicherer übermitteln. Weitere Informationen findest du in der Datenschutzrichtlinie von Simplesurance, die
+Empfängers oder Händlers, der Händlerkategorie und, sofern verfügbar, des Standorts des Händlers.
+
+Außerdem verarbeiten wir deinen Kontostand (einschließlich, sofern vorhanden, der Kontostände in deinen
+
+Spaces und deinem Tagesgeldkonto) und Informationen über deine Nutzung von N26 Produkten und Services.
+
+
+
+Deine personenbezogenen Daten werden zum Zweck der Erstellung und Anzeige personalisierter Insights
+
+mithilfe der KI in deiner N26 App verarbeitet, auf Grundlage deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Du
+
+kannst deine Einwilligung jederzeit in den Einstellungen der N26 App über Home \> Personalisieren \> KI-Insights
+
+\> Deaktivierung des entsprechenden Toggles widerrufen.
+
+
+
+Wir speichern die für diese Funktion verarbeiteten Daten bis zu sechs Monate, um den ordnungsgemäßen
+
+Betrieb sicherzustellen und die Leistung der Funktion zu optimieren. Diese Verarbeitung erfolgt auf Grundlage
+
+unseres berechtigten Interesses an der Verbesserung unserer Servicequalität und der Nutzererfahrung (Art. 6
+
+Abs. 1 lit. f DSGVO). Wenn du deine Einwilligung widerrufst, werden die Daten unverzüglich gelöscht.
+
+
+
+18. Datenverarbeitung bei der Anzeige von In-App Updates
+
+Wenn du die App nutzt, werden sogenannte In-App Updates angezeigt. Die In-App Updates sollen dich über
+
+Inhalte deines Vertrags, neue Funktionsweisen der App oder App-Updates und -Releases informieren und dir
+
+somit Hinweise für eine optimierte Nutzung der App liefern. Um dir die für dich relevanten In-App Updates
+
+anzeigen zu können, verarbeiten wir deine Nutzer- und Transaktionsdaten (z.B. kürzlich getätigte Einzahlungen,
+
+Zahlungen, Abhebungen, Freundeseinladungen). Wir verarbeiten deine Daten, soweit dies zur Anzeige von für
+
+dich relevanten Informationen über den mit N26 bestehenden Vertrag oder die verbesserte Nutzung oder neue
+
+Funktionsweisen in der App erforderlich ist (Art. 6 (1) b) DSGVO).
+
+
+
+Darüber hinaus kannst du über die In-App Updates Informationen zu unseren neuen im Zusammenhang mit
+
+der App stehenden Diensten und Produkten finden. Um dir die für dich relevanten In-App Updates anzeigen zu
+
+können, werden deine Nutzer- und Transaktionsdaten verarbeitet (z.B. kürzlich getätigte Einzahlungen,
+
+Abhebungen, Zahlungen, Freundeseinladungen). Wir verarbeiten deine Daten im Rahmen unseres berechtigten
+
+Interesses daran, dich über neu in unserer App eingefügten Dienste und Produkte zu informieren, soweit dies
+
+erforderlich ist, damit wir dir neue Funktionen, Dienste und Produkte anzeigen können, damit du diese bei
+
+Interesse nutzen kannst (Art. 6 (1) f) DSGVO). Nähere Informationen zum berechtigten Interesse als
+
+Rechtsgrundlage für die Datenverarbeitung findest du in Abschnitt II. oben.
+
+
+
+19. Datenverarbeitung bei Verwendung des Customer Chats
+
+Wenn du über unseren Customer Chat auf unserer Website oder in unserer App vertragliche Angelegenheiten
+
+mit uns besprichts (z.B. Informationen über deinem Konto oder deinen Transaktionen), werden deine
+
+IP-Adresse sowie solche Informationen von dir erhoben und verarbeitet, die du uns selbst im Rahmen deiner
+
+Chat-Kommunikation mitteilst. Das gilt insoweit als dies notwendig ist, damit N26 dir die Produkte und Dienste
+
+im Rahmen des Vertrags zwischen dir und N26 zur Verfügung stellen kann, oder insoweit dies zur
+
+Durchführung vorvertraglicher Maßnahmen von N26 erforderlich oder von dir angefragt wurde, gemäß Art. 6
+
+(1) b) DSGVO.
+
+Darüber hinaus verarbeiten wir deine Daten im Rahmen unseres berechtigten Interesses, soweit dies zur
+
+Beantwortung deiner allgemeinen Fragen zu unseren Diensten und Produkten erforderlich ist oder um dir zu
+
+helfen, Informationen zu unseren neuen im Zusammenhang mit der App stehenden Diensten und Produkten
+
+zu finden, damit du diese bei Interesse nutzen kannst, Art. 6 (1) f) DSGVO. Nähere Informationen zum
+
+berechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung findest du in Abschnitt II. oben.
+
+
+
+20. Datenverarbeitung bei der Übermittlung einer Betrugsmeldung über das
+
+Webformular
+
+Bei der Übermittlung einer Betrugsmeldung auf unserer Webseite werden dein Name und deine IBAN erhoben
+
+und verarbeitet, soweit dies erforderlich ist, damit N26 die betrügerische Transaktion mit hoher Sicherheit
+
+identifizieren kann. Das ist der Fall wenn es mehrere Transaktionen mit demselben Betrag mit demselben
+
+Datum oder eine Diskrepanz im Transaktionszeitpunkt gibt. Falls du einen Aspekt weiter klären und die Qualität
+
+des Berichts verbessern möchtest, verarbeiten wir auch die personenbezogenen Daten, die du in
+
+Freitextfeldern des Formulars angibst. Wir verarbeiten diese Daten im Rahmen unserer Ermittlungen zur
+
+Bekämpfung von Finanzkriminalität auf Grundlage unseres berechtigten Interesses an der Einhaltung unserer
+
+gesetzlichen Verpflichtungen zur Betrugsprävention gemäß Art. 6 (1) f) DSGVO. Nähere Informationen zum
+
+berechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung findest du in Abschnitt II. oben.
+
+
+
+21. Datenverarbeitung im Rahmen transaktionaler \& informativer
+
+Kommunikation
+
+Wir verwenden transaktionale E-Mails, SMS, Briefe, In-App-Nachrichten und Push-Nachrichten, um dich über
+
+Transaktionen, Abhebungen oder andere wichtige im Zusammenhang mit deiner Nutzung unserer Produkte
+
+und Dienstleistungen stehenden Prozesse zu informieren. Wir senden dir diese transaktionalen E-Mails, SMS,
+
+Briefe, In-App Nachrichten und Push-Nachrichten nur, wenn die Datenverarbeitung gem. Art. 6 (1) b) DSGVO zur
+
+Vertragserfüllung erforderlich ist.
+
+
+
+Wir nutzen auch informative Emails, In-App-Nachrichten und Push-Nachrichten, um dich über andere relevante
+
+Informationen im Zusammenhang mit deiner Nutzung unserer Produkte und Dienstleistungen zu informieren.
+
+Bei einigen informativen E-Mails, In-App-Nachrichten und Push-Nachrichten analysieren wir dein
+
+Nutzerverhalten (Sign-up Status bei N26, kürzlich getätigte Transaktionen, Abhebungen, Interaktion mit
+
+angebotenen Dienstleistungen wie z.B. Freundeseinladungen), um dir andere relevante Informationen über
+
+diese Vorgänge per E-Mail, In-App-Nachrichten oder Push-Nachrichten zu senden. Zu diesem Zweck nutzen wir
+
+Kundensegmentierung auf der Grundlage unseres berechtigten Interesses gemäß Art. 6 (1) f DSGVO, dir
+
+Informationen zu senden, die für dich relevant sind. Wir senden dir diese E-Mails, In-App-Nachrichten und
+
+Push-Nachrichten im Rahmen unserer berechtigten Interessen, um dich über Transaktionen, Abhebungen und
+
+andere relevante Informationen im Zusammenhang mit deiner Nutzung unserer App zu informieren, soweit die
+
+Bereitstellung dieser Informationen erforderlich ist, gemäß Art. 6 (1) f) DSGVO. Nähere Informationen zum
+
+berechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung findest du in Abschnitt II. oben. Du
+
+kannst der Verarbeitung deiner personenbezogenen Daten zum Erhalt informativer Emails, In-App Nachrichten
+
+und Push-Nachrichten in den App-Einstellungen widersprechen. Wähle dazu in der N26 App \> Mein Konto \>
+
+Einstellungen \> App-Einstellungen \> Kommunikation und deaktiviere den entsprechenden Toggle. Für alle
+
+anderen Kommunikationswege und dein Recht, der Verarbeitung deiner Daten zur Kundensegmentierung zu
+
+widersprechen, siehe bitte Abschnitt XV.2 unten.
+
+22. Datenverarbeitung im Rahmen von „N26 Versicherungen“
+
+In Zusammenarbeit mit simplesurance GmbH, Hallesches Ufer 60, 10963 Berlin (nachfolgend:
+
+„Simplesurance“) bieten wir N26 Kunden als individuelle Zusatzoptionen „N26 Versicherungen“ an. Zum
+
+Zwecke der Durchführung dieses Dienstes übermitteln wir die hinsichtlich deiner personenbezogenen
+
+Informationen erhobenen Daten sowie deine Versicherungsdaten, also deinen Vor- und Nachnamen, deine
+
+Meldeadresse, Steueridentifikationsnummer, deine an N26 mitgeteilte E-Mail-Adresse, Identifizierungsnummer
+
+und andere Informationen über den versicherten Gegenstand, gemäß Art. 6 (1) f) DSGVO an Simplesurance,
+
+wobei Simplesurance als getrennter Verantwortlicher agiert. Simplesurance kann die erhobenen Daten an den
+
+Versicherer übermitteln. Weitere Informationen findest du in der Datenschutzrichtlinie von Simplesurance, die
 
 hier zur Verfügung steht. Die Bereitstellung deiner personenbezogenen Daten ist gemäß Art. 6 (1) f) DSGVO für
 
@@ -554,47 +1472,145 @@ den Abschluss des Versicherungsvertrags erforderlich.
 
 
 
-23\. Datenverarbeitung im Rahmen des N26 Tagesgeldkontos
+23. Datenverarbeitung im Rahmen des N26 Tagesgeldkontos
 
-Das N26 Tagesgeldkonto bietet dir die Möglichkeit, Zinsen auf deine Ersparnisse zu erhalten. Wenn du dichdafür entscheidest, ein N26 Tagesgeldkonto zu eröffnen, verarbeiten wir, um das Produkt anzubieten, deinenNamen, deine Adresse, dein Ausweisdokument, deine Steueridentifikationsnummer, deinen Steuerwohnsitz,deine Kundennummer, deine Gerätekennung und dein mobiles Betriebssystem. Wir können auch deineUS-amerikanische Individual-Steueridentifikationsnummer (Individual Taxpayer Identification Number, ITIN)oder Sozialversicherungsnummer (Social Security Number, SSN) verarbeiten, wenn du in den USAsteuerpflichtig bist.
+Das N26 Tagesgeldkonto bietet dir die Möglichkeit, Zinsen auf deine Ersparnisse zu erhalten. Wenn du dich
 
+dafür entscheidest, ein N26 Tagesgeldkonto zu eröffnen, verarbeiten wir, um das Produkt anzubieten, deinen
 
+Namen, deine Adresse, dein Ausweisdokument, deine Steueridentifikationsnummer, deinen Steuerwohnsitz,
 
-Wir verarbeiten zudem Daten im Zusammenhang mit deinem N26 Tagesgeldkonto, namentlich die IBAN, BIC,den Status deines Kontos und den Kontostand sowie Daten im Zusammenhang mit deiner Nutzung des N26Tagesgeldkontos, einschließlich Transaktionsdaten, wie Einzahlungen und Auszahlungen, Ausführungstermine,Beträge und gegebenenfalls Empfänger und Absender einer Transaktion. Darüber hinaus verarbeiten wiranwendbare Zinssätze, Zinserträge, anwendbare Quellensteuer und andere steuerbezogene Informationen.Dies kann zum Beispiel Informationen über deine Religionszugehörigkeit beinhalten, wenn du in DeutschlandKirchensteuer zahlst, um den jeweils geltenden Steuersatz zu ermitteln.
+deine Kundennummer, deine Gerätekennung und dein mobiles Betriebssystem. Wir können auch deine
 
+US-amerikanische Individual-Steueridentifikationsnummer (Individual Taxpayer Identification Number, ITIN)
 
+oder Sozialversicherungsnummer (Social Security Number, SSN) verarbeiten, wenn du in den USA
 
-Die Rechtsgrundlage für die Datenverarbeitung ist die Durchführung unseres Vertrags mit dir gemäß Art. 6 Abs.1 b) DSGVO und die Erfüllung unserer rechtlichen Verpflichtungen in geltenden Gesetzen und behördlichenAnforderungen gemäß Art. 6 Abs. 1 c) DSGVO entsprechend, einschließlich des deutschen Kreditwesengesetzes(KWG), des Geldwäschegesetzes (GwG), der Abgabenordnung (AO) und anderer erforderlicher Maßnahmen imZusammenhang mit finanziellen Angelegenheiten. Zusätzlich verarbeiten wir Daten zur Erkennung undVerhinderung von Betrug und Straftaten sowie zur Risikoverwaltung aufgrund unserer berechtigten Interessengemäß Art. 6 Abs. 1 f) DSGVO. Weitere Informationen zu unserem berechtigten Interesse als Rechtsgrundlagefür die Datenverarbeitung findest du im oben genannten Abschnitt II.
-
-
-
-Wir arbeiten mit der CPB Software (Germany) GmbH, Im Bruch 3, 63897 Miltenberg, Deutschland („CPB“)zusammen. CPB unterstützt uns bei der Berechnung und Meldung der Quellensteuer im Zusammenhang mitdeinem N26 Tagesgeldkonto. Aus diesem Grund teilen wir CPB die oben genannten Daten mit. CPB verarbeitetdiese Daten nur gemäß unseren Anweisungen, als unser Auftragsverarbeiter.
-
-
-
-Darüber hinaus verarbeiten wir Daten, die du uns über den erwarteten monatlichen Einzahlungsbetrag und dieHerkunft der Mittel mitteilst, um Studien und Analysen zur Nutzung unserer Produkte und Funktionen durch
-
-Kunden zu erstellen. In diesem Fall ist die Rechtsgrundlage unser berechtigtes Interesse gemäß Art. 6 Abs. 1 f)DSGVO. Weitere Informationen zu berechtigten Interessen als Rechtsgrundlage für die Datenverarbeitungfindest du in Abschnitt II. oben.
+steuerpflichtig bist.
 
 
 
-24\. Aufbereitung von anonymisierten statistischen Datensätzen
+Wir verarbeiten zudem Daten im Zusammenhang mit deinem N26 Tagesgeldkonto, namentlich die IBAN, BIC,
 
-Wir bereiten anonymisierte statistische Datensätze über das Ausgabeverhalten unserer Kunden auf, umPrognosen zu erstellen, die Produktentwicklung zu optimieren sowie das Verbraucherverhalten zu verstehen,und bewerten dadurch die Leistung unseres Unternehmens. Die Berichte werden unter Verwendung vonInformationen über dich und andere Kunden erstellt. Die auf diese Weise verwendeten Informationen werdenjedoch anonymisiert, sodass es sich nicht mehr um personenbezogene Daten handelt. Du kannst im Rahmenvon anonymisierten statistischen Daten also nicht als Individuum zurückverfolgt werden. Wir dürfen dieseDatensätze an Dritte weitergeben. Diese Verarbeitung erfolgt auf der Grundlage der rechtlichenVerpflichtungen von N26 gemäß Art. 6 (1) c) DSGVO oder auf der Grundlage des berechtigten Interesses vonN26 gemäß Art. 6 (1) f) DSGVO. Nähere Informationen zum berechtigten Interesse als Rechtsgrundlage für dieDatenverarbeitung findest du in Abschnitt II. oben.
+den Status deines Kontos und den Kontostand sowie Daten im Zusammenhang mit deiner Nutzung des N26
 
-Das folgende Beispiel veranschaulicht, wie wir anonymisierte Datensätze im Rahmen unserer rechtlichenVerpflichtungen nutzen: Der Entschädigungsfonds deutscher Banken („EdB“) verpflichtet uns, anonymisierteDatensätze zur Verfügung zu stellen, die es dem EdB ermöglichen, über ersatzpflichtige Einlagen im Sinne desEinlagensicherungsgesetzes auf dem Laufenden zu bleiben.
+Tagesgeldkontos, einschließlich Transaktionsdaten, wie Einzahlungen und Auszahlungen, Ausführungstermine,
+
+Beträge und gegebenenfalls Empfänger und Absender einer Transaktion. Darüber hinaus verarbeiten wir
+
+anwendbare Zinssätze, Zinserträge, anwendbare Quellensteuer und andere steuerbezogene Informationen.
+
+Dies kann zum Beispiel Informationen über deine Religionszugehörigkeit beinhalten, wenn du in Deutschland
+
+Kirchensteuer zahlst, um den jeweils geltenden Steuersatz zu ermitteln.
 
 
 
-25\. Datenübermittlung im Rahmen von Mastercard Automatic Billing UpdaterProgramm
+Die Rechtsgrundlage für die Datenverarbeitung ist die Durchführung unseres Vertrags mit dir gemäß Art. 6 Abs.
 
-Damit du das Automatic Billing Updater Program („ABU“) nutzen kannst, werden dein Konto betreffendeInformationen an unseren Auftragsverarbeiter Mastercard Europe S.A. („Mastercard S.A.“), 198/A Chaussée deTervuren, 1410 Waterloo, Belgien, übermittelt. ABU aktualisiert automatisch Informationen über deineMastercard bei Drittparteien, deren Dienstleistungen du nutzt und bei denen deine Mastercard hinterlegt ist.So trägt ABU dazu bei, vermeidbare CNP-Ablehnungen (= card not present) zu reduzieren, indem diehinterlegten Kontodaten geändert werden. Zu diesem Zweck übermittelt N26 Karteninhaberinformationen(PAN des Karteninhabers und Ablaufdatum) sowie Zahlungsinformationen gemäß Art. 6 (1) b) DSGVO anMastercard S.A. Mastercard S.A. verarbeitet diese personenbezogenen Daten, um ABU anbieten zu können,unter anderem zum Betrieb und zur Pflege der ABU-Datenbank sowie zur Prüfung von Autorisierungsanfragenan die ABU-Datenbank.
+1 b) DSGVO und die Erfüllung unserer rechtlichen Verpflichtungen in geltenden Gesetzen und behördlichen
+
+Anforderungen gemäß Art. 6 Abs. 1 c) DSGVO entsprechend, einschließlich des deutschen Kreditwesengesetzes
+
+(KWG), des Geldwäschegesetzes (GwG), der Abgabenordnung (AO) und anderer erforderlicher Maßnahmen im
+
+Zusammenhang mit finanziellen Angelegenheiten. Zusätzlich verarbeiten wir Daten zur Erkennung und
+
+Verhinderung von Betrug und Straftaten sowie zur Risikoverwaltung aufgrund unserer berechtigten Interessen
+
+gemäß Art. 6 Abs. 1 f) DSGVO. Weitere Informationen zu unserem berechtigten Interesse als Rechtsgrundlage
+
+für die Datenverarbeitung findest du im oben genannten Abschnitt II.
 
 
 
-26\. Datenverarbeitung im Rahmen von Wartelisten
+Wir arbeiten mit der CPB Software (Germany) GmbH, Im Bruch 3, 63897 Miltenberg, Deutschland („CPB“)
 
-Die folgenden Daten werden erhoben und verarbeitet, wenn du uns bittest dich auf unsere Warteliste zusetzen, um Informationen darüber zu erhalten, wann wir unsere Bankdienstleistung in deiner Region anbieten.Dies erfolgt, damit wir dich darüber informieren können sobald dies der Fall ist:
+zusammen. CPB unterstützt uns bei der Berechnung und Meldung der Quellensteuer im Zusammenhang mit
+
+deinem N26 Tagesgeldkonto. Aus diesem Grund teilen wir CPB die oben genannten Daten mit. CPB verarbeitet
+
+diese Daten nur gemäß unseren Anweisungen, als unser Auftragsverarbeiter.
+
+
+
+Darüber hinaus verarbeiten wir Daten, die du uns über den erwarteten monatlichen Einzahlungsbetrag und die
+
+Herkunft der Mittel mitteilst, um Studien und Analysen zur Nutzung unserer Produkte und Funktionen durch
+
+Kunden zu erstellen. In diesem Fall ist die Rechtsgrundlage unser berechtigtes Interesse gemäß Art. 6 Abs. 1 f)
+
+DSGVO. Weitere Informationen zu berechtigten Interessen als Rechtsgrundlage für die Datenverarbeitung
+
+findest du in Abschnitt II. oben.
+
+
+
+24. Aufbereitung von anonymisierten statistischen Datensätzen
+
+Wir bereiten anonymisierte statistische Datensätze über das Ausgabeverhalten unserer Kunden auf, um
+
+Prognosen zu erstellen, die Produktentwicklung zu optimieren sowie das Verbraucherverhalten zu verstehen,
+
+und bewerten dadurch die Leistung unseres Unternehmens. Die Berichte werden unter Verwendung von
+
+Informationen über dich und andere Kunden erstellt. Die auf diese Weise verwendeten Informationen werden
+
+jedoch anonymisiert, sodass es sich nicht mehr um personenbezogene Daten handelt. Du kannst im Rahmen
+
+von anonymisierten statistischen Daten also nicht als Individuum zurückverfolgt werden. Wir dürfen diese
+
+Datensätze an Dritte weitergeben. Diese Verarbeitung erfolgt auf der Grundlage der rechtlichen
+
+Verpflichtungen von N26 gemäß Art. 6 (1) c) DSGVO oder auf der Grundlage des berechtigten Interesses von
+
+N26 gemäß Art. 6 (1) f) DSGVO. Nähere Informationen zum berechtigten Interesse als Rechtsgrundlage für die
+
+Datenverarbeitung findest du in Abschnitt II. oben.
+
+Das folgende Beispiel veranschaulicht, wie wir anonymisierte Datensätze im Rahmen unserer rechtlichen
+
+Verpflichtungen nutzen: Der Entschädigungsfonds deutscher Banken („EdB“) verpflichtet uns, anonymisierte
+
+Datensätze zur Verfügung zu stellen, die es dem EdB ermöglichen, über ersatzpflichtige Einlagen im Sinne des
+
+Einlagensicherungsgesetzes auf dem Laufenden zu bleiben.
+
+
+
+25. Datenübermittlung im Rahmen von Mastercard Automatic Billing Updater
+
+Programm
+
+Damit du das Automatic Billing Updater Program („ABU“) nutzen kannst, werden dein Konto betreffende
+
+Informationen an unseren Auftragsverarbeiter Mastercard Europe S.A. („Mastercard S.A.“), 198/A Chaussée de
+
+Tervuren, 1410 Waterloo, Belgien, übermittelt. ABU aktualisiert automatisch Informationen über deine
+
+Mastercard bei Drittparteien, deren Dienstleistungen du nutzt und bei denen deine Mastercard hinterlegt ist.
+
+So trägt ABU dazu bei, vermeidbare CNP-Ablehnungen (= card not present) zu reduzieren, indem die
+
+hinterlegten Kontodaten geändert werden. Zu diesem Zweck übermittelt N26 Karteninhaberinformationen
+
+(PAN des Karteninhabers und Ablaufdatum) sowie Zahlungsinformationen gemäß Art. 6 (1) b) DSGVO an
+
+Mastercard S.A. Mastercard S.A. verarbeitet diese personenbezogenen Daten, um ABU anbieten zu können,
+
+unter anderem zum Betrieb und zur Pflege der ABU-Datenbank sowie zur Prüfung von Autorisierungsanfragen
+
+an die ABU-Datenbank.
+
+
+
+26. Datenverarbeitung im Rahmen von Wartelisten
+
+Die folgenden Daten werden erhoben und verarbeitet, wenn du uns bittest dich auf unsere Warteliste zu
+
+setzen, um Informationen darüber zu erhalten, wann wir unsere Bankdienstleistung in deiner Region anbieten.
+
+Dies erfolgt, damit wir dich darüber informieren können sobald dies der Fall ist:
 
 ● Wohnsitzland
 
@@ -602,29 +1618,51 @@ Die folgenden Daten werden erhoben und verarbeitet, wenn du uns bittest dich auf
 
 ● Sprache, die du bei Nutzung unserer Website ausgewählt hast
 
-Die Rechtsgrundlage für die Verarbeitung dieser Daten ist Art. 6 (1) b) DSGVO. Es ist zu beachten, dass eineAufnahme auf die Warteliste nicht möglich ist, wenn du uns nicht die oben genannten personenbezogenenDaten zur Verfügung stellst.
+Die Rechtsgrundlage für die Verarbeitung dieser Daten ist Art. 6 (1) b) DSGVO. Es ist zu beachten, dass eine
 
-Sofern du dich dazu entschieden hast, auf die Warteliste aufgenommen zu werden, senden wir dir E-Mails mitfolgenden Informationen:
+Aufnahme auf die Warteliste nicht möglich ist, wenn du uns nicht die oben genannten personenbezogenen
+
+Daten zur Verfügung stellst.
+
+Sofern du dich dazu entschieden hast, auf die Warteliste aufgenommen zu werden, senden wir dir E-Mails mit
+
+folgenden Informationen:
 
 ● Bestätigung über deine erfolgreiche Aufnahme auf die Warteliste
 
-● Sobald die Markteinführung näher rückt: Informationen über Produkte/Dienste, die du als künftige(r)N26 Kunde auf deinem Markt erwarten könntest. Daraufhin kannst du entscheiden, ob du noch aneiner Registrierung interessiert bist
+● Sobald die Markteinführung näher rückt: Informationen über Produkte/Dienste, die du als künftige(r)
 
-● Benachrichtigung darüber, dass N26 kurz vor der Markteinführung in deinem Land steht. Diese könntez.B. den geplanten Markteinführungstermin sowie Informationen über den Registrierungsprozessenthalten
+N26 Kunde auf deinem Markt erwarten könntest. Daraufhin kannst du entscheiden, ob du noch an
+
+einer Registrierung interessiert bist
+
+● Benachrichtigung darüber, dass N26 kurz vor der Markteinführung in deinem Land steht. Diese könnte
+
+z.B. den geplanten Markteinführungstermin sowie Informationen über den Registrierungsprozess
+
+enthalten
 
 ● Informationen mit einem Link zur Registrierung für ein N26 Konto, sobald N26 wieder verfügbar ist
 
 
 
-27\. Datenverarbeitung im Zusammenhang mit unseren Kreditprodukten
+27. Datenverarbeitung im Zusammenhang mit unseren Kreditprodukten
 
 
 
-Um das mit unseren Kreditprodukten – einschließlich N26-Überziehungskredit, N26-Kredit und N26-Ratenkredit(„Kreditprodukt(e)“) – verbundene Kreditrisiko zu steuern, bewerten wir deine Kreditwürdigkeit und deinefinanziellen Verhältnisse.
+Um das mit unseren Kreditprodukten – einschließlich N26-Überziehungskredit, N26-Kredit und N26-Ratenkredit
+
+(„Kreditprodukt(e)“) – verbundene Kreditrisiko zu steuern, bewerten wir deine Kreditwürdigkeit und deine
+
+finanziellen Verhältnisse.
 
 
 
-Dies beinhaltet Profiling, einschließlich der Verwendung statistischer Modelle und Machine Learning, um eineninternen Kreditscore zu berechnen, deine Rückzahlungsfähigkeit zu schätzen und die Wahrscheinlichkeitvorherzusagen, mit der du zukünftigen Rückzahlungsverpflichtungen nachkommen wirst.
+Dies beinhaltet Profiling, einschließlich der Verwendung statistischer Modelle und Machine Learning, um einen
+
+internen Kreditscore zu berechnen, deine Rückzahlungsfähigkeit zu schätzen und die Wahrscheinlichkeit
+
+vorherzusagen, mit der du zukünftigen Rückzahlungsverpflichtungen nachkommen wirst.
 
 
 
@@ -632,133 +1670,337 @@ Zu diesen Zwecken verarbeiten wir je nach Kreditprodukt die folgenden Kategorien
 
 
 
-● Persönliche Daten und Kontodaten: Dein Alter, Identitätsdaten, Kontostatus undKontoeinschränkungen, Informationen zur Kontosicherheit sowie die Dauer deinerGeschäftsbeziehung mit N26.
+● Persönliche Daten und Kontodaten: Dein Alter, Identitätsdaten, Kontostatus und
 
-● Nutzungs- und Rückzahlungsdaten: Deine Nutzung von N26-Produkten und -Services, bestehendeKreditverpflichtungen, deine Zahlungs- und Lastschrifthistorie sowie etwaige überfällige Beträge.
+Kontoeinschränkungen, Informationen zur Kontosicherheit sowie die Dauer deiner
 
-● Transaktions- und Finanzdaten: Deine Transaktionshistorie, Einkünfte, Ausgaben, Kontostände,finanzielle Verpflichtungen und dein geschätztes verfügbares Einkommen. Dies kann auch Daten vonexternen Bankkonten umfassen, wenn du uns autorisierst, über Open Banking auf diese Datenzuzugreifen. Weitere Informationen zu Open Banking findest du in Abschnitt 12.
+Geschäftsbeziehung mit N26.
 
-● Auskunfteidaten: Informationen, die wir von der SCHUFA hinsichtlich deiner Kredithistorie erhaltenhaben, einschließlich Kredit-Scores und Ratings, deines Rückzahlungsverhaltens sowie, soweitzutreffend, Informationen zu Zahlungsausfällen und Insolvenzverfahren. Weitere Einzelheiten zumDatenaustausch mit der SCHUFA findest du in Abschnitt V.
+● Nutzungs- und Rückzahlungsdaten: Deine Nutzung von N26-Produkten und -Services, bestehende
+
+Kreditverpflichtungen, deine Zahlungs- und Lastschrifthistorie sowie etwaige überfällige Beträge.
+
+● Transaktions- und Finanzdaten: Deine Transaktionshistorie, Einkünfte, Ausgaben, Kontostände,
+
+finanzielle Verpflichtungen und dein geschätztes verfügbares Einkommen. Dies kann auch Daten von
+
+externen Bankkonten umfassen, wenn du uns autorisierst, über Open Banking auf diese Daten
+
+zuzugreifen. Weitere Informationen zu Open Banking findest du in Abschnitt 12.
+
+● Auskunfteidaten: Informationen, die wir von der SCHUFA hinsichtlich deiner Kredithistorie erhalten
+
+haben, einschließlich Kredit-Scores und Ratings, deines Rückzahlungsverhaltens sowie, soweit
+
+zutreffend, Informationen zu Zahlungsausfällen und Insolvenzverfahren. Weitere Einzelheiten zum
+
+Datenaustausch mit der SCHUFA findest du in Abschnitt V.
 
 
 
 Kreditberechtigung
 
-Wir verwenden relevante Informationen aus den oben beschriebenen Kategorien, um festzustellen, ob einKreditprodukt für dich verfügbar ist, ob du berechtigt bist, ein Angebot zu erhalten, und gegebenenfalls zuwelchen Konditionen es bereitgestellt wird.
+Wir verwenden relevante Informationen aus den oben beschriebenen Kategorien, um festzustellen, ob ein
+
+Kreditprodukt für dich verfügbar ist, ob du berechtigt bist, ein Angebot zu erhalten, und gegebenenfalls zu
+
+welchen Konditionen es bereitgestellt wird.
 
 
 
-Zu den relevanten Faktoren, die in diesem Prozess berücksichtigt werden, gehören deine Konto- undRückzahlungshistorie, Einkünfte und Ausgaben, bestehende finanzielle Verpflichtungen, Auskunfteidaten sowiedie geltenden Produktvoraussetzungen.
+Zu den relevanten Faktoren, die in diesem Prozess berücksichtigt werden, gehören deine Konto- und
+
+Rückzahlungshistorie, Einkünfte und Ausgaben, bestehende finanzielle Verpflichtungen, Auskunfteidaten sowie
+
+die geltenden Produktvoraussetzungen.
 
 
 
-Je nach Kreditprodukt bestimmt diese Bewertung, ob dein Antrag genehmigt oder abgelehnt wird, welcherKreditbetrag oder welches Limit dir zur Verfügung steht und welche Konditionen – wie etwa Zinssätze oderRückzahlungsbedingungen – gelten. Die konkreten Kriterien und ihre Relevanz variieren je nach Kreditprodukt.
+Je nach Kreditprodukt bestimmt diese Bewertung, ob dein Antrag genehmigt oder abgelehnt wird, welcher
+
+Kreditbetrag oder welches Limit dir zur Verfügung steht und welche Konditionen – wie etwa Zinssätze oder
+
+Rückzahlungsbedingungen – gelten. Die konkreten Kriterien und ihre Relevanz variieren je nach Kreditprodukt.
 
 
 
 Kreditüberwachung
 
-Während der Laufzeit deines Kreditvertrags verwenden wir relevante Informationen aus den obenbeschriebenen Kategorien, um deine Rückzahlungsleistung, deine vertraglichen Verpflichtungen und das damitverbundene Kreditrisiko zu überwachen.
+Während der Laufzeit deines Kreditvertrags verwenden wir relevante Informationen aus den oben
+
+beschriebenen Kategorien, um deine Rückzahlungsleistung, deine vertraglichen Verpflichtungen und das damit
+
+verbundene Kreditrisiko zu überwachen.
 
 
 
-Zu den relevanten Faktoren, die bei dieser laufenden Überprüfung berücksichtigt werden, gehören deinefortbestehende Rückzahlungsfähigkeit, deine Rückzahlungshistorie sowie die Frage, ob du weiterhin diegeltenden Produktvoraussetzungen erfüllst.
+Zu den relevanten Faktoren, die bei dieser laufenden Überprüfung berücksichtigt werden, gehören deine
+
+fortbestehende Rückzahlungsfähigkeit, deine Rückzahlungshistorie sowie die Frage, ob du weiterhin die
+
+geltenden Produktvoraussetzungen erfüllst.
 
 
 
-Je nach Kreditprodukt, wie beispielsweise beim N26-Überziehungskredit, kann diese Überwachung zuÄnderungen deines Kreditlimits oder zur Kündigung deiner Kreditlinie führen, wenn die geltendenVoraussetzungen nicht mehr erfüllt sind.
+Je nach Kreditprodukt, wie beispielsweise beim N26-Überziehungskredit, kann diese Überwachung zu
+
+Änderungen deines Kreditlimits oder zur Kündigung deiner Kreditlinie führen, wenn die geltenden
+
+Voraussetzungen nicht mehr erfüllt sind.
 
 
 
-Wir nutzen diesen Prozess auch, um die Berechtigung für Rückzahlungspläne zu bestimmen, die esberechtigten Kunden ermöglichen, einen offenen Überziehungssaldo in feste monatliche Ratenumzustrukturieren.
+Wir nutzen diesen Prozess auch, um die Berechtigung für Rückzahlungspläne zu bestimmen, die es
+
+berechtigten Kunden ermöglichen, einen offenen Überziehungssaldo in feste monatliche Raten
+
+umzustrukturieren.
 
 
 
 Finanzielle Unterstützungsmaßnahmen
 
-Wenn du in Rückzahlungsschwierigkeiten gerätst, bieten wir die Möglichkeit, Unterstützungsmaßnahmen zubeantragen, wie beispielsweise die vorübergehende Stundung von Zahlungen oder die Verlängerung vonRückzahlungsfristen. Wir prüfen deine Rückzahlungsverpflichtungen und überfälligen Zahlungen, um dich überverfügbare Maßnahmen und deren Beantragung zu informieren.
+Wenn du in Rückzahlungsschwierigkeiten gerätst, bieten wir die Möglichkeit, Unterstützungsmaßnahmen zu
+
+beantragen, wie beispielsweise die vorübergehende Stundung von Zahlungen oder die Verlängerung von
+
+Rückzahlungsfristen. Wir prüfen deine Rückzahlungsverpflichtungen und überfälligen Zahlungen, um dich über
+
+verfügbare Maßnahmen und deren Beantragung zu informieren.
 
 
 
-Wenn du Unterstützung beantragst, bewerten wir deine persönliche und finanzielle Situation – einschließlichdeiner Einkünfte, Ausgaben, Beschäftigung und Haushaltsverhältnisse – zusammen mit relevantenInformationen zu deinem Kreditprodukt, deiner Rückzahlungshistorie und früherenUnterstützungsmaßnahmen, um zu bestimmen, welche Maßnahmen angemessen sein könnten.
+Wenn du Unterstützung beantragst, bewerten wir deine persönliche und finanzielle Situation – einschließlich
+
+deiner Einkünfte, Ausgaben, Beschäftigung und Haushaltsverhältnisse – zusammen mit relevanten
+
+Informationen zu deinem Kreditprodukt, deiner Rückzahlungshistorie und früheren
+
+Unterstützungsmaßnahmen, um zu bestimmen, welche Maßnahmen angemessen sein könnten.
 
 
 
-Diese Bewertung umfasst eine individuelle Prüfung durch unsere Teams, um festzustellen, ob ein Angebot fürUnterstützungsmaßnahmen unterbreitet werden kann. Wenn du berechtigt bist und die vorgeschlagenenMaßnahmen annimmst, verwenden wir die relevanten Informationen, um die vereinbarten Änderungen andeinem Kreditvertrag umzusetzen.
+Diese Bewertung umfasst eine individuelle Prüfung durch unsere Teams, um festzustellen, ob ein Angebot für
+
+Unterstützungsmaßnahmen unterbreitet werden kann. Wenn du berechtigt bist und die vorgeschlagenen
+
+Maßnahmen annimmst, verwenden wir die relevanten Informationen, um die vereinbarten Änderungen an
+
+deinem Kreditvertrag umzusetzen.
 
 
 
 Rechtsgrundlagen und automatisierte Entscheidungen
 
-Wir verarbeiten personenbezogene Daten zu den oben beschriebenen Zwecken, soweit dies erforderlich ist, umeinen Vertrag mit dir zu schließen oder zu erfüllen (Art. 6 Abs. 1 lit. b) DSGVO), um geltenden rechtlichenVerpflichtungen nachzukommen (Art. 6 Abs. 1 lit. c) DSGVO) oder um unsere berechtigten Interessen an derSteuerung von Kreditrisiken zu verfolgen (Art. 6 Abs. 1 lit. f) DSGVO), soweit jeweils anwendbar.
+Wir verarbeiten personenbezogene Daten zu den oben beschriebenen Zwecken, soweit dies erforderlich ist, um
+
+einen Vertrag mit dir zu schließen oder zu erfüllen (Art. 6 Abs. 1 lit. b) DSGVO), um geltenden rechtlichen
+
+Verpflichtungen nachzukommen (Art. 6 Abs. 1 lit. c) DSGVO) oder um unsere berechtigten Interessen an der
+
+Steuerung von Kreditrisiken zu verfolgen (Art. 6 Abs. 1 lit. f) DSGVO), soweit jeweils anwendbar.
 
 
 
-Bestimmte Entscheidungen über die Berechtigung, die Kreditkonditionen und die laufende Überwachung, wieoben beschrieben, beruhen ausschließlich auf einer automatisierten Verarbeitung, einschließlich Profiling. Diesgilt auch für Entscheidungen über die Berechtigung für Rückzahlungspläne und deren geltende Konditionen.
+Bestimmte Entscheidungen über die Berechtigung, die Kreditkonditionen und die laufende Überwachung, wie
+
+oben beschrieben, beruhen ausschließlich auf einer automatisierten Verarbeitung, einschließlich Profiling. Dies
+
+gilt auch für Entscheidungen über die Berechtigung für Rückzahlungspläne und deren geltende Konditionen.
 
 
 
-Soweit diese Entscheidungen für den Abschluss oder die Erfüllung eines Kreditvertrags erforderlich sind,stützen wir uns auf Art. 22 Abs. 2 lit. a) DSGVO, vorbehaltlich der geltenden Schutzmaßnahmen.
+Soweit diese Entscheidungen für den Abschluss oder die Erfüllung eines Kreditvertrags erforderlich sind,
+
+stützen wir uns auf Art. 22 Abs. 2 lit. a) DSGVO, vorbehaltlich der geltenden Schutzmaßnahmen.
 
 
 
-Informationen über deine Rechte im Zusammenhang mit automatisierten Entscheidungen, einschließlich desRechts auf Erwirkung des Eingreifens einer Person, auf Darlegung des eigenen Standpunkts und auf Anfechtungder Entscheidung, findest du in Abschnitt XV.
+Informationen über deine Rechte im Zusammenhang mit automatisierten Entscheidungen, einschließlich des
 
-28\. Datenverarbeitung bei Teilnahme an In-App-Umfragen
+Rechts auf Erwirkung des Eingreifens einer Person, auf Darlegung des eigenen Standpunkts und auf Anfechtung
 
-Wenn Du uns dein Feedback in der App durch die Teilnahme an Umfragen mitteilen, verarbeiten wir auffreiwilliger Basis die Informationen, die für die Bereitstellung der Umfragefunktion technisch erforderlich sindund um es dir zu ermöglichen, diese anzuzeigen (Metadaten). Wir verarbeiten deine Daten wie beschrieben zudem Zweck, dir Umfragen anzuzeigen und dein Feedback einzuholen, auf Grundlage unserer berechtigtenInteressen gemäß Art. 6 (1) f) DSGVO.
+der Entscheidung, findest du in Abschnitt XV.
 
+28. Datenverarbeitung bei Teilnahme an In-App-Umfragen
 
+Wenn Du uns dein Feedback in der App durch die Teilnahme an Umfragen mitteilen, verarbeiten wir auf
 
-Abhängig von der Umfrage verarbeiten wir möglicherweise auch den Inhalt deiner Antworten undinsbesondere die Informationen, die du uns freiwillig mitteilen. Darüber hinaus können wir die durch dieUmfrage gesammelten Daten mit anderen Kundendaten kombinieren, die wir im Rahmen unsererVertragsbeziehung mit dir verarbeiten, einschließlich deiner Kunden-ID, Datum der Kontoerstellung, Art derMitgliedschaft, Altersgruppe, Geschlecht, Land und Wohnort. In diesem Fall weisen wir dich im jeweiligenInformationsvermerk zu Beginn der Befragung entsprechend darauf hin. Wir verarbeiten deine Daten wiebeschrieben zu Marktforschungs- und Analysezwecken sowie zur Verbesserung unserer Produkte, Prozesseund Serviceleistungen auf Grundlage unserer berechtigten Interessen gemäß Art. 6 (1) f) DSGVO.
+freiwilliger Basis die Informationen, die für die Bereitstellung der Umfragefunktion technisch erforderlich sind
 
+und um es dir zu ermöglichen, diese anzuzeigen (Metadaten). Wir verarbeiten deine Daten wie beschrieben zu
 
+dem Zweck, dir Umfragen anzuzeigen und dein Feedback einzuholen, auf Grundlage unserer berechtigten
 
-Wenn Sie sich entscheiden, dein Feedback mit uns zu teilen, können wir die erhaltenen Daten anonymisieren,um Forschungsberichte und Veröffentlichungen zu erstellen. Dies erfolgt auf Grundlage unseres berechtigtenInteresses, statistische Erhebungen und Berichte und Analysen zur Nutzung der von N26 bereitgestelltenProdukte und Funktionen durch Kunden durchzuführen und zu erstellen, gemäß Art. 6 (1) f) DSGVO.
-
-Weitere Informationen zum berechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung findest duunter Abschnitt II. oben.
-
-
-
-29\. Datenverarbeitung bei Nutzung des iDEAL-Zahlungssystems
-
-iDEAL ist eine Zahlungsmethode, die du für Online-Zahlungen über deine N26 App oder Web App nutzenkannst, zum Beispiel in einem Online-Shop oder durch Scannen eines QR-Codes. Es ermöglicht eine direkteÜberweisung von deinem N26-Konto auf das eines Empfängers (z. B. eines Händlers). Das iDEAL-System wirdvon Currence iDEAL B.V. („Currence“), mit Sitz in Gustav Mahlerplein 33, 1082 MS Amsterdam, Niederlande,betrieben, die die Infrastruktur und die technische Einrichtung für die Verbindung zwischen derOnline-Zahlungsumgebung und deinem N26-Konto bereitstellt.
+Interessen gemäß Art. 6 (1) f) DSGVO.
 
 
 
-Wenn du eine iDEAL-Zahlung über dein N26-Konto veranlasst, verarbeiten wir deinen Namen, Kunden-ID undDaten, die mit dem N26-Konto zusammenhängen, das du auswählst, um es mit iDEAL zu verwenden, nämlichIBAN, BIC, Status, Konten-ID und Kontostand. Wir verarbeiten auch Daten im Zusammenhang mit deriDEAL-Transaktion, darunter Betrag, Aufschlüsselung, Art der Transaktion (d. h. Online, im Geschäft,Kunde-zu-Kunde oder QR), Währung, Transaktions-ID (eine Nummer zur Identifizierung einer von dirausgeführten iDEAL-Transaktion), Referenz-ID (eine Nummer zur Identifizierung derTransaktionsautorisierungsanfrage), Status und Gültigkeitsdauer (maximale Autorisierungszeit für eineiDEAL-Zahlungsanfrage), einen eindeutigen Code zur Bestätigung, dass du bei der Verbindung mit deinemN26-Konto erkannt und authentifiziert wurden sowie den Namen und die ID des iDEAL-Zahlungsempfängers (z.B. eines Händlers), seine Bank-ID, IBAN und BIC und den Händler-Kategoriecode (falls zutreffend). Außerdemverarbeiten wir Daten über das Gerät und den Browser, den du für die iDEAL-Transaktion verwendet hast,nämlich IP-Adresse, http-Referer, Spracheinstellungen, Geräte-ID, Browser-ID und Geräte-Fingerabdruck.
+Abhängig von der Umfrage verarbeiten wir möglicherweise auch den Inhalt deiner Antworten und
+
+insbesondere die Informationen, die du uns freiwillig mitteilen. Darüber hinaus können wir die durch die
+
+Umfrage gesammelten Daten mit anderen Kundendaten kombinieren, die wir im Rahmen unserer
+
+Vertragsbeziehung mit dir verarbeiten, einschließlich deiner Kunden-ID, Datum der Kontoerstellung, Art der
+
+Mitgliedschaft, Altersgruppe, Geschlecht, Land und Wohnort. In diesem Fall weisen wir dich im jeweiligen
+
+Informationsvermerk zu Beginn der Befragung entsprechend darauf hin. Wir verarbeiten deine Daten wie
+
+beschrieben zu Marktforschungs- und Analysezwecken sowie zur Verbesserung unserer Produkte, Prozesse
+
+und Serviceleistungen auf Grundlage unserer berechtigten Interessen gemäß Art. 6 (1) f) DSGVO.
 
 
 
-Wir verarbeiten diese Daten als für die Verarbeitung Verantwortlicher, um deine Identität zu überprüfen, dichals N26-Kunde zu authentifizieren und um deine iDEAL-Zahlung zu ermöglichen, basierend auf der Ausführung
+Wenn Sie sich entscheiden, dein Feedback mit uns zu teilen, können wir die erhaltenen Daten anonymisieren,
 
-unserer Vereinbarung mit dir, gemäß Art. 6 (1) b) DSGVO. In diesem Zusammenhang arbeiten wir mit der FirmaCurrence zusammen, die als Datenverarbeiter in unserem Auftrag handelt. Currence verarbeitet deine Datenauch als separater Datenverantwortlicher für ihre eigenen Zwecke. Weitere Informationen über die
+um Forschungsberichte und Veröffentlichungen zu erstellen. Dies erfolgt auf Grundlage unseres berechtigten
+
+Interesses, statistische Erhebungen und Berichte und Analysen zur Nutzung der von N26 bereitgestellten
+
+Produkte und Funktionen durch Kunden durchzuführen und zu erstellen, gemäß Art. 6 (1) f) DSGVO.
+
+Weitere Informationen zum berechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung findest du
+
+unter Abschnitt II. oben.
+
+
+
+29. Datenverarbeitung bei Nutzung des iDEAL-Zahlungssystems
+
+iDEAL ist eine Zahlungsmethode, die du für Online-Zahlungen über deine N26 App oder Web App nutzen
+
+kannst, zum Beispiel in einem Online-Shop oder durch Scannen eines QR-Codes. Es ermöglicht eine direkte
+
+Überweisung von deinem N26-Konto auf das eines Empfängers (z. B. eines Händlers). Das iDEAL-System wird
+
+von Currence iDEAL B.V. („Currence“), mit Sitz in Gustav Mahlerplein 33, 1082 MS Amsterdam, Niederlande,
+
+betrieben, die die Infrastruktur und die technische Einrichtung für die Verbindung zwischen der
+
+Online-Zahlungsumgebung und deinem N26-Konto bereitstellt.
+
+
+
+Wenn du eine iDEAL-Zahlung über dein N26-Konto veranlasst, verarbeiten wir deinen Namen, Kunden-ID und
+
+Daten, die mit dem N26-Konto zusammenhängen, das du auswählst, um es mit iDEAL zu verwenden, nämlich
+
+IBAN, BIC, Status, Konten-ID und Kontostand. Wir verarbeiten auch Daten im Zusammenhang mit der
+
+iDEAL-Transaktion, darunter Betrag, Aufschlüsselung, Art der Transaktion (d. h. Online, im Geschäft,
+
+Kunde-zu-Kunde oder QR), Währung, Transaktions-ID (eine Nummer zur Identifizierung einer von dir
+
+ausgeführten iDEAL-Transaktion), Referenz-ID (eine Nummer zur Identifizierung der
+
+Transaktionsautorisierungsanfrage), Status und Gültigkeitsdauer (maximale Autorisierungszeit für eine
+
+iDEAL-Zahlungsanfrage), einen eindeutigen Code zur Bestätigung, dass du bei der Verbindung mit deinem
+
+N26-Konto erkannt und authentifiziert wurden sowie den Namen und die ID des iDEAL-Zahlungsempfängers (z.
+
+B. eines Händlers), seine Bank-ID, IBAN und BIC und den Händler-Kategoriecode (falls zutreffend). Außerdem
+
+verarbeiten wir Daten über das Gerät und den Browser, den du für die iDEAL-Transaktion verwendet hast,
+
+nämlich IP-Adresse, http-Referer, Spracheinstellungen, Geräte-ID, Browser-ID und Geräte-Fingerabdruck.
+
+
+
+Wir verarbeiten diese Daten als für die Verarbeitung Verantwortlicher, um deine Identität zu überprüfen, dich
+
+als N26-Kunde zu authentifizieren und um deine iDEAL-Zahlung zu ermöglichen, basierend auf der Ausführung
+
+unserer Vereinbarung mit dir, gemäß Art. 6 (1) b) DSGVO. In diesem Zusammenhang arbeiten wir mit der Firma
+
+Currence zusammen, die als Datenverarbeiter in unserem Auftrag handelt. Currence verarbeitet deine Daten
+
+auch als separater Datenverantwortlicher für ihre eigenen Zwecke. Weitere Informationen über die
 
 Verarbeitung deiner Daten durch Currence findest du in der iDeal-Erklärung zu Datenschutz und Cookies.
 
 
 
-Falls du ein iDEAL-Profil in Verbindung mit deinem N26-Konto erstellst, sind N26 und Currence gemeinsamVerantwortliche, deines iDEAL-Profils zu ermöglichen. Ein iDEAL-Profil ermöglicht schnellere iDEAL-Zahlungenund Käufe, indem es dir erlaubt, relevante Informationen innerhalb des iDEAL-Systems zu speichern. Um deineIdentität zu überprüfen sowie das iDEAL-Profil zu registrieren und zu verwalten, verarbeiten wir gemeinsamdeinen Namen, deine Adresse, deine Telefonnummer, deine E-Mail-Adresse, die maskierte IBAN deinesausgewählten N26-Kontos (nur die ersten 8 und die letzten 4 Zeichen), eine einzigartige iDEAL-Profilkennungund den Zeitstempel deiner iDEAL-Profilregistrierung. Dies geschieht zur Ausführung unserer Vereinbarung mitdir gemäß Art. 6 Abs. 1 b DSGVO.
+Falls du ein iDEAL-Profil in Verbindung mit deinem N26-Konto erstellst, sind N26 und Currence gemeinsam
+
+Verantwortliche, deines iDEAL-Profils zu ermöglichen. Ein iDEAL-Profil ermöglicht schnellere iDEAL-Zahlungen
+
+und Käufe, indem es dir erlaubt, relevante Informationen innerhalb des iDEAL-Systems zu speichern. Um deine
+
+Identität zu überprüfen sowie das iDEAL-Profil zu registrieren und zu verwalten, verarbeiten wir gemeinsam
+
+deinen Namen, deine Adresse, deine Telefonnummer, deine E-Mail-Adresse, die maskierte IBAN deines
+
+ausgewählten N26-Kontos (nur die ersten 8 und die letzten 4 Zeichen), eine einzigartige iDEAL-Profilkennung
+
+und den Zeitstempel deiner iDEAL-Profilregistrierung. Dies geschieht zur Ausführung unserer Vereinbarung mit
+
+dir gemäß Art. 6 Abs. 1 b DSGVO.
 
 
 
-Darüber hinaus verarbeiten wir deine Daten zur Aufdeckung und Verhinderung von Betrug und Straftaten,einschließlich Geldwäsche und Terrorismusfinanzierung, sowie zum Risikomanagement und zu Meldezweckenauf der Grundlage unserer berechtigten Interessen gemäß Art. 6 (1) f) DSGVO. Weitere Informationen zumberechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung findest du in Abschnitt Il. oben. Zudemverarbeiten wir deine Daten, um unseren rechtlichen Verpflichtungen nachzukommen, die sich aus dengeltenden Gesetzen und regulatorischen Anforderungen ergeben, einschließlich der Gesetze zur Bekämpfungvon Geldwäsche und Steuern sowie anderer verbindlicher Maßnahmen in Bezug auf finanzielleAngelegenheiten, basierend auf Art. 6 (1) c) DSGVO.
+Darüber hinaus verarbeiten wir deine Daten zur Aufdeckung und Verhinderung von Betrug und Straftaten,
+
+einschließlich Geldwäsche und Terrorismusfinanzierung, sowie zum Risikomanagement und zu Meldezwecken
+
+auf der Grundlage unserer berechtigten Interessen gemäß Art. 6 (1) f) DSGVO. Weitere Informationen zum
+
+berechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung findest du in Abschnitt Il. oben. Zudem
+
+verarbeiten wir deine Daten, um unseren rechtlichen Verpflichtungen nachzukommen, die sich aus den
+
+geltenden Gesetzen und regulatorischen Anforderungen ergeben, einschließlich der Gesetze zur Bekämpfung
+
+von Geldwäsche und Steuern sowie anderer verbindlicher Maßnahmen in Bezug auf finanzielle
+
+Angelegenheiten, basierend auf Art. 6 (1) c) DSGVO.
 
 
 
-30\. Datenverarbeitung bei Nutzung der Funktion "Teile Deine Ideen mit uns"
+30. Datenverarbeitung bei Nutzung der Funktion "Teile Deine Ideen mit uns"
 
-Wenn du deine Ideen über die dafür vorgesehene Funktion "Teile Deine Ideen mit uns" teilst, verarbeiten wirdie Informationen, die technisch erforderlich sind, um die Funktion zu ermöglichen und dir anzuzeigen,inklusive: App-Betriebssystem (z.B. iOS, Android, Web), App-Sprachversion (z.B. EN, DE, IT, ES), App-Version,AGB-Land, (Premium-)Mitgliedschaft und Zeitspanne seit Durchführung des KYC Prozesses.
+Wenn du deine Ideen über die dafür vorgesehene Funktion "Teile Deine Ideen mit uns" teilst, verarbeiten wir
 
-Darüber hinaus kombinieren wir deine Ideen mit Daten, die wir im Rahmen unseres Vertragsverhältnisses mitdir verarbeiten, einschließlich deines App-Betriebssystems, des Datums der Kontoerstellung (begrenzt aufMonat und Jahr), der App-Version und des Wohnsitzlandes. Wir verknüpfen deine Ideen nicht mit direktenIdentifikationsmerkmalen, wie z.B. deiner Kunden-ID, und dein Feedback hat keinen Einfluss auf unserunternehmerisches Verhalten dir gegenüber. Wir verknüpfen die Daten lediglich mit deiner Idee, um denKontext deiner Ideen besser zu verstehen, z.B. wenn es sich um etwas handelt, das speziell für einenbestimmten Markt interessant ist oder wenn die Idee mit einem bestimmten Nutzungszeitraum unserer Appverbunden ist. Wir verarbeiten deine Daten, wie beschrieben, zu Recherchezwecken, um unsere Produkte,Prozesse und Service-Levels zu verbessern, basierend auf unseren berechtigten Interessen gemäß Art. 6 (1) f)DSGVO.
+die Informationen, die technisch erforderlich sind, um die Funktion zu ermöglichen und dir anzuzeigen,
+
+inklusive: App-Betriebssystem (z.B. iOS, Android, Web), App-Sprachversion (z.B. EN, DE, IT, ES), App-Version,
+
+AGB-Land, (Premium-)Mitgliedschaft und Zeitspanne seit Durchführung des KYC Prozesses.
+
+Darüber hinaus kombinieren wir deine Ideen mit Daten, die wir im Rahmen unseres Vertragsverhältnisses mit
+
+dir verarbeiten, einschließlich deines App-Betriebssystems, des Datums der Kontoerstellung (begrenzt auf
+
+Monat und Jahr), der App-Version und des Wohnsitzlandes. Wir verknüpfen deine Ideen nicht mit direkten
+
+Identifikationsmerkmalen, wie z.B. deiner Kunden-ID, und dein Feedback hat keinen Einfluss auf unser
+
+unternehmerisches Verhalten dir gegenüber. Wir verknüpfen die Daten lediglich mit deiner Idee, um den
+
+Kontext deiner Ideen besser zu verstehen, z.B. wenn es sich um etwas handelt, das speziell für einen
+
+bestimmten Markt interessant ist oder wenn die Idee mit einem bestimmten Nutzungszeitraum unserer App
+
+verbunden ist. Wir verarbeiten deine Daten, wie beschrieben, zu Recherchezwecken, um unsere Produkte,
+
+Prozesse und Service-Levels zu verbessern, basierend auf unseren berechtigten Interessen gemäß Art. 6 (1) f)
+
+DSGVO.
 
 
 
-Weitere Informationen zu berechtigten Interessen als Rechtsgrundlage für die Verarbeitungpersonenbezogener Daten findest du oben in Abschnitt II.
+Weitere Informationen zu berechtigten Interessen als Rechtsgrundlage für die Verarbeitung
+
+personenbezogener Daten findest du oben in Abschnitt II.
 
 
 
-Bitte gib keine personenbezogenen Daten wie deinen Namen oder deine E-Mail-Adresse in deinem Feedbackan. Etwaig angegebene personenbezogene Daten werden anonymisiert.
+Bitte gib keine personenbezogenen Daten wie deinen Namen oder deine E-Mail-Adresse in deinem Feedback
+
+an. Etwaig angegebene personenbezogene Daten werden anonymisiert.
 
 
 
@@ -766,19 +2008,39 @@ Bitte gib keine personenbezogenen Daten wie deinen Namen oder deine E-Mail-Adres
 
 Um dir die N26 SIM und die eSIM für Reisen bereitzustellen, sodass du die von der 1GLOBAL (Germany) GmbH,
 
-Mergenthalerallee 79–81, 65760 Eschborn, Deutschland, und den 1GLOBAL-Konzerngesellschaften gemäß der1GLOBAL-Datenschutzerklärung („1GLOBAL“) angebotenen Telekommunikationsdienste über deine N26 Appnutzen kannst, verarbeiten N26 und 1GLOBAL deine personenbezogenen Daten.
+Mergenthalerallee 79–81, 65760 Eschborn, Deutschland, und den 1GLOBAL-Konzerngesellschaften gemäß der
+
+1GLOBAL-Datenschutzerklärung („1GLOBAL“) angebotenen Telekommunikationsdienste über deine N26 App
+
+nutzen kannst, verarbeiten N26 und 1GLOBAL deine personenbezogenen Daten.
 
 
 
-N26 ist Verantwortlicher für die Verarbeitung deiner personenbezogenen Daten zur Überprüfung, ob du fürdieses Produkt berechtigt bist. Dabei werden bestimmte Informationen verarbeitet, wie z. B. deineN26-Kontonummer, der Gerätetyp, der mit Ihrem N26-Konto verbunden ist, Status und Art Ihres N26-Kontos,das Vorhandensein etwaiger Ansprüche im Zusammenhang mit deinem Konto sowie die von dir mit N26unterzeichneten Allgemeinen Geschäftsbedingungen. Die Rechtsgrundlage für diese Datenverarbeitung ist Art.6 Abs. 1 lit. b DSGVO, da sie zur Erfüllung des Vertrags, insbesondere der geltenden AllgemeinenGeschäftsbedingungen für die N26 SIM und eSIM für Reisen, erforderlich ist.
+N26 ist Verantwortlicher für die Verarbeitung deiner personenbezogenen Daten zur Überprüfung, ob du für
+
+dieses Produkt berechtigt bist. Dabei werden bestimmte Informationen verarbeitet, wie z. B. deine
+
+N26-Kontonummer, der Gerätetyp, der mit Ihrem N26-Konto verbunden ist, Status und Art Ihres N26-Kontos,
+
+das Vorhandensein etwaiger Ansprüche im Zusammenhang mit deinem Konto sowie die von dir mit N26
+
+unterzeichneten Allgemeinen Geschäftsbedingungen. Die Rechtsgrundlage für diese Datenverarbeitung ist Art.
+
+6 Abs. 1 lit. b DSGVO, da sie zur Erfüllung des Vertrags, insbesondere der geltenden Allgemeinen
+
+Geschäftsbedingungen für die N26 SIM und eSIM für Reisen, erforderlich ist.
 
 
 
-1GLOBAL ist Verantwortlicher für die Verarbeitung deinerr personenbezogenen Daten im Zusammenhang mitder Bereitstellung der Telekommunikationsdienste für die N26 SIM und eSIM für Reisen. Es gelten die
+1GLOBAL ist Verantwortlicher für die Verarbeitung deinerr personenbezogenen Daten im Zusammenhang mit
+
+der Bereitstellung der Telekommunikationsdienste für die N26 SIM und eSIM für Reisen. Es gelten die
 
 Allgemeinen Geschäftsbedingungen und die Datenschutzerklärung von 1GLOBAL. In diesem Zusammenhang
 
-verarbeitet N26 im Auftrag von 1GLOBAL als Auftragsverarbeiter (gemäß Art. 28 DSGVO) die folgendenpersonenbezogenen Daten zu den nachfolgend genannten Zwecken und übermittelt diese an 1GLOBAL:
+verarbeitet N26 im Auftrag von 1GLOBAL als Auftragsverarbeiter (gemäß Art. 28 DSGVO) die folgenden
+
+personenbezogenen Daten zu den nachfolgend genannten Zwecken und übermittelt diese an 1GLOBAL:
 
 
 
@@ -786,13 +2048,21 @@ verarbeitet N26 im Auftrag von 1GLOBAL als Auftragsverarbeiter (gemäß Art. 28 
 
 
 
-● Anmeldung N26 SIM: Datum deines Identifizierungsverfahrens zur Kontoeröffnung bei N26, deinvollständiger Name, E-Mail-Adresse, Geburtsdatum, Wohnanschrift, gerätebezogene Daten (Gerätetyp),Art des Abonnementpakets.
+● Anmeldung N26 SIM: Datum deines Identifizierungsverfahrens zur Kontoeröffnung bei N26, dein
+
+vollständiger Name, E-Mail-Adresse, Geburtsdatum, Wohnanschrift, gerätebezogene Daten (Gerätetyp),
+
+Art des Abonnementpakets.
 
 ● Rufnummernmitnahme: Zu portierende Telefonnummer und Mobilfunkanbieter.
 
 ● Zahlungsabwicklung: Abonnement(s), Status des/der Abonnement(s), IBAN.
 
-● Kundensupport: Eingereichte Anfrage, Telefonnummer, eSIM-EID, eSIM-Referenz, eSIM-Status,1GLOBAL-Kundennummer, 1GLOBAL-Abonnement-ID(s), Art und Status der 1GLOBAL-Abonnement(s),aggregierte Verbrauchsdaten.
+● Kundensupport: Eingereichte Anfrage, Telefonnummer, eSIM-EID, eSIM-Referenz, eSIM-Status,
+
+1GLOBAL-Kundennummer, 1GLOBAL-Abonnement-ID(s), Art und Status der 1GLOBAL-Abonnement(s),
+
+aggregierte Verbrauchsdaten.
 
 
 
@@ -800,71 +2070,191 @@ verarbeitet N26 im Auftrag von 1GLOBAL als Auftragsverarbeiter (gemäß Art. 28 
 
 
 
-● Kauf von Travel eSIM-Datentarifen: Datum deines Identifizierungsverfahrens zur Kontoeröffnung beiN26, vollständiger Name, E-Mail-Adresse, Geburtsdatum, Wohnanschrift, gerätebezogene Daten(Gerätetyp), gewählte Datentarife, gewähltes Zielland und Dauer der Datentarife.
+● Kauf von Travel eSIM-Datentarifen: Datum deines Identifizierungsverfahrens zur Kontoeröffnung bei
+
+N26, vollständiger Name, E-Mail-Adresse, Geburtsdatum, Wohnanschrift, gerätebezogene Daten
+
+(Gerätetyp), gewählte Datentarife, gewähltes Zielland und Dauer der Datentarife.
 
 ● Zahlungsabwicklung: Gekaufte Datentarife und IBAN.
 
-● Kundensupport: Eingereichte Anfrage, eSIM-Referenz, eSIM-Status, 1GLOBAL-Kundennummer,gekaufte Datentarife, aggregierte Verbrauchsdaten.
+● Kundensupport: Eingereichte Anfrage, eSIM-Referenz, eSIM-Status, 1GLOBAL-Kundennummer,
+
+gekaufte Datentarife, aggregierte Verbrauchsdaten.
 
 
 
-32. Authentifizierung deiner Identität mittels Gesichtserkennungsdaten(einschließlich zur Geräteverknüpfung)
+32. Authentifizierung deiner Identität mittels Gesichtserkennungsdaten
 
-Um dir einen sicheren Zugang zu deinem Bankkonto und die Authentifizierung deiner Identität bei der Nutzungdeines N26-Kontos zu ermöglichen – insbesondere wenn du ein neues Gerät verknüpfst – bieten wir eineGesichtserkennungs-basierte Methode an, die von Keyless Technologies S.r.l. („Keyless“) bereitgestellt wird.Keyless verarbeitet personenbezogene Daten in unserem Auftrag gemäß Art. 28 DSGVO.
+(einschließlich zur Geräteverknüpfung)
 
+Um dir einen sicheren Zugang zu deinem Bankkonto und die Authentifizierung deiner Identität bei der Nutzung
 
+deines N26-Kontos zu ermöglichen – insbesondere wenn du ein neues Gerät verknüpfst – bieten wir eine
 
-Wenn du diese Funktion aktivierst, wird ein verschlüsselter Schlüssel auf Grundlage deiner Gesichtsdatenerstellt. Diese Daten stammen aus dem Bild, das während deines Identifizierungsverfahrens bei derKontoeröffnung aufgenommen wurde, sowie einem Foto, das du bei der Aktivierung der Funktion selbstmachst. Der verschlüsselte Schlüssel wird sicher gespeichert und später verwendet, um deine Identität zu
+Gesichtserkennungs-basierte Methode an, die von Keyless Technologies S.r.l. („Keyless“) bereitgestellt wird.
 
-bestätigen, indem ein neu aufgenommenes Bild mit der gespeicherten verschlüsselten Darstellung verglichenwird – insbesondere wenn du ein neues Gerät mit deinem Konto verknüpfen möchtest. Für diesen Zweckverarbeiten wir außerdem deinen Namen, deine Kontonummer, Telefonnummer, Geräte-ID, Geräte-IP-Adresseund HTTP-Daten.
-
-
-
-Sobald du den Vorgang auf deinem Gerät autorisierst, greift Keyless vorübergehend auf die Kamera deinesGeräts zu, damit du ein Foto von dir machen kannst. Die rechtliche Grundlage für die Verarbeitung dieserbiometrischen Daten ist deine ausdrückliche Einwilligung gemäß Art. 6 Abs. 1 lit. a und Art. 9 Abs. 2 lit. a DSGVO.Du kannst deine Einwilligung jederzeit in den Sicherheitseinstellungen der App widerrufen. Der Widerruf dieserEinwilligung deaktiviert die Gesichtserkennung für die Geräteverknüpfung, ohne die Rechtmäßigkeit der bisdahin erfolgten Verarbeitung zu beeinträchtigen.
+Keyless verarbeitet personenbezogene Daten in unserem Auftrag gemäß Art. 28 DSGVO.
 
 
 
-33\. Datenverarbeitung bei Nutzung der Lounge Pässe
+Wenn du diese Funktion aktivierst, wird ein verschlüsselter Schlüssel auf Grundlage deiner Gesichtsdaten
 
-Wenn Du Dich entscheidest, einen DragonPass Flughafenlounge Pass („Lounge Pass“) zu erwerben,verarbeiten wir Deine personenbezogenen Daten – nämlich Deinen Vor- und Nachnamen – zur Bereitstellungder Lounge Pässe, die von DragonPass International Ltd., 173a Ashley Road, Hale, Altrincham, Cheshire, WA159SD, Vereinigtes Königreich („DragonPass“) über die N26 App angeboten werden.
+erstellt. Diese Daten stammen aus dem Bild, das während deines Identifizierungsverfahrens bei der
 
-Zu diesem Zweck übermitteln wir diese personenbezogenen Daten an DragonPass gemäß den AllgemeinenGeschäftsbedingungen der N26 Bank SE für die Funktion „Airport Lounges“.
+Kontoeröffnung aufgenommen wurde, sowie einem Foto, das du bei der Aktivierung der Funktion selbst
 
-Zu Abrechnungszwecken verarbeiten wir den Zeitpunkt der Nutzung des Passes sowie die Identifikation desFlughafens, an dem sich die Lounge befindet. Diese personenbezogenen Daten erhalten wir von DragonPass.
+machst. Der verschlüsselte Schlüssel wird sicher gespeichert und später verwendet, um deine Identität zu
 
-DragonPass handelt als unabhängiger Verantwortlicher und verwendet diese Daten zur Erstellung undVerwaltung der Lounge Pässe entsprechend den Allgemeinen Geschäftsbedingungen und denNutzungsbedingungen von DragonPass, denen Du beim Kauf des Lounge Passes zustimmst.
+bestätigen, indem ein neu aufgenommenes Bild mit der gespeicherten verschlüsselten Darstellung verglichen
 
-Deine personenbezogenen Daten werden auf Grundlage der Durchführung der oben genanntenVereinbarungen gemäß Art. 6 Abs. 1 lit. b DSGVO verarbeitet.
+wird – insbesondere wenn du ein neues Gerät mit deinem Konto verknüpfen möchtest. Für diesen Zweck
 
+verarbeiten wir außerdem deinen Namen, deine Kontonummer, Telefonnummer, Geräte-ID, Geräte-IP-Adresse
 
-
-34\. Datenverarbeitung bei Cashback-Initiativen und -Programmen
-
-In unserer App bieten wir Cashback-Kampagnen und weitere Aktionen („Cashback-Initiativen“) an, bei denen dudurch das Erfüllen bestimmter Voraussetzungen, wie das Tätigen von bestimmten Transaktionen innerhalbeines festgelegten Aktionszeitraums, attraktive Belohnungen erhalten kannst. Die Teilnahme an diesenCashback-Initiativen ist freiwillig. Die konkreten Bedingungen, einschließlich der Art der teilnahmefähigenTransaktionen, der Höhe der Belohnung sowie des Aktionszeitraums, können variieren. Wir können Cashbackauf bestimmte Kartentransaktionen mit deiner N26 Mastercard Debitkarte auch als Teil bestimmter N26Premium-Mitgliedschaften anbieten („Cashback-Programm“).
+und HTTP-Daten.
 
 
 
-Nimmst du an einer solchen Cashback-Initiative oder an einem solchen Cashback-Programm teil, verarbeitenwir bestimmte personenbezogene Daten von dir, die zur Verwaltung und Durchführung der Initiative bzw. desProgramms erforderlich sind. Dazu zählen insbesondere deine Transaktionsdaten (beispielsweise dasTransaktionsvolumen und die gewählte Zahlungsmethode, wie etwa Online-Kartenzahlung oder Kartenzahlungam POS) sowie Informationen, die wir im Rahmen unseres Vertragsverhältnisses mit dir verarbeiten,insbesondere deine Nutzer-ID und Art deine N26 Mitgliedschaft.
+Sobald du den Vorgang auf deinem Gerät autorisierst, greift Keyless vorübergehend auf die Kamera deines
+
+Geräts zu, damit du ein Foto von dir machen kannst. Die rechtliche Grundlage für die Verarbeitung dieser
+
+biometrischen Daten ist deine ausdrückliche Einwilligung gemäß Art. 6 Abs. 1 lit. a und Art. 9 Abs. 2 lit. a DSGVO.
+
+Du kannst deine Einwilligung jederzeit in den Sicherheitseinstellungen der App widerrufen. Der Widerruf dieser
+
+Einwilligung deaktiviert die Gesichtserkennung für die Geräteverknüpfung, ohne die Rechtmäßigkeit der bis
+
+dahin erfolgten Verarbeitung zu beeinträchtigen.
 
 
 
-Die Verarbeitung deiner Daten ist für die Teilnahme an der Aktion und somit zur Erfüllung eines Vertragserforderlich gemäß Art. 6 (1) b) DSGVO. Andernfalls ist die rechtmäßige Grundlage für diese Datenverarbeitungunser berechtigtes Interesse gemäß Art. 6 Abs. 1 lit. f) DSGVO. Diese dient dem legitimen Zweck,Werbekampagnen durchzuführen und deren ordnungsgemäßen Ablauf sicherzustellen. Weitere Informationenzum berechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung findest du in Abschnitt II. oben.
+33. Datenverarbeitung bei Nutzung der Lounge Pässe
 
-35\. Datenverarbeitung bei Teilnahme am N26 „Freunde werben“-Programm
+Wenn Du Dich entscheidest, einen DragonPass Flughafenlounge Pass („Lounge Pass“) zu erwerben,
 
-Wenn du am N26 „Freunde werben“-Programm („Programm“) teilnimmst, verarbeiten wir deinepersonenbezogenen Daten, um das Programm durchführen zu können. Dazu gehören zum Beispiel diePrüfung, ob du die Teilnahmebedingungen erfüllst, und die Verwaltung deiner Vorteile. Wir verarbeiten dafürInformationen wie deinen Namen, deine Nutzer-ID, Angaben zu deiner Teilnahme am Programm und die Artdeiner Mitgliedschaft (Mitgliedsstufe).
+verarbeiten wir Deine personenbezogenen Daten – nämlich Deinen Vor- und Nachnamen – zur Bereitstellung
 
-Die Verarbeitung deiner Daten ist für Teilnahme am Programm und somit zur Erfüllung eines Vertragsbezüglich der Teilnahme am Programm erforderlich gemäß Art. 6 (1) b) DSGVO.
+der Lounge Pässe, die von DragonPass International Ltd., 173a Ashley Road, Hale, Altrincham, Cheshire, WA15
+
+9SD, Vereinigtes Königreich („DragonPass“) über die N26 App angeboten werden.
+
+Zu diesem Zweck übermitteln wir diese personenbezogenen Daten an DragonPass gemäß den Allgemeinen
+
+Geschäftsbedingungen der N26 Bank SE für die Funktion „Airport Lounges“.
+
+Zu Abrechnungszwecken verarbeiten wir den Zeitpunkt der Nutzung des Passes sowie die Identifikation des
+
+Flughafens, an dem sich die Lounge befindet. Diese personenbezogenen Daten erhalten wir von DragonPass.
+
+DragonPass handelt als unabhängiger Verantwortlicher und verwendet diese Daten zur Erstellung und
+
+Verwaltung der Lounge Pässe entsprechend den Allgemeinen Geschäftsbedingungen und den
+
+Nutzungsbedingungen von DragonPass, denen Du beim Kauf des Lounge Passes zustimmst.
+
+Deine personenbezogenen Daten werden auf Grundlage der Durchführung der oben genannten
+
+Vereinbarungen gemäß Art. 6 Abs. 1 lit. b DSGVO verarbeitet.
 
 
 
-36\. Datenverarbeitung im Rahmen von N26 für Unter 18
+34. Datenverarbeitung bei Cashback-Initiativen und -Programmen
 
-Wenn Sie innerhalb Ihres Kontos einen „N26 für Unter 18“-Space für Ihr minderjähriges Kind eröffnen,verarbeitet N26 bestimmte personenbezogene Daten des Minderjährigen, die Sie als Inhaber der elterlichenVerantwortung während der Eröffnung des Spaces bereitstellen. Dazu gehören der Vor- und Nachname desMinderjährigen, Geburtsdatum und -ort, Staatsangehörigkeit, gesetzlicher Wohnsitz sowie eine Kopie derGeburtsurkunde. Diese Angaben sind erforderlich, um die Identität des Minderjährigen zu überprüfen und Ihreelterliche Verantwortung zu bestätigen, entsprechend den gesetzlichen Verpflichtungen von N26 (Artikel 6 Abs.1 lit. c DSGVO) sowie zur Durchführung des Vertrags mit Ihnen (Artikel 6 Abs. 1 lit. b DSGVO).
+In unserer App bieten wir Cashback-Kampagnen und weitere Aktionen („Cashback-Initiativen“) an, bei denen du
+
+durch das Erfüllen bestimmter Voraussetzungen, wie das Tätigen von bestimmten Transaktionen innerhalb
+
+eines festgelegten Aktionszeitraums, attraktive Belohnungen erhalten kannst. Die Teilnahme an diesen
+
+Cashback-Initiativen ist freiwillig. Die konkreten Bedingungen, einschließlich der Art der teilnahmefähigen
+
+Transaktionen, der Höhe der Belohnung sowie des Aktionszeitraums, können variieren. Wir können Cashback
+
+auf bestimmte Kartentransaktionen mit deiner N26 Mastercard Debitkarte auch als Teil bestimmter N26
+
+Premium-Mitgliedschaften anbieten („Cashback-Programm“).
 
 
 
-N26 bestätigt mittels einer automatisierten Entscheidung, dass die eingereichte Geburtsurkunde einauthentisches, von einer zuständigen Behörde ausgestelltes offizielles Dokument ist. Ebenfalls in diesemProzess entnehmen wir dem Dokument die oben genannten Informationen, um die Identität desMinderjährigen zu überprüfen, und vergleichen diese mit den zuvor von Ihnen als Kontoinhaberbereitgestellten Angaben. N26 verarbeitet zudem Ihren Namen, um zu prüfen, dass Sie als Kontoinhaber dieelterliche Verantwortung für den Minderjährigen innehaben. Diese Verarbeitung erfolgt auf Grundlage dergesetzlichen Verpflichtungen von N26 gemäß Artikel 6 Abs. 1 lit. c DSGVO sowie im Rahmen vorvertraglicherMaßnahmen auf Ihren Wunsch hin, vor Abschluss eines Vertrags mit N26, gemäß Artikel 6 Abs. 1 lit. b undArtikel 22 Abs. 2 lit. a DSGVO.
+Nimmst du an einer solchen Cashback-Initiative oder an einem solchen Cashback-Programm teil, verarbeiten
+
+wir bestimmte personenbezogene Daten von dir, die zur Verwaltung und Durchführung der Initiative bzw. des
+
+Programms erforderlich sind. Dazu zählen insbesondere deine Transaktionsdaten (beispielsweise das
+
+Transaktionsvolumen und die gewählte Zahlungsmethode, wie etwa Online-Kartenzahlung oder Kartenzahlung
+
+am POS) sowie Informationen, die wir im Rahmen unseres Vertragsverhältnisses mit dir verarbeiten,
+
+insbesondere deine Nutzer-ID und Art deine N26 Mitgliedschaft.
+
+
+
+Die Verarbeitung deiner Daten ist für die Teilnahme an der Aktion und somit zur Erfüllung eines Vertrags
+
+erforderlich gemäß Art. 6 (1) b) DSGVO. Andernfalls ist die rechtmäßige Grundlage für diese Datenverarbeitung
+
+unser berechtigtes Interesse gemäß Art. 6 Abs. 1 lit. f) DSGVO. Diese dient dem legitimen Zweck,
+
+Werbekampagnen durchzuführen und deren ordnungsgemäßen Ablauf sicherzustellen. Weitere Informationen
+
+zum berechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung findest du in Abschnitt II. oben.
+
+35. Datenverarbeitung bei Teilnahme am N26 „Freunde werben“-Programm
+
+Wenn du am N26 „Freunde werben“-Programm („Programm“) teilnimmst, verarbeiten wir deine
+
+personenbezogenen Daten, um das Programm durchführen zu können. Dazu gehören zum Beispiel die
+
+Prüfung, ob du die Teilnahmebedingungen erfüllst, und die Verwaltung deiner Vorteile. Wir verarbeiten dafür
+
+Informationen wie deinen Namen, deine Nutzer-ID, Angaben zu deiner Teilnahme am Programm und die Art
+
+deiner Mitgliedschaft (Mitgliedsstufe).
+
+Die Verarbeitung deiner Daten ist für Teilnahme am Programm und somit zur Erfüllung eines Vertrags
+
+bezüglich der Teilnahme am Programm erforderlich gemäß Art. 6 (1) b) DSGVO.
+
+
+
+36. Datenverarbeitung im Rahmen von N26 für Unter 18
+
+Wenn Sie innerhalb Ihres Kontos einen „N26 für Unter 18“-Space für Ihr minderjähriges Kind eröffnen,
+
+verarbeitet N26 bestimmte personenbezogene Daten des Minderjährigen, die Sie als Inhaber der elterlichen
+
+Verantwortung während der Eröffnung des Spaces bereitstellen. Dazu gehören der Vor- und Nachname des
+
+Minderjährigen, Geburtsdatum und -ort, Staatsangehörigkeit, gesetzlicher Wohnsitz sowie eine Kopie der
+
+Geburtsurkunde. Diese Angaben sind erforderlich, um die Identität des Minderjährigen zu überprüfen und Ihre
+
+elterliche Verantwortung zu bestätigen, entsprechend den gesetzlichen Verpflichtungen von N26 (Artikel 6 Abs.
+
+1 lit. c DSGVO) sowie zur Durchführung des Vertrags mit Ihnen (Artikel 6 Abs. 1 lit. b DSGVO).
+
+
+
+N26 bestätigt mittels einer automatisierten Entscheidung, dass die eingereichte Geburtsurkunde ein
+
+authentisches, von einer zuständigen Behörde ausgestelltes offizielles Dokument ist. Ebenfalls in diesem
+
+Prozess entnehmen wir dem Dokument die oben genannten Informationen, um die Identität des
+
+Minderjährigen zu überprüfen, und vergleichen diese mit den zuvor von Ihnen als Kontoinhaber
+
+bereitgestellten Angaben. N26 verarbeitet zudem Ihren Namen, um zu prüfen, dass Sie als Kontoinhaber die
+
+elterliche Verantwortung für den Minderjährigen innehaben. Diese Verarbeitung erfolgt auf Grundlage der
+
+gesetzlichen Verpflichtungen von N26 gemäß Artikel 6 Abs. 1 lit. c DSGVO sowie im Rahmen vorvertraglicher
+
+Maßnahmen auf Ihren Wunsch hin, vor Abschluss eines Vertrags mit N26, gemäß Artikel 6 Abs. 1 lit. b und
+
+Artikel 22 Abs. 2 lit. a DSGVO.
 
 
 
@@ -872,11 +2262,17 @@ Wenn Sie die von N26 getroffene automatisierte Entscheidung anfechten möchten, 
 
 Überprüfung dieser Entscheidung durch eine Person beantragen, wie in diesem Support-Center-Artikel
 
-beschrieben. Bitte beachten Sie, dass eine solche Überprüfung nur möglich ist, wenn Sie den „N26 für Unter18“-Space noch nicht eröffnet haben.
+beschrieben. Bitte beachten Sie, dass eine solche Überprüfung nur möglich ist, wenn Sie den „N26 für Unter
+
+18“-Space noch nicht eröffnet haben.
 
 
 
-N26 verarbeitet zudem die Kartendaten, um die erworbene Karte auszustellen und bereitzustellen, sowieTransaktionsdaten, die bei der Nutzung der Karte anfallen. Diese Verarbeitung ist für die Erfüllung unseresVertrags mit Ihnen erforderlich und erfolgt auf Grundlage von Artikel 6 Abs. 1 lit. b DSGVO.
+N26 verarbeitet zudem die Kartendaten, um die erworbene Karte auszustellen und bereitzustellen, sowie
+
+Transaktionsdaten, die bei der Nutzung der Karte anfallen. Diese Verarbeitung ist für die Erfüllung unseres
+
+Vertrags mit Ihnen erforderlich und erfolgt auf Grundlage von Artikel 6 Abs. 1 lit. b DSGVO.
 
 
 
@@ -888,41 +2284,131 @@ Verfügung zu stellen.
 
 
 
-37\. Datenverarbeitung im Rahmen von Wero
+37. Datenverarbeitung im Rahmen von Wero
 
 
 
-N26 bietet dir die Möglichkeit, die Zahlungsfunktion Wero gemäß den geltenden Wero-Nutzungsbedingungenzu nutzen. Mit Wero kannst du SEPA-Echtzeitüberweisungen unter Verwendung von Telefonnummern oderE-Mail-Adressen als Identifikatoren senden und empfangen.
+N26 bietet dir die Möglichkeit, die Zahlungsfunktion Wero gemäß den geltenden Wero-Nutzungsbedingungen
 
-Zur Bereitstellung von Wero arbeitet N26 mit der European Payments Initiative SE („EPI“) zusammen, die dasWero-Zahlungssystem sowie die zugehörige technische Infrastruktur betreibt. EPI handelt für die Bereitstellungder Wero-Funktionalität als Auftragsverarbeiter im Auftrag von N26 und in bestimmten Fällen – insbesonderezu Zwecken der Betrugsprävention und der Einhaltung gesetzlicher Vorgaben – als eigenständigerVerantwortlicher. Weitere Informationen über die Verarbeitungstätigkeiten von EPI findest du in derDatenschutzerklärung von EPI, die dir während des Registrierungsprozesses für Wero zur Verfügung gestelltwird.
+zu nutzen. Mit Wero kannst du SEPA-Echtzeitüberweisungen unter Verwendung von Telefonnummern oder
 
+E-Mail-Adressen als Identifikatoren senden und empfangen.
 
+Zur Bereitstellung von Wero arbeitet N26 mit der European Payments Initiative SE („EPI“) zusammen, die das
 
-Wenn du dich für Wero registrierst, verarbeiten wir deinen Namen, deine IBAN, deine Kunden-ID sowie dieTelefonnummer und/oder E-Mail-Adresse, die du mit deinem Wero-Profil verknüpfen möchtest. Darüber hinauswird eine eindeutige Wero-Kennung erzeugt, um dein Wero-Profil deinem N26-Konto zuzuordnen.
+Wero-Zahlungssystem sowie die zugehörige technische Infrastruktur betreibt. EPI handelt für die Bereitstellung
 
+der Wero-Funktionalität als Auftragsverarbeiter im Auftrag von N26 und in bestimmten Fällen – insbesondere
 
+zu Zwecken der Betrugsprävention und der Einhaltung gesetzlicher Vorgaben – als eigenständiger
 
-Wenn du eine Wero-Zahlung sendest oder empfängst, verarbeiten wir die personenbezogenen Daten, die fürdie Ausführung der entsprechenden SEPA-Echtzeitüberweisung erforderlich sind. Hierzu gehören insbesonderedie Namen des Zahlers und des Zahlungsempfängers, deren IBANs, der Zahlungsbetrag, Datum und Uhrzeitder Transaktion, der Verwendungszweck sowie die für die Transaktion verwendete Wero-Kennung. VorAusführung einer Zahlung kann der mit der ausgewählten Wero-Kennung verknüpfte Name desZahlungsempfängers angezeigt werden, um zu überprüfen, dass du den beabsichtigten Zahlungsempfängerkorrekt ausgewählt hast, und um geltende gesetzliche Anforderungen einzuhalten.
+Verantwortlicher. Weitere Informationen über die Verarbeitungstätigkeiten von EPI findest du in der
 
+Datenschutzerklärung von EPI, die dir während des Registrierungsprozesses für Wero zur Verfügung gestellt
 
-
-Die Verarbeitung personenbezogener Daten durch N26 zum Zweck deiner Registrierung für Wero sowie zurAbwicklung von Zahlungen über Wero ist für die Erfüllung des Vertrags zwischen dir und N26 über die Nutzungvon Wero gemäß Art. 6 Abs. 1 Buchst. b DSGVO erforderlich.
-
-
-
-38\. Datenverarbeitung im Rahmen von N26 Partner-Abos
-
-Wenn du über die N26 App einen Zugang zu einem N26 Partner-Abo („Partner-Abozugang“) erwirbst,verarbeiten wir zur Abwicklung deine personenbezogenen Daten, insbesondere deine N26 Nutzer-ID, deinWohnsitzland, deinen N26 Kontostatus und Kontostand sowie deinen N26 Mitgliedschaftsstatus. ZurBereitstellung des Zugangs über den Partner übermitteln wir gemäß den Allgemeinen Geschäftsbedingungenfür „N26 Partner-Abos“ und den spezifischen Angebotsbedingungen für den Zugang zum jeweiligenPartner-Abo deine pseudonymisierte Nutzer-ID sowie deine über N26 erworbene Zugangsberechtigung an denAbo-Partner. Um die Anzeige und Verwaltung deiner aktiven Partner-Abos innerhalb der N26 App zuermöglichen, verarbeiten wir zudem deinen Abo-Status (z.B. aktiv oder gekündigt). Wir verarbeiten deine Datenzur Erfüllung der oben genannten Vereinbarungen auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO. Der jeweiligeAbo-Partner handelt als unabhängiger Verantwortlicher und verwendet die pseudonymisierte Nutzer-IDausschließlich, um dein Partner-Konto deiner Zugangsberechtigung über N26 zuordnen zu können.
+wird.
 
 
 
-39\. Datenverarbeitung im Rahmen von „Ausgaben teilen”
+Wenn du dich für Wero registrierst, verarbeiten wir deinen Namen, deine IBAN, deine Kunden-ID sowie die
 
-N26 bietet dir die Möglichkeit, die Funktion „Ausgaben teilen“ zu nutzen, um innerhalb deiner N26 AppGruppen für geteilte Ausgaben mit anderen Personen zu erstellen und zu verwalten („Ausgabenteilen"-Gruppe). Wenn du eine „Ausgaben teilen“-Gruppe einrichtest oder daran teilnimmst, verarbeiten wirpersonenbezogene Daten, die zur Bereitstellung dieser Funktion erforderlich sind. Dazu gehören deinAnzeigename (dein Vorname und der Anfangsbuchstabe deines Nachnamens), die mit deinem Kontoverknüpfte Telefonnummer oder E-Mail-Adresse (vorbehaltlich deiner Einstellungen zur Kontaktsichtbarkeit –weitere Informationen hierzu findest du in Abschnitt III.5), deine vergangenen Transaktionen, die du alsAusgabe hinzufügst, die Details manuell erstellter Ausgaben (wie Beschreibung, Betrag, Datum und Aufteilung)sowie Referenzen zu den MoneyBeam-Zahlungen, die zum Ausgleich von Schulden verwendet werden.
+Telefonnummer und/oder E-Mail-Adresse, die du mit deinem Wero-Profil verknüpfen möchtest. Darüber hinaus
 
-Die Verarbeitung deiner personenbezogenen Daten durch N26 im Rahmen einer „Ausgaben teilen“-Gruppe istfür die Erfüllung des Vertrags zwischen dir und N26 gemäß Art. 6 (1) b) DSGVO erforderlich.
+wird eine eindeutige Wero-Kennung erzeugt, um dein Wero-Profil deinem N26-Konto zuzuordnen.
 
-Du kannst einer „Ausgaben teilen“-Gruppe auch Personen hinzufügen, die kein Konto bei N26 haben(„Nicht-N26-Kunden“). Wenn du einen Nicht-N26-Kunden hinzufügst, verarbeiten wir den von dir manuelleingegebenen Namen oder Spitznamen sowie dessen Anteil an den Ausgaben. Diese Verarbeitung ist zurWahrung des berechtigten Interesses von N26 und seinen Kunden erforderlich, um gemeinsame Schuldennachzuverfolgen, gemäß Art. 6 (1) f) DSGVO. Um die Verarbeitung personenbezogener Daten zu minimieren,bitten wir dich, anstelle des offiziellen vollständigen Namens einen Alias oder Spitznamen zu verwenden. Dubist dafür verantwortlich, diese Personen darüber zu informieren, dass du sie zur „Ausgaben teilen“-Gruppehinzugefügt hast und dass der für sie hinterlegte Name (bzw. Alias) sowie ihre Ausgabenanteile für alle anderenMitglieder der „Ausgaben teilen“-Gruppe sichtbar sind.
+
+
+Wenn du eine Wero-Zahlung sendest oder empfängst, verarbeiten wir die personenbezogenen Daten, die für
+
+die Ausführung der entsprechenden SEPA-Echtzeitüberweisung erforderlich sind. Hierzu gehören insbesondere
+
+die Namen des Zahlers und des Zahlungsempfängers, deren IBANs, der Zahlungsbetrag, Datum und Uhrzeit
+
+der Transaktion, der Verwendungszweck sowie die für die Transaktion verwendete Wero-Kennung. Vor
+
+Ausführung einer Zahlung kann der mit der ausgewählten Wero-Kennung verknüpfte Name des
+
+Zahlungsempfängers angezeigt werden, um zu überprüfen, dass du den beabsichtigten Zahlungsempfänger
+
+korrekt ausgewählt hast, und um geltende gesetzliche Anforderungen einzuhalten.
+
+
+
+Die Verarbeitung personenbezogener Daten durch N26 zum Zweck deiner Registrierung für Wero sowie zur
+
+Abwicklung von Zahlungen über Wero ist für die Erfüllung des Vertrags zwischen dir und N26 über die Nutzung
+
+von Wero gemäß Art. 6 Abs. 1 Buchst. b DSGVO erforderlich.
+
+
+
+38. Datenverarbeitung im Rahmen von N26 Partner-Abos
+
+Wenn du über die N26 App einen Zugang zu einem N26 Partner-Abo („Partner-Abozugang“) erwirbst,
+
+verarbeiten wir zur Abwicklung deine personenbezogenen Daten, insbesondere deine N26 Nutzer-ID, dein
+
+Wohnsitzland, deinen N26 Kontostatus und Kontostand sowie deinen N26 Mitgliedschaftsstatus. Zur
+
+Bereitstellung des Zugangs über den Partner übermitteln wir gemäß den Allgemeinen Geschäftsbedingungen
+
+für „N26 Partner-Abos“ und den spezifischen Angebotsbedingungen für den Zugang zum jeweiligen
+
+Partner-Abo deine pseudonymisierte Nutzer-ID sowie deine über N26 erworbene Zugangsberechtigung an den
+
+Abo-Partner. Um die Anzeige und Verwaltung deiner aktiven Partner-Abos innerhalb der N26 App zu
+
+ermöglichen, verarbeiten wir zudem deinen Abo-Status (z.B. aktiv oder gekündigt). Wir verarbeiten deine Daten
+
+zur Erfüllung der oben genannten Vereinbarungen auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO. Der jeweilige
+
+Abo-Partner handelt als unabhängiger Verantwortlicher und verwendet die pseudonymisierte Nutzer-ID
+
+ausschließlich, um dein Partner-Konto deiner Zugangsberechtigung über N26 zuordnen zu können.
+
+
+
+39. Datenverarbeitung im Rahmen von „Ausgaben teilen”
+
+N26 bietet dir die Möglichkeit, die Funktion „Ausgaben teilen“ zu nutzen, um innerhalb deiner N26 App
+
+Gruppen für geteilte Ausgaben mit anderen Personen zu erstellen und zu verwalten („Ausgaben
+
+teilen"-Gruppe). Wenn du eine „Ausgaben teilen“-Gruppe einrichtest oder daran teilnimmst, verarbeiten wir
+
+personenbezogene Daten, die zur Bereitstellung dieser Funktion erforderlich sind. Dazu gehören dein
+
+Anzeigename (dein Vorname und der Anfangsbuchstabe deines Nachnamens), die mit deinem Konto
+
+verknüpfte Telefonnummer oder E-Mail-Adresse (vorbehaltlich deiner Einstellungen zur Kontaktsichtbarkeit –
+
+weitere Informationen hierzu findest du in Abschnitt III.5), deine vergangenen Transaktionen, die du als
+
+Ausgabe hinzufügst, die Details manuell erstellter Ausgaben (wie Beschreibung, Betrag, Datum und Aufteilung)
+
+sowie Referenzen zu den MoneyBeam-Zahlungen, die zum Ausgleich von Schulden verwendet werden.
+
+Die Verarbeitung deiner personenbezogenen Daten durch N26 im Rahmen einer „Ausgaben teilen“-Gruppe ist
+
+für die Erfüllung des Vertrags zwischen dir und N26 gemäß Art. 6 (1) b) DSGVO erforderlich.
+
+Du kannst einer „Ausgaben teilen“-Gruppe auch Personen hinzufügen, die kein Konto bei N26 haben
+
+(„Nicht-N26-Kunden“). Wenn du einen Nicht-N26-Kunden hinzufügst, verarbeiten wir den von dir manuell
+
+eingegebenen Namen oder Spitznamen sowie dessen Anteil an den Ausgaben. Diese Verarbeitung ist zur
+
+Wahrung des berechtigten Interesses von N26 und seinen Kunden erforderlich, um gemeinsame Schulden
+
+nachzuverfolgen, gemäß Art. 6 (1) f) DSGVO. Um die Verarbeitung personenbezogener Daten zu minimieren,
+
+bitten wir dich, anstelle des offiziellen vollständigen Namens einen Alias oder Spitznamen zu verwenden. Du
+
+bist dafür verantwortlich, diese Personen darüber zu informieren, dass du sie zur „Ausgaben teilen“-Gruppe
+
+hinzugefügt hast und dass der für sie hinterlegte Name (bzw. Alias) sowie ihre Ausgabenanteile für alle anderen
+
+Mitglieder der „Ausgaben teilen“-Gruppe sichtbar sind.
 
 
 
@@ -930,43 +2416,149 @@ IV. Identifizierungsverfahren
 
 
 
-1\. Video-Ident-Verfahren
+1. Video-Ident-Verfahren
 
-N26 ist gesetzlich verpflichtet, bei der Kontoeröffnung deine Identität anhand eines gültigenAusweisdokuments zu überprüfen und bestimmte Daten aus dem Ausweisdokument zu speichern. Zu diesemZweck bieten wir dir über unseren Dienstleister IDNow und Sumsub ein Video-Ident-Verfahren an. N26 alsAuftragsverarbeiter übermittelt personenbezogene Daten zum Zwecke der gesetzlich vorgeschriebenenÜberprüfung deiner Identität an ihre externen Dienstleister. Im Hinblick auf das von IDNow oder Sumsubdurchgeführte Video-Ident-Verfahren verweisen wir auf die Allgemeinen Geschäftsbedingungen von IDNowbzw. Sumsub, die wir dir im Rahmen des Identifizierungsverfahrens zur Annahme zur Verfügung stellen.Während des Video-Ident-Verfahrens, das mittels eines aufgezeichneten Videoanrufs erfolgt, muss unserAnbieter IDNow bzw. Sumsub die Echtheit des von dir vorgelegten Personalausweises oder Reisepassessicherstellen. Du wirst gebeten, dich gemäß den Anweisungen des IDNow- bzw. Sumsub-Vertreters direkt imVideoanruf zu identifizieren. Deine personenbezogenen Daten werden zum Nachweis deiner Berechtigung zurNutzung unserer Dienste gemäß unseren gesetzlichen Verpflichtungen und auf Grundlage von Art. 6 (1) c)DSGVO erhoben. Um deine Identität anhand der im Identifizierungsverfahren aufgezeichneten Videos und desAusweisdokuments zu überprüfen, holen wir deine Einwilligung ein, sodass die Verarbeitung auf Art. 6 (1) a)DSGVO beruht. Nach Abschluss dieses Identifizierungsverfahrens werden deine personenbezogenen Daten solange aufbewahrt, wie es unsere gesetzlichen Verpflichtungen gemäß Art. 6 (1) c) DSGVO erfordern.
+N26 ist gesetzlich verpflichtet, bei der Kontoeröffnung deine Identität anhand eines gültigen
+
+Ausweisdokuments zu überprüfen und bestimmte Daten aus dem Ausweisdokument zu speichern. Zu diesem
+
+Zweck bieten wir dir über unseren Dienstleister IDNow und Sumsub ein Video-Ident-Verfahren an. N26 als
+
+Auftragsverarbeiter übermittelt personenbezogene Daten zum Zwecke der gesetzlich vorgeschriebenen
+
+Überprüfung deiner Identität an ihre externen Dienstleister. Im Hinblick auf das von IDNow oder Sumsub
+
+durchgeführte Video-Ident-Verfahren verweisen wir auf die Allgemeinen Geschäftsbedingungen von IDNow
+
+bzw. Sumsub, die wir dir im Rahmen des Identifizierungsverfahrens zur Annahme zur Verfügung stellen.
+
+Während des Video-Ident-Verfahrens, das mittels eines aufgezeichneten Videoanrufs erfolgt, muss unser
+
+Anbieter IDNow bzw. Sumsub die Echtheit des von dir vorgelegten Personalausweises oder Reisepasses
+
+sicherstellen. Du wirst gebeten, dich gemäß den Anweisungen des IDNow- bzw. Sumsub-Vertreters direkt im
+
+Videoanruf zu identifizieren. Deine personenbezogenen Daten werden zum Nachweis deiner Berechtigung zur
+
+Nutzung unserer Dienste gemäß unseren gesetzlichen Verpflichtungen und auf Grundlage von Art. 6 (1) c)
+
+DSGVO erhoben. Um deine Identität anhand der im Identifizierungsverfahren aufgezeichneten Videos und des
+
+Ausweisdokuments zu überprüfen, holen wir deine Einwilligung ein, sodass die Verarbeitung auf Art. 6 (1) a)
+
+DSGVO beruht. Nach Abschluss dieses Identifizierungsverfahrens werden deine personenbezogenen Daten so
+
+lange aufbewahrt, wie es unsere gesetzlichen Verpflichtungen gemäß Art. 6 (1) c) DSGVO erfordern.
 
 
 
-2\. Postident-Verfahren
+2. Postident-Verfahren
 
-Das Postident-Verfahren wird in Ausnahmefällen von der Deutschen Post AG im Auftrag von N26 durchgeführt.Mit dem Postident-Verfahren kannst du die Identitätsprüfung in deiner örtlichen Postfiliale durchführen lassen.
+Das Postident-Verfahren wird in Ausnahmefällen von der Deutschen Post AG im Auftrag von N26 durchgeführt.
 
-Wir senden dir eine E-Mail mit einem Coupon. Bitte bringe den ausgedruckten Coupon (mit individuellerReferenznummer zur internen Zuordnung der Ausweisdokumente) zusammen mit deinem Personalausweisoder Reisepass und deiner Meldebescheinigung zur nächsten Postfiliale.
+Mit dem Postident-Verfahren kannst du die Identitätsprüfung in deiner örtlichen Postfiliale durchführen lassen.
 
-Der Postmitarbeiter überträgt dann die Daten aus deinen Ausweisdokumenten in den Coupon. Anschließendmusst du diese Daten überprüfen und den Coupon unterschreiben. Diese Unterschrift wird von demPostmitarbeiter mit Unterschrift und Stempel bestätigt und an N26 übermittelt. Deine personenbezogenenDaten werden zum Nachweis deiner Berechtigung zur Nutzung unserer Dienste gemäß unseren gesetzlichenVerpflichtungen und auf Grundlage von Art. 6 (1) c) DSGVO erhoben. Nach Abschluss diesesIdentifizierungsverfahrens werden deine personenbezogenen Daten so lange aufbewahrt, wie es unseregesetzlichen Verpflichtungen gemäß Art. 6 (1) c) DSGVO erfordern.
+Wir senden dir eine E-Mail mit einem Coupon. Bitte bringe den ausgedruckten Coupon (mit individueller
 
-3\. Auto-ident Verfahren
+Referenznummer zur internen Zuordnung der Ausweisdokumente) zusammen mit deinem Personalausweis
 
-N26 muss im Rahmen der Kopplung deines Geräts zu deinem Konto ggf. deine Identität anhand eines gültigenAusweisdokuments überprüfen und bestimmte Daten aus dem Ausweisdokument speichern. Hierzu bieten wirdir über IDNow ein Auto-ident Verfahren an, als Auftragsverarbeiter, zum Zwecke der Überprüfung deinerIdentität. Für das von IDNow durchgeführte Identifizierungsverfahren, übermitteln wir deinepersonenbezogene Daten an diesen Dienstleister und verweisen auf die Allgemeinen Geschäftsbedingungenvon IDNow, die wir dir im Rahmen dieses Identifizierungsverfahrens zur Annahme zur Verfügung stellen. IDNowgreift nach deiner entsprechenden Genehmigung, die direkt auf deinem Gerät erfolgt, auf die Kamera deinesEndgeräts zu. Anschließend nimmt du selbst ein Foto von dir auf sowie ein Video, in dem du dich, wie auch dieVorder- und Rückseite deines Personalausweises oder die Hauptseite deines Reisepasses, bewegen sollst.
+oder Reisepass und deiner Meldebescheinigung zur nächsten Postfiliale.
 
-Deine personenbezogenen Daten werden aus Sicherheitsgründen und aufgrund unseres berechtigtenInteresses in der Erfüllung unserer gesetzlichen Verpflichtungen, gemäß Art. 6 (1) f) DSGVO erhoben. Um deineIdentität anhand der im Identifizierungsverfahren aufgezeichneten Fotos und Videos sowie desAusweisdokuments zu überprüfen, holen wir deine Einwilligung ein, sodass die Verarbeitung auf Art. 6 (1) a)DSGVO gestützt ist. Bitte beachte, dass wir als digitale Bank, die mit ihren KundInnen ausschließlich virtuellkommuniziert, nur eine Fernprüfung deiner Identität anbieten können und daher deine Einwilligung benötigen,um damit fortzufahren. Nach Abschluss dieses Identifizierungsverfahrens werden deine personenbezogenenDaten so lange aufbewahrt, wie es unsere gesetzlichen Verpflichtungen gemäß Art. 6 (1) c) DSGVO erfordern.
+Der Postmitarbeiter überträgt dann die Daten aus deinen Ausweisdokumenten in den Coupon. Anschließend
+
+musst du diese Daten überprüfen und den Coupon unterschreiben. Diese Unterschrift wird von dem
+
+Postmitarbeiter mit Unterschrift und Stempel bestätigt und an N26 übermittelt. Deine personenbezogenen
+
+Daten werden zum Nachweis deiner Berechtigung zur Nutzung unserer Dienste gemäß unseren gesetzlichen
+
+Verpflichtungen und auf Grundlage von Art. 6 (1) c) DSGVO erhoben. Nach Abschluss dieses
+
+Identifizierungsverfahrens werden deine personenbezogenen Daten so lange aufbewahrt, wie es unsere
+
+gesetzlichen Verpflichtungen gemäß Art. 6 (1) c) DSGVO erfordern.
+
+3. Auto-ident Verfahren
+
+N26 muss im Rahmen der Kopplung deines Geräts zu deinem Konto ggf. deine Identität anhand eines gültigen
+
+Ausweisdokuments überprüfen und bestimmte Daten aus dem Ausweisdokument speichern. Hierzu bieten wir
+
+dir über IDNow ein Auto-ident Verfahren an, als Auftragsverarbeiter, zum Zwecke der Überprüfung deiner
+
+Identität. Für das von IDNow durchgeführte Identifizierungsverfahren, übermitteln wir deine
+
+personenbezogene Daten an diesen Dienstleister und verweisen auf die Allgemeinen Geschäftsbedingungen
+
+von IDNow, die wir dir im Rahmen dieses Identifizierungsverfahrens zur Annahme zur Verfügung stellen. IDNow
+
+greift nach deiner entsprechenden Genehmigung, die direkt auf deinem Gerät erfolgt, auf die Kamera deines
+
+Endgeräts zu. Anschließend nimmt du selbst ein Foto von dir auf sowie ein Video, in dem du dich, wie auch die
+
+Vorder- und Rückseite deines Personalausweises oder die Hauptseite deines Reisepasses, bewegen sollst.
+
+Deine personenbezogenen Daten werden aus Sicherheitsgründen und aufgrund unseres berechtigten
+
+Interesses in der Erfüllung unserer gesetzlichen Verpflichtungen, gemäß Art. 6 (1) f) DSGVO erhoben. Um deine
+
+Identität anhand der im Identifizierungsverfahren aufgezeichneten Fotos und Videos sowie des
+
+Ausweisdokuments zu überprüfen, holen wir deine Einwilligung ein, sodass die Verarbeitung auf Art. 6 (1) a)
+
+DSGVO gestützt ist. Bitte beachte, dass wir als digitale Bank, die mit ihren KundInnen ausschließlich virtuell
+
+kommuniziert, nur eine Fernprüfung deiner Identität anbieten können und daher deine Einwilligung benötigen,
+
+um damit fortzufahren. Nach Abschluss dieses Identifizierungsverfahrens werden deine personenbezogenen
+
+Daten so lange aufbewahrt, wie es unsere gesetzlichen Verpflichtungen gemäß Art. 6 (1) c) DSGVO erfordern.
 
 
 
-4\. eID-Identifikationsverfahren
+4. eID-Identifikationsverfahren
 
-Als Alternative zum Video-Ident- und PostIdent-Verfahren bieten wir dir das eID-Verfahren über unserenDienstleister IDNow an.
+Als Alternative zum Video-Ident- und PostIdent-Verfahren bieten wir dir das eID-Verfahren über unseren
 
-N26 übermittelt zu diesem Zweck personenbezogene Daten an den externen Dienstleister IDNow, der alsAuftragsverarbeiter tätig wird, um deine Identität gemäß den gesetzlichen Vorgaben zu überprüfen. Für dasvon IDNow durchgeführte eID-Identifikationsverfahren gelten die Allgemeinen Geschäftsbedingungen vonIDNow, die wir dir im Rahmen des Identifikationsprozesses zur Annahme zur Verfügung stellen.
+Dienstleister IDNow an.
 
-Im Rahmen des eID-Verfahrens muss unser Dienstleister IDNow die Echtheit deines Personalausweises oderReisepasses sicherstellen. Du wirst aufgefordert, dein Ausweisdokument an die NFC-Schnittstelle deinesSmartphones zu halten und während des Prozesses deine eID-PIN einzugeben – entsprechend denAnweisungen von IDNow. Die relevanten personenbezogenen Daten werden dabei überprüft und über einengesicherten, verschlüsselten Kanal übermittelt.
+N26 übermittelt zu diesem Zweck personenbezogene Daten an den externen Dienstleister IDNow, der als
 
-Deine personenbezogenen Daten werden erhoben, um deine Berechtigung zur Nutzung unserer Dienstenachzuweisen, entsprechend unseren gesetzlichen Verpflichtungen und auf Grundlage von Art. 6 Abs. 1 lit. cDSGVO. Nach Abschluss des Identifikationsverfahrens werden deine personenbezogenen Daten so langeaufbewahrt, wie dies im Rahmen unserer gesetzlichen Verpflichtungen erforderlich ist, basierend auf Art. 6 Abs.1 lit. c DSGVO.
+Auftragsverarbeiter tätig wird, um deine Identität gemäß den gesetzlichen Vorgaben zu überprüfen. Für das
+
+von IDNow durchgeführte eID-Identifikationsverfahren gelten die Allgemeinen Geschäftsbedingungen von
+
+IDNow, die wir dir im Rahmen des Identifikationsprozesses zur Annahme zur Verfügung stellen.
+
+Im Rahmen des eID-Verfahrens muss unser Dienstleister IDNow die Echtheit deines Personalausweises oder
+
+Reisepasses sicherstellen. Du wirst aufgefordert, dein Ausweisdokument an die NFC-Schnittstelle deines
+
+Smartphones zu halten und während des Prozesses deine eID-PIN einzugeben – entsprechend den
+
+Anweisungen von IDNow. Die relevanten personenbezogenen Daten werden dabei überprüft und über einen
+
+gesicherten, verschlüsselten Kanal übermittelt.
+
+Deine personenbezogenen Daten werden erhoben, um deine Berechtigung zur Nutzung unserer Dienste
+
+nachzuweisen, entsprechend unseren gesetzlichen Verpflichtungen und auf Grundlage von Art. 6 Abs. 1 lit. c
+
+DSGVO. Nach Abschluss des Identifikationsverfahrens werden deine personenbezogenen Daten so lange
+
+aufbewahrt, wie dies im Rahmen unserer gesetzlichen Verpflichtungen erforderlich ist, basierend auf Art. 6 Abs.
+
+1 lit. c DSGVO.
 
 
 
-5\. Verfahren zur Bankkonto-Verifizierung
+5. Verfahren zur Bankkonto-Verifizierung
 
-Als Alternative zu den oben beschriebenen Identifizierungsverfahren bieten wir dir das Verfahren zurBankkonto-Verifizierung („Bank Account Verification“ – „BAV“) an, das teilweise über unseren DienstleisterFourthline durchgeführt wird.
+Als Alternative zu den oben beschriebenen Identifizierungsverfahren bieten wir dir das Verfahren zur
+
+Bankkonto-Verifizierung („Bank Account Verification“ – „BAV“) an, das teilweise über unseren Dienstleister
+
+Fourthline durchgeführt wird.
 
 
 
@@ -974,39 +2566,105 @@ Das BAV-Verfahren umfasst drei Schritte:
 
 1. Photo-KYC
 
-N26 übermittelt personenbezogene Daten an den externen Dienstleister Fourthline, alsAuftragsverarbeiter, zum Zweck der gesetzlich erforderlichen Identitätsprüfung. Fourthline greift –nachdem du hierzu direkt auf deinem Gerät deine Zustimmung erteilt hast – auf die Kamera deinesGeräts zu. Du wirst gebeten, ein Foto von dir aufzunehmen, ein kurzes Video zu erstellen, in dem dudich bewegst, sowie Bilder der Vorder- und Rückseite deines Ausweisdokuments anzufertigen. Indiesem Schritt muss Fourthline die Echtheit des vorgelegten Ausweisdokuments sicherstellen. du wirstwährend des gesamten Vorgangs direkt im Identifizierungsablauf angeleitet.
+N26 übermittelt personenbezogene Daten an den externen Dienstleister Fourthline, als
+
+Auftragsverarbeiter, zum Zweck der gesetzlich erforderlichen Identitätsprüfung. Fourthline greift –
+
+nachdem du hierzu direkt auf deinem Gerät deine Zustimmung erteilt hast – auf die Kamera deines
+
+Geräts zu. Du wirst gebeten, ein Foto von dir aufzunehmen, ein kurzes Video zu erstellen, in dem du
+
+dich bewegst, sowie Bilder der Vorder- und Rückseite deines Ausweisdokuments anzufertigen. In
+
+diesem Schritt muss Fourthline die Echtheit des vorgelegten Ausweisdokuments sicherstellen. du wirst
+
+während des gesamten Vorgangs direkt im Identifizierungsablauf angeleitet.
 
 2. Qualifizierte Elektronische Signatur („QES“)
 
-Anschließend wirst du gebeten, einen Vertrag mit einem Einmal-Passwort zu unterschreiben, das andeine registrierte Telefonnummer gesendet wird, gemäß den von Fourthline bereitgestelltenAnweisungen. Für die von Fourthline durchgeführten Schritte Photo-KYC und QES verweisen wir auf dieAllgemeinen Geschäftsbedingungen von Fourthline, die wir dir während des Identifizierungsprozesseszur Zustimmung bereitstellen.
+Anschließend wirst du gebeten, einen Vertrag mit einem Einmal-Passwort zu unterschreiben, das an
+
+deine registrierte Telefonnummer gesendet wird, gemäß den von Fourthline bereitgestellten
+
+Anweisungen. Für die von Fourthline durchgeführten Schritte Photo-KYC und QES verweisen wir auf die
+
+Allgemeinen Geschäftsbedingungen von Fourthline, die wir dir während des Identifizierungsprozesses
+
+zur Zustimmung bereitstellen.
 
 3. Bankkonto-Verifizierung
 
-Nachdem du die oben genannten Schritte abgeschlossen hast, wirst du aufgefordert, eineÜberweisung von einem anderen, auf deinen Namen geführten Bankkonto bei einem anderenFinanzinstitut auf ein operatives Bankkonto von N26 auszuführen. Dieser Schritt ermöglicht es uns, zuüberprüfen, ob die bei der Registrierung angegebenen Daten mit den Angaben deines anderen, bereitsverifizierten Bankkontos übereinstimmen.
+Nachdem du die oben genannten Schritte abgeschlossen hast, wirst du aufgefordert, eine
+
+Überweisung von einem anderen, auf deinen Namen geführten Bankkonto bei einem anderen
+
+Finanzinstitut auf ein operatives Bankkonto von N26 auszuführen. Dieser Schritt ermöglicht es uns, zu
+
+überprüfen, ob die bei der Registrierung angegebenen Daten mit den Angaben deines anderen, bereits
+
+verifizierten Bankkontos übereinstimmen.
 
 
 
-Deine personenbezogenen Daten werden zum Nachweis deiner Berechtigung zur Nutzung unserer Dienste aufGrundlage unserer gesetzlichen Verpflichtungen gemäß Art. 6 Abs. 1 lit. c DSGVO erhoben. Zur Überprüfungdeiner Identität anhand der im Identifizierungsverfahren erfassten Fotos und Videos sowie desAusweisdokuments holen wir deine Einwilligung ein; die Verarbeitung erfolgt daher auf Grundlage von Art. 6Abs. 1 lit. a DSGVO. Nach Abschluss dieses Identifizierungsverfahrens werden deine personenbezogenen Datenso lange gespeichert, wie es unsere gesetzlichen Verpflichtungen erfordern, auf Grundlage von Art. 6 Abs. 1 lit. cDSGVO.
+Deine personenbezogenen Daten werden zum Nachweis deiner Berechtigung zur Nutzung unserer Dienste auf
+
+Grundlage unserer gesetzlichen Verpflichtungen gemäß Art. 6 Abs. 1 lit. c DSGVO erhoben. Zur Überprüfung
+
+deiner Identität anhand der im Identifizierungsverfahren erfassten Fotos und Videos sowie des
+
+Ausweisdokuments holen wir deine Einwilligung ein; die Verarbeitung erfolgt daher auf Grundlage von Art. 6
+
+Abs. 1 lit. a DSGVO. Nach Abschluss dieses Identifizierungsverfahrens werden deine personenbezogenen Daten
+
+so lange gespeichert, wie es unsere gesetzlichen Verpflichtungen erfordern, auf Grundlage von Art. 6 Abs. 1 lit. c
+
+DSGVO.
 
 
 
 V. Datenaustausch mit der SCHUFA
 
-Wir tauschen personenbezogene Daten mit der SCHUFA Holding AG, Kormoranweg 5, 65201 Wiesbaden,Deutschland („SCHUFA“), im Zusammenhang mit unseren Bankdienstleistungen, einschließlich derKontoeröffnung und der Bereitstellung von Krediten, aus, um das Kreditrisiko zu steuern, deineKreditwürdigkeit zu bewerten, Identitäts- und Adressdaten zu verifizieren und Betrug vorzubeugen.
+Wir tauschen personenbezogene Daten mit der SCHUFA Holding AG, Kormoranweg 5, 65201 Wiesbaden,
+
+Deutschland („SCHUFA“), im Zusammenhang mit unseren Bankdienstleistungen, einschließlich der
+
+Kontoeröffnung und der Bereitstellung von Krediten, aus, um das Kreditrisiko zu steuern, deine
+
+Kreditwürdigkeit zu bewerten, Identitäts- und Adressdaten zu verifizieren und Betrug vorzubeugen.
 
 
 
-Wenn wir eine Anfrage bei der SCHUFA stellen, können wir, soweit verfügbar, Identitäts- und Adressdaten sowieInformationen zu deiner Kredithistorie, einschließlich Kredit-Scores und Ratings sowie deinemRückzahlungsverhalten, erhalten.
+Wenn wir eine Anfrage bei der SCHUFA stellen, können wir, soweit verfügbar, Identitäts- und Adressdaten sowie
+
+Informationen zu deiner Kredithistorie, einschließlich Kredit-Scores und Ratings sowie deinem
+
+Rückzahlungsverhalten, erhalten.
 
 
 
-Wir übermitteln zudem personenbezogene Daten über die Beantragung, Aufnahme, Durchführung undBeendigung unserer Vertragsbeziehung mit dir sowie Informationen über vertragswidriges Verhalten oderbetrügerisches Handeln an die SCHUFA. Dies umfasst Informationen über deine Bankkontobeziehung,Kreditverträge und deren Status, offene Forderungen sowie Zahlungsausfälle, sofern die geltenden gesetzlichenVoraussetzungen erfüllt sind.
+Wir übermitteln zudem personenbezogene Daten über die Beantragung, Aufnahme, Durchführung und
+
+Beendigung unserer Vertragsbeziehung mit dir sowie Informationen über vertragswidriges Verhalten oder
+
+betrügerisches Handeln an die SCHUFA. Dies umfasst Informationen über deine Bankkontobeziehung,
+
+Kreditverträge und deren Status, offene Forderungen sowie Zahlungsausfälle, sofern die geltenden gesetzlichen
+
+Voraussetzungen erfüllt sind.
 
 
 
-Dieser Datenaustausch erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b) und Art. 6 Abs. 1 lit. f) DSGVO. EinDatenaustausch auf Grundlage von Art. 6 Abs. 1 lit. f) DSGVO erfolgt nur, soweit dies zur Wahrung unsererberechtigten Interessen oder der berechtigten Interessen Dritter erforderlich ist und deine Grundrechte und
+Dieser Datenaustausch erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b) und Art. 6 Abs. 1 lit. f) DSGVO. Ein
 
-Grundfreiheiten nicht überwiegen. Wir tauschen zudem Daten mit der SCHUFA aus, um gesetzlichenVerpflichtungen zur Prüfung der Kreditwürdigkeit von Kunden gemäß § 505a BGB und § 18a KWGnachzukommen.
+Datenaustausch auf Grundlage von Art. 6 Abs. 1 lit. f) DSGVO erfolgt nur, soweit dies zur Wahrung unserer
+
+berechtigten Interessen oder der berechtigten Interessen Dritter erforderlich ist und deine Grundrechte und
+
+Grundfreiheiten nicht überwiegen. Wir tauschen zudem Daten mit der SCHUFA aus, um gesetzlichen
+
+Verpflichtungen zur Prüfung der Kreditwürdigkeit von Kunden gemäß § 505a BGB und § 18a KWG
+
+nachzukommen.
 
 
 
@@ -1014,11 +2672,17 @@ In diesem Zusammenhang entbindest du N26 vom Bankgeheimnis.
 
 
 
-Die SCHUFA agiert als unabhängiger Verantwortlicher und verarbeitet die erhaltenen Daten und verwendet sieauch zum Zwecke der Profilbildung (Scoring), um ihren Vertragspartnern im Europäischen Wirtschaftsraum, inder Schweiz und in anderen Drittländern (sofern ein Angemessenheitsbeschluss der Europäischen Kommission
+Die SCHUFA agiert als unabhängiger Verantwortlicher und verarbeitet die erhaltenen Daten und verwendet sie
+
+auch zum Zwecke der Profilbildung (Scoring), um ihren Vertragspartnern im Europäischen Wirtschaftsraum, in
+
+der Schweiz und in anderen Drittländern (sofern ein Angemessenheitsbeschluss der Europäischen Kommission
 
 vorliegt oder Standardvertragsklauseln vereinbart wurden, die unter www.schufa.de eingesehen werden
 
-können) Informationen zur Beurteilung der Kreditwürdigkeit natürlicher Personen und zu anderen Zwecken zurVerfügung zu stellen.
+können) Informationen zur Beurteilung der Kreditwürdigkeit natürlicher Personen und zu anderen Zwecken zur
+
+Verfügung zu stellen.
 
 
 
@@ -1030,7 +2694,15 @@ www.schufa.de/datenschutz.
 
 VI. Social Plugins
 
-Auf unserer Website sowie in unserem Support Center nutzen wir Share Buttons von Facebook, YouTube,LinkedIn, Twitter, Instagram und Glassdoor. Bei diesen Share Buttons handelt es sich nicht um Plugins vonDritten, und sie senden weder aktiv personenbezogene Daten oder sonstige Informationen noch erlauben sieDrittparteien, diese abzurufen. Die Share Buttons sind Hyperlinks, welche dich lediglich zur Website derentsprechenden Drittpartei weiterleiten, wenn du darauf klickst.
+Auf unserer Website sowie in unserem Support Center nutzen wir Share Buttons von Facebook, YouTube,
+
+LinkedIn, Twitter, Instagram und Glassdoor. Bei diesen Share Buttons handelt es sich nicht um Plugins von
+
+Dritten, und sie senden weder aktiv personenbezogene Daten oder sonstige Informationen noch erlauben sie
+
+Drittparteien, diese abzurufen. Die Share Buttons sind Hyperlinks, welche dich lediglich zur Website der
+
+entsprechenden Drittpartei weiterleiten, wenn du darauf klickst.
 
 
 
@@ -1042,7 +2714,13 @@ VII. N26 Social-Media-Seiten
 
 
 
-N26 unterhält öffentlich zugängliche Social-Media-Seiten auf Facebook, Instagram, YouTube, Twitter, LinkedInund TikTok (nachfolgend "Social-Media-Seiten"; die Netzwerke gemeinsam "Social-Media-Netzwerke"). BeimBesuch unserer Social-Media-Seiten auf den Social-Media-Netzwerken erheben die Netzwerkepersonenbezogene Daten von Ihnen als Internetnutzer.
+N26 unterhält öffentlich zugängliche Social-Media-Seiten auf Facebook, Instagram, YouTube, Twitter, LinkedIn
+
+und TikTok (nachfolgend "Social-Media-Seiten"; die Netzwerke gemeinsam "Social-Media-Netzwerke"). Beim
+
+Besuch unserer Social-Media-Seiten auf den Social-Media-Netzwerken erheben die Netzwerke
+
+personenbezogene Daten von Ihnen als Internetnutzer.
 
 
 
@@ -1050,13 +2728,51 @@ N26 unterhält öffentlich zugängliche Social-Media-Seiten auf Facebook, Instag
 
 
 
-Facebook, ein soziales Netzwerk, das von Meta Platforms Ireland Ltd, 4 Grand Canal Square, Dublin 2, Irland (imFolgenden "Meta") betrieben wird, stellt uns Nutzungsstatistiken zur Verfügung, die sich auf die Anzahl derWebsite-Besucher, die demografische Zusammensetzung der Website-Besucher und die Nutzung der einzelnenFunktionalitäten beziehen. Meta stellt diese Statistiken aus personenbezogenen Daten zusammen, die Metaerfasst, wenn du unsere Facebook-Seite besuchst. Diese Datenverarbeitung dient unserem berechtigtenInteresse, die Nutzererfahrung für unsere Seitenbesucher zielgruppenorientiert zu verbessern. DieRechtsgrundlage für diese Datenverarbeitung ist unser berechtigtes Interesse gemäß Art. 6 (1) f) DSGVO.Weitere Informationen zum berechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung findest du inAbschnitt II. oben. Wir haben keinen Zugriff auf die personenbezogenen Daten, die Facebook zur Erstellung
+Facebook, ein soziales Netzwerk, das von Meta Platforms Ireland Ltd, 4 Grand Canal Square, Dublin 2, Irland (im
 
-dieser Statistiken erhebt und können diese statistischen Daten nicht mit den Profilen unserer Follower odereinzelner Nutzer verknüpfen.
+Folgenden "Meta") betrieben wird, stellt uns Nutzungsstatistiken zur Verfügung, die sich auf die Anzahl der
+
+Website-Besucher, die demografische Zusammensetzung der Website-Besucher und die Nutzung der einzelnen
+
+Funktionalitäten beziehen. Meta stellt diese Statistiken aus personenbezogenen Daten zusammen, die Meta
+
+erfasst, wenn du unsere Facebook-Seite besuchst. Diese Datenverarbeitung dient unserem berechtigten
+
+Interesse, die Nutzererfahrung für unsere Seitenbesucher zielgruppenorientiert zu verbessern. Die
+
+Rechtsgrundlage für diese Datenverarbeitung ist unser berechtigtes Interesse gemäß Art. 6 (1) f) DSGVO.
+
+Weitere Informationen zum berechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung findest du in
+
+Abschnitt II. oben. Wir haben keinen Zugriff auf die personenbezogenen Daten, die Facebook zur Erstellung
+
+dieser Statistiken erhebt und können diese statistischen Daten nicht mit den Profilen unserer Follower oder
+
+einzelner Nutzer verknüpfen.
 
 
 
-Darüber hinaus verwendet Facebook sogenannte Cookies, die auf deinem Gerät gespeichert werden, wenn duunsere Facebook-Seite besuchst. Dies kann auch dann geschehen, wenn du kein Facebook Account hast odernicht in deinen Account eingeloggt bist, während du unsere Facebook-Seite besuchst. Wir haben keinen Zugriffauf personenbezogene Daten, die Meta bei der Verwendung von Cookies sammelt. Einzelheiten zur Erhebungund Speicherung deiner personenbezogenen Daten sowie zu Art, Umfang und Zweck der Nutzung durch Metafindest du in den Datenschutzbestimmungen von Meta unter: https://www.facebook.com/policy.php. AlsBetreiber des Profils sind wir gemeinsam mit Facebook für die Verarbeitung deiner personenbezogenen Datenverantwortlich. Wir haben mit Facebook eine Vereinbarung über die gemeinsame Verantwortlichkeit (im Sinnevon Art. 26 DSGVO) geschlossen. Diese können Sie hier einsehen:https://www.facebook.com/legal/terms/page_controller_addendum. Weitere Informationen finden Sie hier:https://www.facebook.com/legal/terms/information_about_page_insights_data.
+Darüber hinaus verwendet Facebook sogenannte Cookies, die auf deinem Gerät gespeichert werden, wenn du
+
+unsere Facebook-Seite besuchst. Dies kann auch dann geschehen, wenn du kein Facebook Account hast oder
+
+nicht in deinen Account eingeloggt bist, während du unsere Facebook-Seite besuchst. Wir haben keinen Zugriff
+
+auf personenbezogene Daten, die Meta bei der Verwendung von Cookies sammelt. Einzelheiten zur Erhebung
+
+und Speicherung deiner personenbezogenen Daten sowie zu Art, Umfang und Zweck der Nutzung durch Meta
+
+findest du in den Datenschutzbestimmungen von Meta unter: https://www.facebook.com/policy.php. Als
+
+Betreiber des Profils sind wir gemeinsam mit Facebook für die Verarbeitung deiner personenbezogenen Daten
+
+verantwortlich. Wir haben mit Facebook eine Vereinbarung über die gemeinsame Verantwortlichkeit (im Sinne
+
+von Art. 26 DSGVO) geschlossen. Diese können Sie hier einsehen:
+
+https://www.facebook.com/legal/terms/page_controller_addendum. Weitere Informationen finden Sie hier:
+
+https://www.facebook.com/legal/terms/information_about_page_insights_data.
 
 
 
@@ -1064,11 +2780,45 @@ Darüber hinaus verwendet Facebook sogenannte Cookies, die auf deinem Gerät ges
 
 
 
-Instagram, ein soziales Netzwerk, das von Meta betrieben wird, stellt uns Nutzungsstatistiken zumNutzerwachstum, Nutzerdemographie und der Nutzung der einzelnen Funktionalitäten zur Verfügung. Metaerstellt diese Statistiken aus personenbezogenen Daten, die Meta erhebt, wenn du unsere Instagram-Seitebesuchst. Diese Datenverarbeitung dient unserem berechtigten Interesse, das Nutzungserlebnis für unsereSeitenbesucher zielgruppenorientiert zu verbessern. Die Rechtsgrundlage für die Datenverarbeitung ist daherArt. 6 (1) f) DSGVO. Weitere Informationen zum berechtigten Interesse als Rechtsgrundlage für dieDatenverarbeitung findest du in Abschnitt II. oben. Wir haben keinen Zugriff auf die personenbezogenen Daten,die Meta zur Erstellung dieser Statistiken erhebt, und können diese statistischen Daten nicht mit den Profilenunserer Fans oder einzelner Nutzer verknüpfen.
+Instagram, ein soziales Netzwerk, das von Meta betrieben wird, stellt uns Nutzungsstatistiken zum
+
+Nutzerwachstum, Nutzerdemographie und der Nutzung der einzelnen Funktionalitäten zur Verfügung. Meta
+
+erstellt diese Statistiken aus personenbezogenen Daten, die Meta erhebt, wenn du unsere Instagram-Seite
+
+besuchst. Diese Datenverarbeitung dient unserem berechtigten Interesse, das Nutzungserlebnis für unsere
+
+Seitenbesucher zielgruppenorientiert zu verbessern. Die Rechtsgrundlage für die Datenverarbeitung ist daher
+
+Art. 6 (1) f) DSGVO. Weitere Informationen zum berechtigten Interesse als Rechtsgrundlage für die
+
+Datenverarbeitung findest du in Abschnitt II. oben. Wir haben keinen Zugriff auf die personenbezogenen Daten,
+
+die Meta zur Erstellung dieser Statistiken erhebt, und können diese statistischen Daten nicht mit den Profilen
+
+unserer Fans oder einzelner Nutzer verknüpfen.
 
 
 
-Dies kann auch dann geschehen, wenn du kein Instagram Account hast oder nicht in deinen Account eingeloggtbist, während du unsere Instagram-Seite besuchst. Wir haben keinen Zugriff auf die personenbezogenenDaten, die Instagram bei der Verwendung von Cookies sammelt. Einzelheiten zur Erhebung und Speicherungdeiner personenbezogenen Daten sowie zu Art, Umfang und Zweck der Nutzung durch Instagram findest du inden Datenschutzbestimmungen von Instagram unter: https://help.instagram.com/519522125107875. AlsBetreiber des Profils sind wir gemeinsam mit Meta, als Betreiber von Instagram, für die Verarbeitung deinerpersonenbezogenen Daten verantwortlich. Wir haben mit Meta als Betreiber von Instagram eine Vereinbarungüber die gemeinsame Verantwortlichkeit (im Sinne von Art. 26 DSGVO) geschlossen. Du findest diese hier:https://www.facebook.com/legal/terms/page_controller_addendum. Weitere Informationen findest du hier:https://www.facebook.com/legal/terms/information_about_page_insights_data.
+Dies kann auch dann geschehen, wenn du kein Instagram Account hast oder nicht in deinen Account eingeloggt
+
+bist, während du unsere Instagram-Seite besuchst. Wir haben keinen Zugriff auf die personenbezogenen
+
+Daten, die Instagram bei der Verwendung von Cookies sammelt. Einzelheiten zur Erhebung und Speicherung
+
+deiner personenbezogenen Daten sowie zu Art, Umfang und Zweck der Nutzung durch Instagram findest du in
+
+den Datenschutzbestimmungen von Instagram unter: https://help.instagram.com/519522125107875. Als
+
+Betreiber des Profils sind wir gemeinsam mit Meta, als Betreiber von Instagram, für die Verarbeitung deiner
+
+personenbezogenen Daten verantwortlich. Wir haben mit Meta als Betreiber von Instagram eine Vereinbarung
+
+über die gemeinsame Verantwortlichkeit (im Sinne von Art. 26 DSGVO) geschlossen. Du findest diese hier:
+
+https://www.facebook.com/legal/terms/page_controller_addendum. Weitere Informationen findest du hier:
+
+https://www.facebook.com/legal/terms/information_about_page_insights_data.
 
 
 
@@ -1076,13 +2826,45 @@ Dies kann auch dann geschehen, wenn du kein Instagram Account hast oder nicht in
 
 
 
-YouTube, ein Video-Hosting-Dienst, der von Google Ireland Limited, Gordon House, Barrow Street, Dublin 4,Irland (nachfolgend: „YouTube”), betrieben wird, stellt uns Nutzungsstatistiken zum Nutzerwachstum,Nutzerdemografie und Nutzung der einzelnen Funktionalitäten zur Verfügung. YouTube erstellt dieseStatistiken aus personenbezogenen Daten, die YouTube erhebt, wenn du unsere YouTube-Seite besuchst. DieseDatenverarbeitung dient unserem berechtigten Interesse, das Nutzungserlebnis für unsere Seitenbesucherzielgruppenorientiert zu verbessern. Die Rechtsgrundlage für die Datenverarbeitung ist daher Art. 6 (1) f)DSGVO. Weitere Informationen zum berechtigten Interesse als Rechtsgrundlage für die Datenverarbeitungfindest du in Abschnitt II. oben. Wir haben keinen Zugriff auf die personenbezogenen Daten, die YouTube zur
+YouTube, ein Video-Hosting-Dienst, der von Google Ireland Limited, Gordon House, Barrow Street, Dublin 4,
 
-Erstellung dieser Statistiken erhebt, und können diese statistischen Daten nicht mit den Profilen unserer Fansoder einzelner Nutzer verknüpfen.
+Irland (nachfolgend: „YouTube”), betrieben wird, stellt uns Nutzungsstatistiken zum Nutzerwachstum,
+
+Nutzerdemografie und Nutzung der einzelnen Funktionalitäten zur Verfügung. YouTube erstellt diese
+
+Statistiken aus personenbezogenen Daten, die YouTube erhebt, wenn du unsere YouTube-Seite besuchst. Diese
+
+Datenverarbeitung dient unserem berechtigten Interesse, das Nutzungserlebnis für unsere Seitenbesucher
+
+zielgruppenorientiert zu verbessern. Die Rechtsgrundlage für die Datenverarbeitung ist daher Art. 6 (1) f)
+
+DSGVO. Weitere Informationen zum berechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung
+
+findest du in Abschnitt II. oben. Wir haben keinen Zugriff auf die personenbezogenen Daten, die YouTube zur
+
+Erstellung dieser Statistiken erhebt, und können diese statistischen Daten nicht mit den Profilen unserer Fans
+
+oder einzelner Nutzer verknüpfen.
 
 
 
-Darüber hinaus verwendet YouTube so genannte Cookies, die auf deinem Gerät gespeichert werden, wenn duunsere YouTube-Seite besuchst. Dies kann auch dann geschehen, wenn du kein YouTube Account hast odernicht in deinen Account eingeloggt bist, während du unser Profil besuchst. Wir haben keinen Zugriff auf diepersonenbezogenen Daten, die YouTube bei der Verwendung von Cookies sammelt. Einzelheiten zur Erhebungund Speicherung deiner personenbezogenen Daten sowie zu Art, Umfang und Zweck der Nutzung durchYouTube findest du in den Datenschutzbestimmungen von YouTube unter:https://policies.google.com/privacy?hl=de. Als Betreiber des Profils sind wir gemeinsam mit Google, alsBetreiber von YouTube, für die Verarbeitung deiner personenbezogenen Daten verantwortlich (im Sinne vonArt. 26 DSGVO).
+Darüber hinaus verwendet YouTube so genannte Cookies, die auf deinem Gerät gespeichert werden, wenn du
+
+unsere YouTube-Seite besuchst. Dies kann auch dann geschehen, wenn du kein YouTube Account hast oder
+
+nicht in deinen Account eingeloggt bist, während du unser Profil besuchst. Wir haben keinen Zugriff auf die
+
+personenbezogenen Daten, die YouTube bei der Verwendung von Cookies sammelt. Einzelheiten zur Erhebung
+
+und Speicherung deiner personenbezogenen Daten sowie zu Art, Umfang und Zweck der Nutzung durch
+
+YouTube findest du in den Datenschutzbestimmungen von YouTube unter:
+
+https://policies.google.com/privacy?hl=de. Als Betreiber des Profils sind wir gemeinsam mit Google, als
+
+Betreiber von YouTube, für die Verarbeitung deiner personenbezogenen Daten verantwortlich (im Sinne von
+
+Art. 26 DSGVO).
 
 
 
@@ -1090,11 +2872,43 @@ Darüber hinaus verwendet YouTube so genannte Cookies, die auf deinem Gerät ges
 
 
 
-X, ein soziales Netzwerk, das von der Twitter International Company, One Cumberland Place, Fenian Street,Dublin 2, D02 AX07, Irland (im Folgenden „Twitter”) betrieben wird, stellt uns Nutzungsstatistiken zur Verfügungzum Nutzerwachstum, Nutzerdemographie und der Nutzung der einzelnen Funktionalitäten zur Verfügung.Twitter erstellt diese Statistiken aus personenbezogenen Daten, die Twitter erhebt, wenn du unsere X-Seitebesuchst. Diese Datenverarbeitung dient unserem berechtigten Interesse, das Nutzungserlebnis für unsereSeitenbesucher zielgruppenorientiert zu verbessern. Die Rechtsgrundlage für die Datenverarbeitung ist daherArt. 6 (1) f) DSGVO. Weitere Informationen zum berechtigten Interesse als Rechtsgrundlage für dieDatenverarbeitung findest du in Abschnitt II. oben. Wir haben keinen Zugriff auf die personenbezogenen Daten,die Twitter zur Erstellung dieser Statistiken erhebt, und können diese statistischen Daten nicht mit den Profilenunserer Fans oder einzelner Nutzer verknüpfen.
+X, ein soziales Netzwerk, das von der Twitter International Company, One Cumberland Place, Fenian Street,
+
+Dublin 2, D02 AX07, Irland (im Folgenden „Twitter”) betrieben wird, stellt uns Nutzungsstatistiken zur Verfügung
+
+zum Nutzerwachstum, Nutzerdemographie und der Nutzung der einzelnen Funktionalitäten zur Verfügung.
+
+Twitter erstellt diese Statistiken aus personenbezogenen Daten, die Twitter erhebt, wenn du unsere X-Seite
+
+besuchst. Diese Datenverarbeitung dient unserem berechtigten Interesse, das Nutzungserlebnis für unsere
+
+Seitenbesucher zielgruppenorientiert zu verbessern. Die Rechtsgrundlage für die Datenverarbeitung ist daher
+
+Art. 6 (1) f) DSGVO. Weitere Informationen zum berechtigten Interesse als Rechtsgrundlage für die
+
+Datenverarbeitung findest du in Abschnitt II. oben. Wir haben keinen Zugriff auf die personenbezogenen Daten,
+
+die Twitter zur Erstellung dieser Statistiken erhebt, und können diese statistischen Daten nicht mit den Profilen
+
+unserer Fans oder einzelner Nutzer verknüpfen.
 
 
 
-Darüber hinaus verwendet Twitter sogenannte Cookies, die auf deinem Gerät gespeichert werden, wenn duunsere Seite besuchst. Dies kann auch dann geschehen, wenn du keinen X-Account hast oder nicht in deinenAccount eingeloggt bist, während du unser Profil besuchst. Wir haben keinen Zugriff auf die personenbezogeneDaten, die Twitter bei der Verwendung von Cookies sammelt. Einzelheiten zur Erhebung und Speicherungdeiner personenbezogenen Daten sowie zu Art, Umfang und Zweck der Nutzung durch Twitter findest du inden Datenschutzbestimmungen von Twitter unter: https://twitter.com/de/privacy. Als Betreiber des Profils sindwir gemeinsam mit Twitter für die Verarbeitung deiner personenbezogenen Daten verantwortlich (im Sinne vonArt. 26 DSGVO).
+Darüber hinaus verwendet Twitter sogenannte Cookies, die auf deinem Gerät gespeichert werden, wenn du
+
+unsere Seite besuchst. Dies kann auch dann geschehen, wenn du keinen X-Account hast oder nicht in deinen
+
+Account eingeloggt bist, während du unser Profil besuchst. Wir haben keinen Zugriff auf die personenbezogene
+
+Daten, die Twitter bei der Verwendung von Cookies sammelt. Einzelheiten zur Erhebung und Speicherung
+
+deiner personenbezogenen Daten sowie zu Art, Umfang und Zweck der Nutzung durch Twitter findest du in
+
+den Datenschutzbestimmungen von Twitter unter: https://twitter.com/de/privacy. Als Betreiber des Profils sind
+
+wir gemeinsam mit Twitter für die Verarbeitung deiner personenbezogenen Daten verantwortlich (im Sinne von
+
+Art. 26 DSGVO).
 
 
 
@@ -1102,9 +2916,43 @@ Darüber hinaus verwendet Twitter sogenannte Cookies, die auf deinem Gerät gesp
 
 
 
-LinkedIn, ein soziales Netzwerk, das von LinkedIn Ireland Unlimited Company, Wilton Place, Dublin 2, Irland (imFolgenden „LinkedIn”) betrieben wird, stellt uns Nutzungsstatistiken zum Nutzerwachstum,Nutzerdemographie, Nutzung der einzelnen Funktionalitäten zur Verfügung. LinkedIn erstellt diese Statistikenaus personenbezogenen Daten, die LinkedIn erhebt, wenn du unsere LinkedIn-Seite besuchst. DieseDatenverarbeitung dient unserem berechtigten Interesse, das Nutzungserlebnis für unsere Seitenbesucherzielgruppenorientiert zu verbessern. Die Rechtsgrundlage für die Datenverarbeitung ist daher Art. 6 (1) f)DSGVO. Weitere Informationen zum berechtigten Interesse als Rechtsgrundlage für die Datenverarbeitungfindest du Abschnitt II. oben. Wir haben keinen Zugriff auf die personenbezogenen Daten, die LinkedIn zurErstellung dieser Statistiken erhebt, und können diese statistischen Daten nicht mit den Profilen unserer Fansoder einzelner Nutzer verknüpfen.
+LinkedIn, ein soziales Netzwerk, das von LinkedIn Ireland Unlimited Company, Wilton Place, Dublin 2, Irland (im
 
-Darüber hinaus verwendet LinkedIn sogenannte Cookies, die auf deinem Gerät gespeichert werden, wenn duunsere Seite besuchst. Dies kann auch dann geschehen, wenn du kein LinkedIn Account hast oder nicht indeinen Account eingeloggt bist, während du unsere Profil besuchst. Einzelheiten zur Erhebung und Speicherungdeiner personenbezogenen Daten sowie zu Art, Umfang und Zweck der Nutzung durch LinkedIn findest du inden Datenschutzbestimmungen von LinkedIn unter: https://de.linkedin.com/legal/privacy-policy?. Als Betreiberdes Profils sind wir gemeinsam mit LinkedIn für die Verarbeitung deiner personenbezogenen Datenverantwortlich. Wir haben mit LinkedIn eine Vereinbarung über die gemeinsame Verantwortlichkeit (im Sinnevon Art. 26 DSGVO) geschlossen. Du findest diese hier:https://legal.linkedin.com/pages-joint-controller-addendum.
+Folgenden „LinkedIn”) betrieben wird, stellt uns Nutzungsstatistiken zum Nutzerwachstum,
+
+Nutzerdemographie, Nutzung der einzelnen Funktionalitäten zur Verfügung. LinkedIn erstellt diese Statistiken
+
+aus personenbezogenen Daten, die LinkedIn erhebt, wenn du unsere LinkedIn-Seite besuchst. Diese
+
+Datenverarbeitung dient unserem berechtigten Interesse, das Nutzungserlebnis für unsere Seitenbesucher
+
+zielgruppenorientiert zu verbessern. Die Rechtsgrundlage für die Datenverarbeitung ist daher Art. 6 (1) f)
+
+DSGVO. Weitere Informationen zum berechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung
+
+findest du Abschnitt II. oben. Wir haben keinen Zugriff auf die personenbezogenen Daten, die LinkedIn zur
+
+Erstellung dieser Statistiken erhebt, und können diese statistischen Daten nicht mit den Profilen unserer Fans
+
+oder einzelner Nutzer verknüpfen.
+
+Darüber hinaus verwendet LinkedIn sogenannte Cookies, die auf deinem Gerät gespeichert werden, wenn du
+
+unsere Seite besuchst. Dies kann auch dann geschehen, wenn du kein LinkedIn Account hast oder nicht in
+
+deinen Account eingeloggt bist, während du unsere Profil besuchst. Einzelheiten zur Erhebung und Speicherung
+
+deiner personenbezogenen Daten sowie zu Art, Umfang und Zweck der Nutzung durch LinkedIn findest du in
+
+den Datenschutzbestimmungen von LinkedIn unter: https://de.linkedin.com/legal/privacy-policy?. Als Betreiber
+
+des Profils sind wir gemeinsam mit LinkedIn für die Verarbeitung deiner personenbezogenen Daten
+
+verantwortlich. Wir haben mit LinkedIn eine Vereinbarung über die gemeinsame Verantwortlichkeit (im Sinne
+
+von Art. 26 DSGVO) geschlossen. Du findest diese hier:
+
+https://legal.linkedin.com/pages-joint-controller-addendum.
 
 
 
@@ -1112,11 +2960,45 @@ Darüber hinaus verwendet LinkedIn sogenannte Cookies, die auf deinem Gerät ges
 
 
 
-TikTok, ein soziales Mediennetzwerk, das von TikTok Information Technologies UK Limited, Kaleidoscope, 4Lindsey St, Barbican, London EC1A 9HP, Großbritannien (im Folgenden "TikTok") betrieben wird, stellt unsNutzungsstatistiken in Bezug auf Ausgaben, Reichweite, Impressionen, Klicks, Ansichten und Ereignisse sowieKosten pro Ereignis zur Verfügung. TikTok erstellt diese Statistiken aus personenbezogenen Daten, die TikTokerhebt, wenn du unsere TikTok-Seite besuchst. Diese Datenverarbeitung dient unserem berechtigten Interesse,das Nutzererlebnis für unsere Seitenbesucher zielgruppenorientiert zu verbessern. Die Rechtsgrundlage für dieDatenverarbeitung ist daher Art. 6 (1) f) DSGVO. Weitere Informationen zum berechtigten Interesse alsRechtsgrundlage für die Datenverarbeitung findest du in Abschnitt II. oben. Wir haben keinen Zugriff auf diepersonenbezogenen Daten, die TikTok zur Erstellung dieser Statistiken verarbeitet, und können diesestatistischen Daten nicht mit den Profilen einzelner Nutzer verknüpfen.
+TikTok, ein soziales Mediennetzwerk, das von TikTok Information Technologies UK Limited, Kaleidoscope, 4
+
+Lindsey St, Barbican, London EC1A 9HP, Großbritannien (im Folgenden "TikTok") betrieben wird, stellt uns
+
+Nutzungsstatistiken in Bezug auf Ausgaben, Reichweite, Impressionen, Klicks, Ansichten und Ereignisse sowie
+
+Kosten pro Ereignis zur Verfügung. TikTok erstellt diese Statistiken aus personenbezogenen Daten, die TikTok
+
+erhebt, wenn du unsere TikTok-Seite besuchst. Diese Datenverarbeitung dient unserem berechtigten Interesse,
+
+das Nutzererlebnis für unsere Seitenbesucher zielgruppenorientiert zu verbessern. Die Rechtsgrundlage für die
+
+Datenverarbeitung ist daher Art. 6 (1) f) DSGVO. Weitere Informationen zum berechtigten Interesse als
+
+Rechtsgrundlage für die Datenverarbeitung findest du in Abschnitt II. oben. Wir haben keinen Zugriff auf die
+
+personenbezogenen Daten, die TikTok zur Erstellung dieser Statistiken verarbeitet, und können diese
+
+statistischen Daten nicht mit den Profilen einzelner Nutzer verknüpfen.
 
 
 
-Wir sind gemeinsam mit TikTok für die Verarbeitung Ihrer personenbezogenen Daten zu diesem Zweckverantwortlich. Wir haben mit TikTok eine Vereinbarung über die gemeinsame Verantwortlichkeit (im Sinne vonArt. 26 DSGVO) geschlossen. Diese kannst du hier einsehen für die Analyse der Interaktionen mit unsererTikTok-Seite: https://www.tiktok.com/legal/page/global/tiktok-analytics-joint-controller-addendum/en und hierfür die Analyse der Interaktionen mit Anzeigen, die wir auf TikTok veröffentlichen:https://ads.tiktok.com/i18n/official/policy/jurisdiction-specific-terms. Weitere Informationen darüber, wie TikTokpersonenbezogene Daten verarbeitet, einschließlich der Rechtsgrundlage, auf die sich TikTok stützt, und derMöglichkeiten, Betroffenenrechte gegenüber TikTok auszuüben, findest du in den entsprechendenDatenschutzhinweisen von TikTok (https://www.tiktok.com/legal/page/eea/privacy-policy/de-DE).
+Wir sind gemeinsam mit TikTok für die Verarbeitung Ihrer personenbezogenen Daten zu diesem Zweck
+
+verantwortlich. Wir haben mit TikTok eine Vereinbarung über die gemeinsame Verantwortlichkeit (im Sinne von
+
+Art. 26 DSGVO) geschlossen. Diese kannst du hier einsehen für die Analyse der Interaktionen mit unserer
+
+TikTok-Seite: https://www.tiktok.com/legal/page/global/tiktok-analytics-joint-controller-addendum/en und hier
+
+für die Analyse der Interaktionen mit Anzeigen, die wir auf TikTok veröffentlichen:
+
+https://ads.tiktok.com/i18n/official/policy/jurisdiction-specific-terms. Weitere Informationen darüber, wie TikTok
+
+personenbezogene Daten verarbeitet, einschließlich der Rechtsgrundlage, auf die sich TikTok stützt, und der
+
+Möglichkeiten, Betroffenenrechte gegenüber TikTok auszuüben, findest du in den entsprechenden
+
+Datenschutzhinweisen von TikTok (https://www.tiktok.com/legal/page/eea/privacy-policy/de-DE).
 
 
 
@@ -1124,187 +3006,513 @@ Wir sind gemeinsam mit TikTok für die Verarbeitung Ihrer personenbezogenen Date
 
 
 
-Wenn du unsere Seiten auf sozialen Medien nutzt, um mit uns in Kontakt zu treten (z.B. indem du eigeneBeiträge erstellst oder uns taggst, auf einen unserer Beiträge antwortest oder uns private Nachrichten schickst),erheben wir personenbezogene Daten, die du uns zur Verfügung stellst. Wir verwenden diesepersonenbezogenen Daten nur, um mit dir in Kontakt zu treten und dir die gewünschten Informationenzukommen zu lassen.
+Wenn du unsere Seiten auf sozialen Medien nutzt, um mit uns in Kontakt zu treten (z.B. indem du eigene
+
+Beiträge erstellst oder uns taggst, auf einen unserer Beiträge antwortest oder uns private Nachrichten schickst),
+
+erheben wir personenbezogene Daten, die du uns zur Verfügung stellst. Wir verwenden diese
+
+personenbezogenen Daten nur, um mit dir in Kontakt zu treten und dir die gewünschten Informationen
+
+zukommen zu lassen.
 
 
 
-Wenn du dich an uns wendest, um vertragliche Angelegenheiten im Zusammenhang mit deinem Konto zuklären (z. B. Kontoeröffnung, konto- oder transaktionsbezogene Informationen), ist die rechtmäßige Grundlagefür die Datenverarbeitung Art. 6 (1) b) DSGVO. Ansonsten ist die Rechtsgrundlage für die Datenverarbeitungunser berechtigtes Interesse gemäß Art. 6 (1) f) DSGVO. Die Datenverarbeitung dient unserem berechtigtenInteresse, mit dir auf deine Anfrage hin zu kommunizieren und deine Anfrage zu beantworten. WeitereInformationen zum berechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung findest du in
+Wenn du dich an uns wendest, um vertragliche Angelegenheiten im Zusammenhang mit deinem Konto zu
 
-Abschnitt II. oben. Gespeicherte Daten löschen wir, wenn sie für diesen Zweck oder, um geltende gesetzlicheAnforderungen zu erfüllen, nicht mehr erforderlich sind.
+klären (z. B. Kontoeröffnung, konto- oder transaktionsbezogene Informationen), ist die rechtmäßige Grundlage
+
+für die Datenverarbeitung Art. 6 (1) b) DSGVO. Ansonsten ist die Rechtsgrundlage für die Datenverarbeitung
+
+unser berechtigtes Interesse gemäß Art. 6 (1) f) DSGVO. Die Datenverarbeitung dient unserem berechtigten
+
+Interesse, mit dir auf deine Anfrage hin zu kommunizieren und deine Anfrage zu beantworten. Weitere
+
+Informationen zum berechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung findest du in
+
+Abschnitt II. oben. Gespeicherte Daten löschen wir, wenn sie für diesen Zweck oder, um geltende gesetzliche
+
+Anforderungen zu erfüllen, nicht mehr erforderlich sind.
 
 
 
 2. Social-Media-Gewinnspiele und Verlosungen
 
-Bei der Teilnahme an Gewinnspielen oder Verlosungen, die auf unseren eigenen Social-Media-Seitenveröffentlicht werden oder im Zusammenhang mit Promo-Codes, die von unseren ausgewähltenPartner-Influencern geteilt werden, verarbeiten wir bestimmte personenbezogene Daten, die für dieVerwaltung und Organisation des Gewinnspiels oder der Verlosung sowie für die mögliche Bekanntgabe derGewinner erforderlich sind. Dazu gehören dein Name, dein Benutzername und der Inhalt der Beiträge, die duim Rahmen der Aktion veröffentlichst, sowie alle anderen Daten, die du im Zuge deiner Teilnahme angibst.Solltest du einen Preis gewinnen, verarbeiten wir darüber hinaus deine E-Mail-Adresse, um mit dir zukommunizieren (z. B. um dir deinen Preis zuzustellen), deine Steuernummer und deine Adresse aussteuerlichen Gründen, sofern anwendbar. Zudem verwenden wir ggf. deine personenbezogenen Daten, umdich auf unseren Social-Media-Seiten als Gewinner bekannt zu geben.
+Bei der Teilnahme an Gewinnspielen oder Verlosungen, die auf unseren eigenen Social-Media-Seiten
+
+veröffentlicht werden oder im Zusammenhang mit Promo-Codes, die von unseren ausgewählten
+
+Partner-Influencern geteilt werden, verarbeiten wir bestimmte personenbezogene Daten, die für die
+
+Verwaltung und Organisation des Gewinnspiels oder der Verlosung sowie für die mögliche Bekanntgabe der
+
+Gewinner erforderlich sind. Dazu gehören dein Name, dein Benutzername und der Inhalt der Beiträge, die du
+
+im Rahmen der Aktion veröffentlichst, sowie alle anderen Daten, die du im Zuge deiner Teilnahme angibst.
+
+Solltest du einen Preis gewinnen, verarbeiten wir darüber hinaus deine E-Mail-Adresse, um mit dir zu
+
+kommunizieren (z. B. um dir deinen Preis zuzustellen), deine Steuernummer und deine Adresse aus
+
+steuerlichen Gründen, sofern anwendbar. Zudem verwenden wir ggf. deine personenbezogenen Daten, um
+
+dich auf unseren Social-Media-Seiten als Gewinner bekannt zu geben.
 
 
 
-Wenn du an einem Gewinnspiel oder einer Verlosung teilnimmst und gewinnst, ist die Rechtsgrundlage für dieVerarbeitung deiner Daten Art. 6 (1) b) DSGVO, soweit die Verarbeitung für die Erfüllung eines Vertrageserforderlich ist. Soweit wir gesetzlich verpflichtet sind, deine personenbezogenen Daten für steuerliche Zweckezu verarbeiten, ist die rechtmäßige Grundlage für diese Datenverarbeitung die Erfüllung unserer gesetzlichenPflichten gemäß Art. 6 (1) c) DSGVO.
+Wenn du an einem Gewinnspiel oder einer Verlosung teilnimmst und gewinnst, ist die Rechtsgrundlage für die
+
+Verarbeitung deiner Daten Art. 6 (1) b) DSGVO, soweit die Verarbeitung für die Erfüllung eines Vertrages
+
+erforderlich ist. Soweit wir gesetzlich verpflichtet sind, deine personenbezogenen Daten für steuerliche Zwecke
+
+zu verarbeiten, ist die rechtmäßige Grundlage für diese Datenverarbeitung die Erfüllung unserer gesetzlichen
+
+Pflichten gemäß Art. 6 (1) c) DSGVO.
 
 
 
-Personenbezogene Daten, die im Rahmen von Gewinnspielen und Verlosungen erhoben werden, werdenausschließlich zum Zwecke der Auswahl der Gewinner verarbeitet und innerhalb von 4 Wochen nach Ende desGewinnspiels oder der Verlosung gelöscht. Dies gilt nicht für die Gewinner. In diesem Fall löschen wir diegespeicherten Daten, wenn sie für diesen Zweck nicht mehr erforderlich sind oder um etwaigen gesetzlichenAnforderungen zu genügen.
+Personenbezogene Daten, die im Rahmen von Gewinnspielen und Verlosungen erhoben werden, werden
+
+ausschließlich zum Zwecke der Auswahl der Gewinner verarbeitet und innerhalb von 4 Wochen nach Ende des
+
+Gewinnspiels oder der Verlosung gelöscht. Dies gilt nicht für die Gewinner. In diesem Fall löschen wir die
+
+gespeicherten Daten, wenn sie für diesen Zweck nicht mehr erforderlich sind oder um etwaigen gesetzlichen
+
+Anforderungen zu genügen.
 
 
 
 VIII. Marketingmitteilungen
 
-1\. Marketing E-Mails
+1. Marketing E-Mails
 
-In unseren Marketing E-Mails informieren wir dich über unsere Angebote im Zusammenhang mitFinanzprodukten und -dienstleistungen von N26, Angebote und Partnerschaften zwischen N26 und Dritten(Ermäßigungen auf Produkte/Dienste Dritter für N26 Kunden), Freunde-Werben-Aktionen und können dichüber Umfragen nach deinem Feedback oder deiner Meinung fragen. Wenn du Marketing E-Mails erhaltenmöchtest, benötigen wir von dir eine E-Mail-Adresse. Wir senden dir nur dann Marketing E-Mails, wenn dudiesen beim Eröffnen eines Kontos oder in den Einstellungen in deiner App ausdrücklich zugestimmt hast.
+In unseren Marketing E-Mails informieren wir dich über unsere Angebote im Zusammenhang mit
+
+Finanzprodukten und -dienstleistungen von N26, Angebote und Partnerschaften zwischen N26 und Dritten
+
+(Ermäßigungen auf Produkte/Dienste Dritter für N26 Kunden), Freunde-Werben-Aktionen und können dich
+
+über Umfragen nach deinem Feedback oder deiner Meinung fragen. Wenn du Marketing E-Mails erhalten
+
+möchtest, benötigen wir von dir eine E-Mail-Adresse. Wir senden dir nur dann Marketing E-Mails, wenn du
+
+diesen beim Eröffnen eines Kontos oder in den Einstellungen in deiner App ausdrücklich zugestimmt hast.
 
 
 
-Die Verarbeitung deiner Daten, um dir Marketing E-Mails zu senden, erfolgt auf Grundlage deiner vorherigenEinwilligung gemäß Art. 6 (1) a) DSGVO. Um sicherzustellen, dass wir dir nur Informationen senden, die für dichmöglichst relevant sind und deinen persönlichen Interessen entsprechen, nutzen wir Kundensegmentierungauf Grundlage unseres berechtigten Interesses gemäß Art. 6 (1) f) DSGVO, dir Informationen zu senden, die fürdich relevant sind. Zu diesem Zweck analysieren wir dein Nutzerverhalten, indem wir Daten zu deinen kürzlichgetätigten Transaktionen, Abhebungen, Einzahlungen, Zahlungen sowie Freundeseinladungen verarbeiten. Fürweitere Informationen zu unseren berechtigten Interessen als Grundlage für die Verarbeitungpersonenbezogener Daten, siehe Abschnitt II. oben.
+Die Verarbeitung deiner Daten, um dir Marketing E-Mails zu senden, erfolgt auf Grundlage deiner vorherigen
 
-Du kannst deine Einwilligung in den Erhalt von Marketing E-Mails jederzeit widerrufen. Du kannst den Link amEnde jeder Marketing E-Mail nutzen, um deine Einwilligung zu widerrufen. Sobald du dein Konto eingerichtethast, kannst du deine Einwilligung zum Erhalt von Marketing E-Mails in den App-Einstellungen auch über dieN26 App \> Mein Konto \> Einstellungen \> App-Einstellungen \> Kommunikationseinstellungen \> Deaktivierungdes entsprechenden Toggles widerrufen. Weitere Informationen zu den Einstellungen für
+Einwilligung gemäß Art. 6 (1) a) DSGVO. Um sicherzustellen, dass wir dir nur Informationen senden, die für dich
+
+möglichst relevant sind und deinen persönlichen Interessen entsprechen, nutzen wir Kundensegmentierung
+
+auf Grundlage unseres berechtigten Interesses gemäß Art. 6 (1) f) DSGVO, dir Informationen zu senden, die für
+
+dich relevant sind. Zu diesem Zweck analysieren wir dein Nutzerverhalten, indem wir Daten zu deinen kürzlich
+
+getätigten Transaktionen, Abhebungen, Einzahlungen, Zahlungen sowie Freundeseinladungen verarbeiten. Für
+
+weitere Informationen zu unseren berechtigten Interessen als Grundlage für die Verarbeitung
+
+personenbezogener Daten, siehe Abschnitt II. oben.
+
+Du kannst deine Einwilligung in den Erhalt von Marketing E-Mails jederzeit widerrufen. Du kannst den Link am
+
+Ende jeder Marketing E-Mail nutzen, um deine Einwilligung zu widerrufen. Sobald du dein Konto eingerichtet
+
+hast, kannst du deine Einwilligung zum Erhalt von Marketing E-Mails in den App-Einstellungen auch über die
+
+N26 App \> Mein Konto \> Einstellungen \> App-Einstellungen \> Kommunikationseinstellungen \> Deaktivierung
+
+des entsprechenden Toggles widerrufen. Weitere Informationen zu den Einstellungen für
 
 Marketingmitteilungen findest du in einem Support Center Artikel, der hier verfügbar ist. Du kannst auch der
 
-Verarbeitung deiner Daten zur Kundensegmentierung widersprechen. Weitere Informationen zu deinem Rechtauf Widerruf der Einwilligung und deinem Recht auf Widerspruch gegen die Datenverarbeitung findest du unterAbschnitt XV. 2.
+Verarbeitung deiner Daten zur Kundensegmentierung widersprechen. Weitere Informationen zu deinem Recht
+
+auf Widerruf der Einwilligung und deinem Recht auf Widerspruch gegen die Datenverarbeitung findest du unter
+
+Abschnitt XV. 2.
 
 
 
-2\. Marketing Push-Nachrichten
+2. Marketing Push-Nachrichten
 
-In unseren Marketing Push-Nachrichten informieren wir dich über unsere Angebote im Zusammenhang mitFinanzprodukten und -diensten von N26, Angeboten und Partnerschaften zwischen N26 und Dritten(Ermäßigungen auf Produkte/Dienste Dritter für N26 Kunden), Freunde-Werben-Aktionen und können dichüber eine Umfrage um dein Feedback oder deine Meinung fragen. Push-Nachrichten sind Nachrichten, die duauf deinem Mobiltelefon ohne eine bestimmte Anfrage erhältst und unabhängig davon, ob die App geöffnet ist.Wir senden dir Marketing Push-Nachrichten nur dann, wenn du diesen beim Eröffnen eines Kontos oder in denEinstellungen in deiner App ausdrücklich zugestimmt hast.
+In unseren Marketing Push-Nachrichten informieren wir dich über unsere Angebote im Zusammenhang mit
+
+Finanzprodukten und -diensten von N26, Angeboten und Partnerschaften zwischen N26 und Dritten
+
+(Ermäßigungen auf Produkte/Dienste Dritter für N26 Kunden), Freunde-Werben-Aktionen und können dich
+
+über eine Umfrage um dein Feedback oder deine Meinung fragen. Push-Nachrichten sind Nachrichten, die du
+
+auf deinem Mobiltelefon ohne eine bestimmte Anfrage erhältst und unabhängig davon, ob die App geöffnet ist.
+
+Wir senden dir Marketing Push-Nachrichten nur dann, wenn du diesen beim Eröffnen eines Kontos oder in den
+
+Einstellungen in deiner App ausdrücklich zugestimmt hast.
 
 
 
-Die Verarbeitung deiner Daten, um dir Marketing Push-Nachrichten zu senden, erfolgt auf Grundlage deinervorherigen Einwilligung gemäß Art. 6 (1) a) DSGVO. Um sicherzustellen, dass wir dir nur Informationen senden,die für dich möglichst relevant sind und deinen persönlichen Interessen entsprechen, nutzen wirKundensegmentierung auf Grundlage unseres berechtigten Interesses gemäß Art. 6 (1) f) DSGVO, dirInformationen zu senden, die für dich relevant sind. Zu diesem Zweck analysieren wir dein Nutzerverhalten,indem wir Daten zu deinen kürzlich getätigten Transaktionen, Abhebungen, Einzahlungen, Zahlungen sowieFreundeseinladungen verarbeiten. Für weitere Informationen zu unseren berechtigten Interessen alsGrundlage für die Verarbeitung personenbezogener Daten, siehe Abschnitt II. oben.
+Die Verarbeitung deiner Daten, um dir Marketing Push-Nachrichten zu senden, erfolgt auf Grundlage deiner
+
+vorherigen Einwilligung gemäß Art. 6 (1) a) DSGVO. Um sicherzustellen, dass wir dir nur Informationen senden,
+
+die für dich möglichst relevant sind und deinen persönlichen Interessen entsprechen, nutzen wir
+
+Kundensegmentierung auf Grundlage unseres berechtigten Interesses gemäß Art. 6 (1) f) DSGVO, dir
+
+Informationen zu senden, die für dich relevant sind. Zu diesem Zweck analysieren wir dein Nutzerverhalten,
+
+indem wir Daten zu deinen kürzlich getätigten Transaktionen, Abhebungen, Einzahlungen, Zahlungen sowie
+
+Freundeseinladungen verarbeiten. Für weitere Informationen zu unseren berechtigten Interessen als
+
+Grundlage für die Verarbeitung personenbezogener Daten, siehe Abschnitt II. oben.
 
 
 
-Du kannst deine Einwilligung in den Erhalt von Marketing Push-Nachrichten jederzeit in den App-Einstellungenüber N26 App \> Mein Konto \> Einstellungen \> App-Einstellungen \> Kommunikationseinstellungen \>Deaktivierung des entsprechenden Toggles widerrufen. Weitere Informationen zu den Einstellungen für
+Du kannst deine Einwilligung in den Erhalt von Marketing Push-Nachrichten jederzeit in den App-Einstellungen
+
+über N26 App \> Mein Konto \> Einstellungen \> App-Einstellungen \> Kommunikationseinstellungen \>
+
+Deaktivierung des entsprechenden Toggles widerrufen. Weitere Informationen zu den Einstellungen für
 
 Marketingmitteilungen findest du in einem Support Center Artikel, der hier verfügbar ist. Du kannst auch der
 
-Verarbeitung deiner Daten zur Kundensegmentierung widersprechen. Weitere Informationen zu deinem Rechtauf Widerruf der Einwilligung und deinem Recht auf Widerspruch gegen die Datenverarbeitung findest du unterAbschnitt XV. 2.
+Verarbeitung deiner Daten zur Kundensegmentierung widersprechen. Weitere Informationen zu deinem Recht
+
+auf Widerruf der Einwilligung und deinem Recht auf Widerspruch gegen die Datenverarbeitung findest du unter
+
+Abschnitt XV. 2.
 
 
 
-3\. Marketing In-App-Nachrichten
+3. Marketing In-App-Nachrichten
 
-In unseren Marketing In-App-Nachrichten informieren wir dich über unsere Angebote im Zusammenhang mitFinanzprodukten und -diensten von N26, Funktionen und Partnerschaften zwischen N26 und Dritten(Ermäßigungen auf Produkte/Dienste Dritter für N26 Kunden) und können dich über eine Umfrage um deinFeedback oder deine Meinung fragen. In-App-Nachrichten sind kleine Bereiche innerhalb der App, die dirkontextbezogene und personalisierte Informationen liefern.
+In unseren Marketing In-App-Nachrichten informieren wir dich über unsere Angebote im Zusammenhang mit
+
+Finanzprodukten und -diensten von N26, Funktionen und Partnerschaften zwischen N26 und Dritten
+
+(Ermäßigungen auf Produkte/Dienste Dritter für N26 Kunden) und können dich über eine Umfrage um dein
+
+Feedback oder deine Meinung fragen. In-App-Nachrichten sind kleine Bereiche innerhalb der App, die dir
+
+kontextbezogene und personalisierte Informationen liefern.
 
 
 
-Der Verarbeitung deiner Daten, damit wir dir Marketing In-App-Nachrichten senden können, legen wir unserberechtigtes Interesse gemäß Art. 6 (1) f) DSGVO daran zugrunde, dich über unsere Angebote imZusammenhang mit Finanzprodukten und -diensten von N26, Funktionen und Partnerschaften zwischen N26
+Der Verarbeitung deiner Daten, damit wir dir Marketing In-App-Nachrichten senden können, legen wir unser
 
-und Dritten (Ermäßigungen auf Produkte/Dienste von Dritten für N26 Kunden) zu informieren sowie dich übereine Umfrage um dein Feedback oder deine Meinung zu fragen. Um sicherzustellen, dass wir dir nurInformationen senden, die für dich möglichst relevant sind und deinen persönlichen Interessen entsprechen,nutzen wir Kundensegmentierung. Zu diesem Zweck prüfen und analysieren wir dein Nutzerverhalten, indemwir Daten zu deinen kürzlich getätigten Transaktionen, Abhebungen, Einzahlungen, Zahlungen sowieFreundeseinladungen verarbeiten und diese Informationen für Marketing In-App-Nachrichten verwenden,basierend auf unserem berechtigten Interesse gemäß Art. 6 (1) f DSGVO, dir Informationen zu senden, die fürdich relevant sind. Nähere Informationen zum berechtigten Interesse als Rechtsgrundlage für dieDatenverarbeitung findest du in Abschnitt II. oben. Sobald du dein Konto erstellt hast, kannst du in den AppEinstellungen der Verarbeitung deiner personenbezogenen Daten zum Erhalt von MarketingIn-App-Nachrichten widersprechen. Wähle dazu in der N26 App Mein Konto \> Einstellungen \> App-Einstellungen\> Kommunikationseinstellungen und deaktiviere den entsprechenden Toggle. Weitere Informationen zu den
+berechtigtes Interesse gemäß Art. 6 (1) f) DSGVO daran zugrunde, dich über unsere Angebote im
+
+Zusammenhang mit Finanzprodukten und -diensten von N26, Funktionen und Partnerschaften zwischen N26
+
+und Dritten (Ermäßigungen auf Produkte/Dienste von Dritten für N26 Kunden) zu informieren sowie dich über
+
+eine Umfrage um dein Feedback oder deine Meinung zu fragen. Um sicherzustellen, dass wir dir nur
+
+Informationen senden, die für dich möglichst relevant sind und deinen persönlichen Interessen entsprechen,
+
+nutzen wir Kundensegmentierung. Zu diesem Zweck prüfen und analysieren wir dein Nutzerverhalten, indem
+
+wir Daten zu deinen kürzlich getätigten Transaktionen, Abhebungen, Einzahlungen, Zahlungen sowie
+
+Freundeseinladungen verarbeiten und diese Informationen für Marketing In-App-Nachrichten verwenden,
+
+basierend auf unserem berechtigten Interesse gemäß Art. 6 (1) f DSGVO, dir Informationen zu senden, die für
+
+dich relevant sind. Nähere Informationen zum berechtigten Interesse als Rechtsgrundlage für die
+
+Datenverarbeitung findest du in Abschnitt II. oben. Sobald du dein Konto erstellt hast, kannst du in den App
+
+Einstellungen der Verarbeitung deiner personenbezogenen Daten zum Erhalt von Marketing
+
+In-App-Nachrichten widersprechen. Wähle dazu in der N26 App Mein Konto \> Einstellungen \> App-Einstellungen
+
+\> Kommunikationseinstellungen und deaktiviere den entsprechenden Toggle. Weitere Informationen zu den
 
 Einstellungen für Marketingmitteilungen findest du in einem Support Center Artikel, der hier verfügbar ist. Du
 
-kannst auch der Verarbeitung deiner Daten zur Kundensegmentierung widersprechen. Weitere Informationenzu deinem Recht auf Widerspruch gegen die Datenverarbeitung findest du unter Abschnitt XV. 2.
+kannst auch der Verarbeitung deiner Daten zur Kundensegmentierung widersprechen. Weitere Informationen
+
+zu deinem Recht auf Widerspruch gegen die Datenverarbeitung findest du unter Abschnitt XV. 2.
 
 
 
-4\. Customer Chat
+4. Customer Chat
 
-In unserem Customer Chat informieren wir dich über unsere Angebote im Zusammenhang mitFinanzprodukten und -diensten von N26, Funktionen und Partnerschaften zwischen N26 und Dritten(Ermäßigungen auf Produkte/Dienste Dritter für N26 Kunden) und können dich über eine Umfrage um deinFeedback oder deine Meinung fragen.
+In unserem Customer Chat informieren wir dich über unsere Angebote im Zusammenhang mit
+
+Finanzprodukten und -diensten von N26, Funktionen und Partnerschaften zwischen N26 und Dritten
+
+(Ermäßigungen auf Produkte/Dienste Dritter für N26 Kunden) und können dich über eine Umfrage um dein
+
+Feedback oder deine Meinung fragen.
 
 
 
-Um sicherzustellen, dass wir dir nur Informationen senden, die für dich möglichst relevant sind und deinenpersönlichen Interessen entsprechen, nutzen wir Kundensegmentierung. Zu diesem Zweck prüfen undanalysieren wir dein Nutzerverhalten, indem wir Daten zu deinen kürzlich getätigten Transaktionen,Abhebungen, Einzahlungen, Zahlungen sowie Freundeseinladungen verarbeiten und diese Informationen überunseren Customer Chat für Marketinginformationen verwenden, wenn du mit einem Kundenservicemitarbeiteroder N26 Neon, unserem Chatbot in Kontakt bist. Dem legen wir unser berechtigtes Interesse gemäß Art. 6 (1)f) DSGVO daran zugrunde, dich über Angebote im Zusammenhang mit Finanzprodukten und -diensten von N26,Funktionen und Partnerschaften zwischen N26 und Dritten (Nachlässe auf Produkte/Dienste von Dritten fürN26 Kunden) zu informieren sowie dich über eine Umfrage nach deinem Feedback oder deiner Meinung zufragen. Nähere Informationen zum berechtigten Interesse als Rechtsgrundlage für die Datenverarbeitungfindest du in Abschnitt II. oben. Sobald du dein Konto erstellt hast, kannst du in den Einstellungen der App derVerarbeitung deiner personenbezogenen Daten zum Erhalt von Marketingmitteilungen bei Verwendungunseres Customer Chat widersprechen. Wähle dazu in der N26 App Mein Konto \> Einstellungen \>App-Einstellungen \> Kommunikationseinstellungen und deaktiviere den entsprechenden Toggle. WeitereInformationen zu den Einstellungen für Marketingmitteilungen findest du in einem Support Center Artikel, der
+Um sicherzustellen, dass wir dir nur Informationen senden, die für dich möglichst relevant sind und deinen
+
+persönlichen Interessen entsprechen, nutzen wir Kundensegmentierung. Zu diesem Zweck prüfen und
+
+analysieren wir dein Nutzerverhalten, indem wir Daten zu deinen kürzlich getätigten Transaktionen,
+
+Abhebungen, Einzahlungen, Zahlungen sowie Freundeseinladungen verarbeiten und diese Informationen über
+
+unseren Customer Chat für Marketinginformationen verwenden, wenn du mit einem Kundenservicemitarbeiter
+
+oder N26 Neon, unserem Chatbot in Kontakt bist. Dem legen wir unser berechtigtes Interesse gemäß Art. 6 (1)
+
+f) DSGVO daran zugrunde, dich über Angebote im Zusammenhang mit Finanzprodukten und -diensten von N26,
+
+Funktionen und Partnerschaften zwischen N26 und Dritten (Nachlässe auf Produkte/Dienste von Dritten für
+
+N26 Kunden) zu informieren sowie dich über eine Umfrage nach deinem Feedback oder deiner Meinung zu
+
+fragen. Nähere Informationen zum berechtigten Interesse als Rechtsgrundlage für die Datenverarbeitung
+
+findest du in Abschnitt II. oben. Sobald du dein Konto erstellt hast, kannst du in den Einstellungen der App der
+
+Verarbeitung deiner personenbezogenen Daten zum Erhalt von Marketingmitteilungen bei Verwendung
+
+unseres Customer Chat widersprechen. Wähle dazu in der N26 App Mein Konto \> Einstellungen \>
+
+App-Einstellungen \> Kommunikationseinstellungen und deaktiviere den entsprechenden Toggle. Weitere
+
+Informationen zu den Einstellungen für Marketingmitteilungen findest du in einem Support Center Artikel, der
 
 hier verfügbar ist. Du kannst auch der Verarbeitung deiner Daten zur Kundensegmentierung widersprechen.
 
-Weitere Informationen zu deinem Recht auf Widerspruch gegen die Datenverarbeitung findest du unterAbschnitt XV. 2.
+Weitere Informationen zu deinem Recht auf Widerspruch gegen die Datenverarbeitung findest du unter
+
+Abschnitt XV. 2.
 
 
 
 IX. Email-Interaktionen
 
-Um sicherzustellen, dass die E-Mails, die wir dir senden, für dich relevant sind, tracken wir, wie du mit ihneninteragierst, z. B. ob du eine E-Mail öffnest oder welche Links du anklickst. Zu diesem Zweck verwenden wirPixel und Tracking-Links und verarbeiten deine personenbezogenen Daten, einschließlich deiner
+Um sicherzustellen, dass die E-Mails, die wir dir senden, für dich relevant sind, tracken wir, wie du mit ihnen
 
-E-Mail-Adresse, Öffnungs-/Klickdaten, Benutzer-ID und Gerätetyp. Wir tun dies auf Grundlage deinerEinwilligung gemäß Art. 6 Abs. 1 lit. a) DSGVO und § 25 Abs. 1 TDDDG. Du kannst deine Einwilligung in dasTracking jederzeit in der N26 App widerrufen unter: Mein Konto \> App-Einstellungen \> Kommunikation. DerWiderruf deiner Einwilligung in das Tracking führt nicht automatisch dazu, dass du die jeweiligen E-Mailsentsprechend deiner übrigen Kommunikationseinstellungen nicht mehr erhältst.
+interagierst, z. B. ob du eine E-Mail öffnest oder welche Links du anklickst. Zu diesem Zweck verwenden wir
+
+Pixel und Tracking-Links und verarbeiten deine personenbezogenen Daten, einschließlich deiner
+
+E-Mail-Adresse, Öffnungs-/Klickdaten, Benutzer-ID und Gerätetyp. Wir tun dies auf Grundlage deiner
+
+Einwilligung gemäß Art. 6 Abs. 1 lit. a) DSGVO und § 25 Abs. 1 TDDDG. Du kannst deine Einwilligung in das
+
+Tracking jederzeit in der N26 App widerrufen unter: Mein Konto \> App-Einstellungen \> Kommunikation. Der
+
+Widerruf deiner Einwilligung in das Tracking führt nicht automatisch dazu, dass du die jeweiligen E-Mails
+
+entsprechend deiner übrigen Kommunikationseinstellungen nicht mehr erhältst.
 
 
 
 X. Übermittlung personenbezogener Daten ins Ausland
 
-Soweit N26 Daten an Empfänger außerhalb des Europäischen Wirtschaftsraums übermittelt und zurGewährleistung eines angemessenen Datenschutzniveaus, das dem der DSGVO bei Übermittlung von Daten insAusland gleicht hat N26 einen oder mehrere der folgenden Übermittlungsinstrumente implementiert,zusätzlich zu geeigneten Garantien gemäß der Datentransferfolgenabschätzung für Datenübermittlungen insAuslad für den jeweiligen Datentransfer, sofern anwendbar:
+Soweit N26 Daten an Empfänger außerhalb des Europäischen Wirtschaftsraums übermittelt und zur
 
-● einen Beschluss der Europäischen Kommission, in dem festgestellt wird, dass das Drittland einangemessenes Schutzniveau gemäß Art. 45 (1) DSGVO bietet - die bestehenden
+Gewährleistung eines angemessenen Datenschutzniveaus, das dem der DSGVO bei Übermittlung von Daten ins
+
+Ausland gleicht hat N26 einen oder mehrere der folgenden Übermittlungsinstrumente implementiert,
+
+zusätzlich zu geeigneten Garantien gemäß der Datentransferfolgenabschätzung für Datenübermittlungen ins
+
+Auslad für den jeweiligen Datentransfer, sofern anwendbar:
+
+● einen Beschluss der Europäischen Kommission, in dem festgestellt wird, dass das Drittland ein
+
+angemessenes Schutzniveau gemäß Art. 45 (1) DSGVO bietet - die bestehenden
 
 Angemessenheitsbeschlüsse findest Du hier (inklusive Handelsorganisationen, die am
 
 EU-US-Datenschutzrahmen teilnehmen);
 
-● Verbindliche interne Datenschutzvorschriften (“Binding Corporate Rules” – “BCRs”) gemäß Art. 47DSGVO i.V.m. Art. 46 (2) b) DSGVO;
+● Verbindliche interne Datenschutzvorschriften (“Binding Corporate Rules” – “BCRs”) gemäß Art. 47
 
-● Standarddatenschutzklauseln für die Übermittlung personenbezogener Daten in Drittländer („SSC“),wie sie von der Europäischen Kommission gemäß Art. 46 (2) c) DSGVO erlassen wurden - die aktuellste
+DSGVO i.V.m. Art. 46 (2) b) DSGVO;
+
+● Standarddatenschutzklauseln für die Übermittlung personenbezogener Daten in Drittländer („SSC“),
+
+wie sie von der Europäischen Kommission gemäß Art. 46 (2) c) DSGVO erlassen wurden - die aktuellste
 
 Fassung der SCCs findest Du hier;
 
-● Deine ausdrückliche Einwilligung gemäß Art. 49 (1) a) DSGVO, wenn wir Daten an Stellen außerhalb desEuropäischen Wirtschaftsraums und in Drittländer übermitteln, die kein angemessenesDatenschutzniveau im Sinne der DSGVO bieten und keiner der anderen Übertragungsmechanismenanwendbar ist.
+● Deine ausdrückliche Einwilligung gemäß Art. 49 (1) a) DSGVO, wenn wir Daten an Stellen außerhalb des
 
-Du kannst eine ausführliche Kopie des Übermittlungsinstruments und weitere Informationen dazu erhalten,indem Du eine Anfrage an N26 an die im Abschnitt XV. unten angegebenen Adressen schickst.
+Europäischen Wirtschaftsraums und in Drittländer übermitteln, die kein angemessenes
+
+Datenschutzniveau im Sinne der DSGVO bieten und keiner der anderen Übertragungsmechanismen
+
+anwendbar ist.
+
+Du kannst eine ausführliche Kopie des Übermittlungsinstruments und weitere Informationen dazu erhalten,
+
+indem Du eine Anfrage an N26 an die im Abschnitt XV. unten angegebenen Adressen schickst.
 
 
 
-XI. Automatisierte Entscheidungsfindung im Rahmen vonFlex-Konten
+XI. Automatisierte Entscheidungsfindung im Rahmen von
 
-Wir entscheiden automatisch, ob wir dir nur ein Flex-Konto anbieten, wenn du unseren Kontoerstellungsablaufdurchläufst. Das machen wir, um unsere Dienste schnell und effizient anbieten zu können. Du wirstentsprechend informiert, bevor die Entscheidung getroffen wird. Diese Verarbeitung basiert aufvorvertraglichen Maßnahmen, die auf deine Anfrage hin durchgeführt werden, insbesondere um zu prüfen,welches N26 Konto wir dir anbieten können, gemäß Art. 6 (1) b) sowie Art. 22 (2) a) DSGVO. Diese Entscheidungbasiert ausschließlich auf deinem SCHUFA-Score, wenn du versuchst dein Konto bei uns zu eröffnen. Nähere
+Flex-Konten
+
+Wir entscheiden automatisch, ob wir dir nur ein Flex-Konto anbieten, wenn du unseren Kontoerstellungsablauf
+
+durchläufst. Das machen wir, um unsere Dienste schnell und effizient anbieten zu können. Du wirst
+
+entsprechend informiert, bevor die Entscheidung getroffen wird. Diese Verarbeitung basiert auf
+
+vorvertraglichen Maßnahmen, die auf deine Anfrage hin durchgeführt werden, insbesondere um zu prüfen,
+
+welches N26 Konto wir dir anbieten können, gemäß Art. 6 (1) b) sowie Art. 22 (2) a) DSGVO. Diese Entscheidung
+
+basiert ausschließlich auf deinem SCHUFA-Score, wenn du versuchst dein Konto bei uns zu eröffnen. Nähere
 
 Informationen über die involvierte Logik beim SCHUFA-Score findest du auf der Website der SCHUFA. Wenn du
 
-der Meinung bist, dass wir deinen SCHUFA-Score nicht korrekt berücksichtigt haben oder die Entscheidung ausanderen Gründen falsch ist, kannst du uns bitten, diese automatisierte Entscheidung von jemandem
+der Meinung bist, dass wir deinen SCHUFA-Score nicht korrekt berücksichtigt haben oder die Entscheidung aus
+
+anderen Gründen falsch ist, kannst du uns bitten, diese automatisierte Entscheidung von jemandem
 
 überprüfen zu lassen, wie in diesem Support Center Artikel beschrieben.
 
-XII. Datenerhebung im Rahmen vonTelefongesprächsaufzeichnungen
+XII. Datenerhebung im Rahmen von
 
-Wenn du mit uns telefonisch über Vertragsangelegenheiten sprichst (wie kontobezogene Informationen,Transaktionen, Sicherheitsangelegenheiten oder Supportanfragen im Zusammenhang mit deinem Konto oderunseren Dienstleistungen), können Telefongespräche aus Sicherheits- und Beweisgründen aufgezeichnetwerden. Dies umfasst insbesondere die Dokumentation von Kundeninteraktionen, die Unterstützung internerUntersuchungen, die Bearbeitung von Beschwerden und Streitfällen sowie die Verhinderung und Aufdeckungbetrügerischer oder unbefugter Aktivitäten.
+Telefongesprächsaufzeichnungen
 
+Wenn du mit uns telefonisch über Vertragsangelegenheiten sprichst (wie kontobezogene Informationen,
 
+Transaktionen, Sicherheitsangelegenheiten oder Supportanfragen im Zusammenhang mit deinem Konto oder
 
-Die Aufzeichnungen können personenbezogene Daten enthalten, wie Sprachdaten, während des Gesprächsoffengelegte Identifikations- und Kontaktdaten, konto- und transaktionsbezogene Informationen sowieInformationen zu Supportanfragen und Kundeninteraktionen.
+unseren Dienstleistungen), können Telefongespräche aus Sicherheits- und Beweisgründen aufgezeichnet
 
+werden. Dies umfasst insbesondere die Dokumentation von Kundeninteraktionen, die Unterstützung interner
 
+Untersuchungen, die Bearbeitung von Beschwerden und Streitfällen sowie die Verhinderung und Aufdeckung
 
-Die Verarbeitung personenbezogener Daten im Zusammenhang mit solchen Aufzeichnungen erfolgt aufGrundlage der von N26 verfolgten berechtigten Interessen gemäß Art. 6 (1) f) DSGVO. Telefongespräche, diesich ausschließlich auf allgemeine Anfragen zu Produkten oder Dienstleistungen von N26 beziehen, werdengrundsätzlich nicht aufgezeichnet.
-
-
-
-In bestimmten Fällen können Aufzeichnungen, die bereits zu Sicherheits- und Beweiszwecken erhoben wurden,zusätzlich für Zwecke der Qualitätssicherung und Serviceverbesserung überprüft und verwendet werden. Einesolche Nutzung erfolgt ausschließlich auf Grundlage deiner Einwilligung gemäß Art. 6 (1) a) DSGVO. Du kannstdeine Einwilligung jederzeit mit Wirkung für die Zukunft während des Gesprächs oder durch Kontaktaufnahmemit dem Kundenservice über die verfügbaren Supportkanäle widerrufen. Der Widerruf der Einwilligung berührtnicht die Rechtmäßigkeit der vor dem Widerruf erfolgten Verarbeitung und hat keinen Einfluss auf dieSpeicherung oder Nutzung der Aufzeichnungen zu Sicherheits- und Beweiszwecken.
-
-
-
-Die Telefongesprächsaufzeichnungen können von Dienstleistern verarbeitet werden, die im Auftrag von N26gemäß Art. 28 DSGVO Dienstleistungen im Zusammenhang mit Telefonieinfrastruktur, Aufzeichnung, Hostingund zugehörigen Supportleistungen erbringen. Die Aufzeichnungen können außerdem, soweit erforderlich, mitKundenservice-Dienstleistern geteilt werden, die an der Bearbeitung von Kundenanfragen beteiligt sind. Soweitsolche Dienstleister personenbezogene Daten zu eigenen Bewertungs- oder Personalverwaltungszweckenverarbeiten, handeln sie als eigenständige Verantwortliche.
+betrügerischer oder unbefugter Aktivitäten.
 
 
 
-Die Aufzeichnungen werden nur so lange gespeichert, wie dies für die oben beschriebenen Zwecke sowie zurEinhaltung anwendbarer gesetzlicher, regulatorischer und betrieblicher Aufbewahrungspflichten erforderlichist.
+Die Aufzeichnungen können personenbezogene Daten enthalten, wie Sprachdaten, während des Gesprächs
+
+offengelegte Identifikations- und Kontaktdaten, konto- und transaktionsbezogene Informationen sowie
+
+Informationen zu Supportanfragen und Kundeninteraktionen.
 
 
 
-XIII. Datenverarbeitung im Rahmen von Inkasso undForderungseinzug
+Die Verarbeitung personenbezogener Daten im Zusammenhang mit solchen Aufzeichnungen erfolgt auf
+
+Grundlage der von N26 verfolgten berechtigten Interessen gemäß Art. 6 (1) f) DSGVO. Telefongespräche, die
+
+sich ausschließlich auf allgemeine Anfragen zu Produkten oder Dienstleistungen von N26 beziehen, werden
+
+grundsätzlich nicht aufgezeichnet.
 
 
 
-Wenn Zahlungen überfällig sind oder sonstige finanzielle Verpflichtungen offenstehen, verarbeiten wirrelevante personenbezogene Daten, um unsere Forderungen zu verwalten und uns geschuldete Beträgeeinzuziehen, einschließlich solcher aus unbezahlten Kontogebühren, negativen Kontoständen oder überfälligenRückzahlungen aus Kreditverträgen. Dies umfasst deine Identitäts- und Kontaktdaten, Informationen über dieoffenen Forderungen, relevante Vertrags- und Zahlungsdaten sowie Aufzeichnungen über Rückzahlungen undInkassomaßnahmen.
+In bestimmten Fällen können Aufzeichnungen, die bereits zu Sicherheits- und Beweiszwecken erhoben wurden,
 
-Soweit erforderlich, geben wir relevante Informationen an externe Inkassounternehmen weiter, um offeneForderungen einzuziehen. Diese Unternehmen agieren bei der Durchführung von Inkassotätigkeiten alsunabhängige Verantwortliche. Soweit sie in unserem Auftrag Meldungen an Auskunfteien verwalten, handelnsie als Auftragsverarbeiter nach unseren Weisungen.
+zusätzlich für Zwecke der Qualitätssicherung und Serviceverbesserung überprüft und verwendet werden. Eine
+
+solche Nutzung erfolgt ausschließlich auf Grundlage deiner Einwilligung gemäß Art. 6 (1) a) DSGVO. Du kannst
+
+deine Einwilligung jederzeit mit Wirkung für die Zukunft während des Gesprächs oder durch Kontaktaufnahme
+
+mit dem Kundenservice über die verfügbaren Supportkanäle widerrufen. Der Widerruf der Einwilligung berührt
+
+nicht die Rechtmäßigkeit der vor dem Widerruf erfolgten Verarbeitung und hat keinen Einfluss auf die
+
+Speicherung oder Nutzung der Aufzeichnungen zu Sicherheits- und Beweiszwecken.
 
 
 
-Wir verarbeiten diese Informationen, soweit dies zur Verwaltung vertraglicher Zahlungsverpflichtungen gemäßArt. 6 Abs. 1 lit. b) DSGVO sowie zur Wahrung unserer berechtigten Interessen an der Einziehung offenerBeträge und der Durchsetzung unserer Forderungen gemäß Art. 6 Abs. 1 lit. f) DSGVO erforderlich ist.
+Die Telefongesprächsaufzeichnungen können von Dienstleistern verarbeitet werden, die im Auftrag von N26
+
+gemäß Art. 28 DSGVO Dienstleistungen im Zusammenhang mit Telefonieinfrastruktur, Aufzeichnung, Hosting
+
+und zugehörigen Supportleistungen erbringen. Die Aufzeichnungen können außerdem, soweit erforderlich, mit
+
+Kundenservice-Dienstleistern geteilt werden, die an der Bearbeitung von Kundenanfragen beteiligt sind. Soweit
+
+solche Dienstleister personenbezogene Daten zu eigenen Bewertungs- oder Personalverwaltungszwecken
+
+verarbeiten, handeln sie als eigenständige Verantwortliche.
+
+
+
+Die Aufzeichnungen werden nur so lange gespeichert, wie dies für die oben beschriebenen Zwecke sowie zur
+
+Einhaltung anwendbarer gesetzlicher, regulatorischer und betrieblicher Aufbewahrungspflichten erforderlich
+
+ist.
+
+
+
+XIII. Datenverarbeitung im Rahmen von Inkasso und
+
+Forderungseinzug
+
+
+
+Wenn Zahlungen überfällig sind oder sonstige finanzielle Verpflichtungen offenstehen, verarbeiten wir
+
+relevante personenbezogene Daten, um unsere Forderungen zu verwalten und uns geschuldete Beträge
+
+einzuziehen, einschließlich solcher aus unbezahlten Kontogebühren, negativen Kontoständen oder überfälligen
+
+Rückzahlungen aus Kreditverträgen. Dies umfasst deine Identitäts- und Kontaktdaten, Informationen über die
+
+offenen Forderungen, relevante Vertrags- und Zahlungsdaten sowie Aufzeichnungen über Rückzahlungen und
+
+Inkassomaßnahmen.
+
+Soweit erforderlich, geben wir relevante Informationen an externe Inkassounternehmen weiter, um offene
+
+Forderungen einzuziehen. Diese Unternehmen agieren bei der Durchführung von Inkassotätigkeiten als
+
+unabhängige Verantwortliche. Soweit sie in unserem Auftrag Meldungen an Auskunfteien verwalten, handeln
+
+sie als Auftragsverarbeiter nach unseren Weisungen.
+
+
+
+Wir verarbeiten diese Informationen, soweit dies zur Verwaltung vertraglicher Zahlungsverpflichtungen gemäß
+
+Art. 6 Abs. 1 lit. b) DSGVO sowie zur Wahrung unserer berechtigten Interessen an der Einziehung offener
+
+Beträge und der Durchsetzung unserer Forderungen gemäß Art. 6 Abs. 1 lit. f) DSGVO erforderlich ist.
 
 
 
 XIV. Einsatz von Systemen künstlicher Intelligenz
 
-Wir setzen automatisierte und algorithmusbasierte Systeme, einschließlich künstlicher Intelligenz(„KI-Systeme“), ein, um die Bereitstellung unserer Dienstleistungen und die Durchführung unserer internenAbläufe zu unterstützen.
+Wir setzen automatisierte und algorithmusbasierte Systeme, einschließlich künstlicher Intelligenz
+
+(„KI-Systeme“), ein, um die Bereitstellung unserer Dienstleistungen und die Durchführung unserer internen
+
+Abläufe zu unterstützen.
 
 
 
-Alle Verarbeitungstätigkeiten, bei denen KI-Systeme zum Einsatz kommen, erfolgen zu den in den AbschnittenIII–VIII dieser Datenschutzerklärung beschriebenen Zwecken und auf Grundlage der entsprechenden, inAbschnitt II genannten Rechtsgrundlagen. Dieser Abschnitt dient ausschließlich dazu, zusätzliche Transparenzdarüber zu schaffen, wie KI-Systeme in diesem Zusammenhang eingesetzt werden können.
+Alle Verarbeitungstätigkeiten, bei denen KI-Systeme zum Einsatz kommen, erfolgen zu den in den Abschnitten
+
+III–VIII dieser Datenschutzerklärung beschriebenen Zwecken und auf Grundlage der entsprechenden, in
+
+Abschnitt II genannten Rechtsgrundlagen. Dieser Abschnitt dient ausschließlich dazu, zusätzliche Transparenz
+
+darüber zu schaffen, wie KI-Systeme in diesem Zusammenhang eingesetzt werden können.
 
 
 
-KI-Systeme können die Entscheidungsfindung unterstützen, einzelne Verarbeitungsschritte automatisierenoder bei Analyse-, Klassifizierungs- oder Prognoseaufgaben unterstützen.
+KI-Systeme können die Entscheidungsfindung unterstützen, einzelne Verarbeitungsschritte automatisieren
+
+oder bei Analyse-, Klassifizierungs- oder Prognoseaufgaben unterstützen.
 
 
 
@@ -1312,19 +3520,69 @@ Je nach konkretem Anwendungsfall können KI-Systeme in den folgenden Bereichen e
 
 
 
-● Risikomanagement und Compliance: zur Unterstützung von Prozessen im Zusammenhang mitRisikomanagement, Betrugsprävention, Geldwäscheprävention, Bekämpfung derTerrorismusfinanzierung, Einhaltung von Sanktionen und vergleichbaren regulatorischenVerpflichtungen. Dies kann die Erkennung ungewöhnlicher Muster, die Bewertung vonRisikoindikatoren, die Priorisierung von Warnmeldungen, die Klassifizierung von Fällen sowie dieUnterstützung bei der Vorbereitung und Dokumentation von Prüfungen umfassen.
+● Risikomanagement und Compliance: zur Unterstützung von Prozessen im Zusammenhang mit
 
-● Kreditwürdigkeit und Analyse finanzieller Risiken: zur Unterstützung der Bewertung vonKreditrisiken, der finanziellen Tragfähigkeit und anderer finanzieller Risikoindikatoren imZusammenhang mit kreditbezogenen Dienstleistungen. Dies kann die Analyse relevanterFinanzinformationen, die Erkennung von Risikomustern und die Erstellung risikobezogener Ergebnisseumfassen, die den jeweiligen Bewertungsprozess unterstützen.
+Risikomanagement, Betrugsprävention, Geldwäscheprävention, Bekämpfung der
 
-● Kundensupport und Kommunikation: zur Unterstützung bei der Bearbeitung von Kundenanfragenund der Kundenkommunikation, einschließlich der Klassifizierung eingehender Anfragen, ihrerWeiterleitung an den geeigneten Support-Kanal, der Unterstützung von Kundenservice-Mitarbeitern,der Erstellung von Antwortvorschlägen, der Zusammenfassung von Kundeninteraktionen und derUnterstützung bei Übersetzungen.
+Terrorismusfinanzierung, Einhaltung von Sanktionen und vergleichbaren regulatorischen
 
-● Personalisierung, Insights und Produktoptimierung: zur Unterstützung der Analyse vonKundeninteraktionen, Transaktionsdaten und Daten zur Produktnutzung, um Insights, Empfehlungenoder personalisierte Informationen in der N26 App bereitzustellen und unsere Produkte undDienstleistungen zu verbessern. Dies kann die Unterstützung bei der Kundensegmentierung, dieErkennung relevanter Trends oder Präferenzen, die Anpassung von Informationen und Empfehlungenan Kundenbedürfnisse, die Erstellung personalisierter Inhalte und die Priorisierung von Informationen
+Verpflichtungen. Dies kann die Erkennung ungewöhnlicher Muster, die Bewertung von
+
+Risikoindikatoren, die Priorisierung von Warnmeldungen, die Klassifizierung von Fällen sowie die
+
+Unterstützung bei der Vorbereitung und Dokumentation von Prüfungen umfassen.
+
+● Kreditwürdigkeit und Analyse finanzieller Risiken: zur Unterstützung der Bewertung von
+
+Kreditrisiken, der finanziellen Tragfähigkeit und anderer finanzieller Risikoindikatoren im
+
+Zusammenhang mit kreditbezogenen Dienstleistungen. Dies kann die Analyse relevanter
+
+Finanzinformationen, die Erkennung von Risikomustern und die Erstellung risikobezogener Ergebnisse
+
+umfassen, die den jeweiligen Bewertungsprozess unterstützen.
+
+● Kundensupport und Kommunikation: zur Unterstützung bei der Bearbeitung von Kundenanfragen
+
+und der Kundenkommunikation, einschließlich der Klassifizierung eingehender Anfragen, ihrer
+
+Weiterleitung an den geeigneten Support-Kanal, der Unterstützung von Kundenservice-Mitarbeitern,
+
+der Erstellung von Antwortvorschlägen, der Zusammenfassung von Kundeninteraktionen und der
+
+Unterstützung bei Übersetzungen.
+
+● Personalisierung, Insights und Produktoptimierung: zur Unterstützung der Analyse von
+
+Kundeninteraktionen, Transaktionsdaten und Daten zur Produktnutzung, um Insights, Empfehlungen
+
+oder personalisierte Informationen in der N26 App bereitzustellen und unsere Produkte und
+
+Dienstleistungen zu verbessern. Dies kann die Unterstützung bei der Kundensegmentierung, die
+
+Erkennung relevanter Trends oder Präferenzen, die Anpassung von Informationen und Empfehlungen
+
+an Kundenbedürfnisse, die Erstellung personalisierter Inhalte und die Priorisierung von Informationen
 
 umfassen, die für Kunden relevant sein können.
 
-● Operative Verarbeitung und Automatisierung: zur Unterstützung interner operativer Prozesse,einschließlich der Verarbeitung von Dokumenten, der Extraktion und Klassifizierung vonInformationen, der Zuweisung von Aufgaben, der Automatisierung von Arbeitsabläufen, vonÜbersetzungen und der Erstellung interner Dokumentation.
+● Operative Verarbeitung und Automatisierung: zur Unterstützung interner operativer Prozesse,
 
-● Informationssicherheit: zur Unterstützung bei der Erkennung, Verhinderung und Untersuchung vonSicherheitsbedrohungen, Schwachstellen und Vorfällen, die unsere Systeme, Netzwerke oderInformationswerte betreffen. Dies kann die Erkennung ungewöhnlichen technischen Verhaltens, dieKlassifizierung sicherheitsrelevanter Informationen sowie die Unterstützung bei der Datenzuordnungund bei Überwachungsmaßnahmen umfassen.
+einschließlich der Verarbeitung von Dokumenten, der Extraktion und Klassifizierung von
+
+Informationen, der Zuweisung von Aufgaben, der Automatisierung von Arbeitsabläufen, von
+
+Übersetzungen und der Erstellung interner Dokumentation.
+
+● Informationssicherheit: zur Unterstützung bei der Erkennung, Verhinderung und Untersuchung von
+
+Sicherheitsbedrohungen, Schwachstellen und Vorfällen, die unsere Systeme, Netzwerke oder
+
+Informationswerte betreffen. Dies kann die Erkennung ungewöhnlichen technischen Verhaltens, die
+
+Klassifizierung sicherheitsrelevanter Informationen sowie die Unterstützung bei der Datenzuordnung
+
+und bei Überwachungsmaßnahmen umfassen.
 
 
 
@@ -1332,29 +3590,61 @@ XV. Rechte
 
 
 
-1\. Deine Rechte
+1. Deine Rechte
 
 In Bezug auf deine personenbezogenen Daten stehen dir folgende Rechte zu:
 
 
 
-● Recht auf Widerruf einer Einwilligung gemäß Art. 7 Abs. 3 DSGVO, wie in Abschnitt XV.2 nähererläutert.
+● Recht auf Widerruf einer Einwilligung gemäß Art. 7 Abs. 3 DSGVO, wie in Abschnitt XV.2 näher
 
-● Auskunftsrecht gemäß Art. 15 DSGVO, das es dir ermöglicht, eine Bestätigung darüber zu verlangen,ob wir personenbezogene Daten über dich verarbeiten, und gegebenenfalls Auskunft über dieseVerarbeitung sowie eine Kopie deiner personenbezogenen Daten zu erhalten.
+erläutert.
 
-● Recht auf Berichtigung gemäß Art. 16 DSGVO, das es dir ermöglicht, die Berichtigung unrichtigerpersonenbezogener Daten sowie die Vervollständigung unvollständiger personenbezogener Daten zuverlangen.
+● Auskunftsrecht gemäß Art. 15 DSGVO, das es dir ermöglicht, eine Bestätigung darüber zu verlangen,
 
-● Recht auf Löschung gemäß Art. 17 DSGVO, das es dir ermöglicht, die Löschung deinerpersonenbezogenen Daten zu verlangen, sofern die gesetzlichen Voraussetzungen erfüllt sind. Wirkönnen bestimmte Daten aufbewahren, soweit dies zur Erfüllung rechtlicher Verpflichtungen oder zurGeltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen erforderlich ist.
+ob wir personenbezogene Daten über dich verarbeiten, und gegebenenfalls Auskunft über diese
 
-● Recht auf Einschränkung der Verarbeitung gemäß Art. 18 DSGVO, das es dir ermöglicht, unterbestimmten Umständen die Einschränkung der Verarbeitung deiner personenbezogenen Daten zuverlangen, insbesondere wenn du deren Richtigkeit oder die Rechtmäßigkeit der Verarbeitungbestreitest.
+Verarbeitung sowie eine Kopie deiner personenbezogenen Daten zu erhalten.
+
+● Recht auf Berichtigung gemäß Art. 16 DSGVO, das es dir ermöglicht, die Berichtigung unrichtiger
+
+personenbezogener Daten sowie die Vervollständigung unvollständiger personenbezogener Daten zu
+
+verlangen.
+
+● Recht auf Löschung gemäß Art. 17 DSGVO, das es dir ermöglicht, die Löschung deiner
+
+personenbezogenen Daten zu verlangen, sofern die gesetzlichen Voraussetzungen erfüllt sind. Wir
+
+können bestimmte Daten aufbewahren, soweit dies zur Erfüllung rechtlicher Verpflichtungen oder zur
+
+Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen erforderlich ist.
+
+● Recht auf Einschränkung der Verarbeitung gemäß Art. 18 DSGVO, das es dir ermöglicht, unter
+
+bestimmten Umständen die Einschränkung der Verarbeitung deiner personenbezogenen Daten zu
+
+verlangen, insbesondere wenn du deren Richtigkeit oder die Rechtmäßigkeit der Verarbeitung
+
+bestreitest.
 
 ● Widerspruchsrecht gemäß Art. 21 DSGVO, wie in Abschnitt XV.2 näher erläutert.
 
-● Recht auf Datenübertragbarkeit gemäß Art. 20 DSGVO, das es dir ermöglicht, sofern die geltendenVoraussetzungen erfüllt sind, personenbezogene Daten, die du uns bereitgestellt hast, in einemstrukturierten, gängigen und maschinenlesbaren Format zu erhalten und sie einem anderenVerantwortlichen zu übermitteln.
+● Recht auf Datenübertragbarkeit gemäß Art. 20 DSGVO, das es dir ermöglicht, sofern die geltenden
 
-● Rechte im Zusammenhang mit automatisierten Entscheidungen gemäß Art. 22 DSGVO,einschließlich der geltenden Schutzmaßnahmen, wie in Abschnitt XV.3 beschrieben.
+Voraussetzungen erfüllt sind, personenbezogene Daten, die du uns bereitgestellt hast, in einem
 
-● Recht auf Beschwerde bei einer Aufsichtsbehörde gemäß Art. 77 DSGVO, wenn du der Ansicht bist,dass die Verarbeitung deiner personenbezogenen Daten gegen die DSGVO verstößt.
+strukturierten, gängigen und maschinenlesbaren Format zu erhalten und sie einem anderen
+
+Verantwortlichen zu übermitteln.
+
+● Rechte im Zusammenhang mit automatisierten Entscheidungen gemäß Art. 22 DSGVO,
+
+einschließlich der geltenden Schutzmaßnahmen, wie in Abschnitt XV.3 beschrieben.
+
+● Recht auf Beschwerde bei einer Aufsichtsbehörde gemäß Art. 77 DSGVO, wenn du der Ansicht bist,
+
+dass die Verarbeitung deiner personenbezogenen Daten gegen die DSGVO verstößt.
 
 
 
@@ -1366,29 +3656,51 @@ Dein Recht auf Datenübertragbarkeit kannst du ausüben, indem du den Anweisunge
 
 Support-Center-Artikel folgst.
 
-Bitte nutze zur Einreichung deiner Anfragen die oben angegebenen Kanäle. Wir empfehlen,Drittanbieter-Plattformen zu vermeiden, die von uns verlangen, über diese Plattformen zu antworten, da wirdeine Identität dort möglicherweise nicht sicher verifizieren können.
+Bitte nutze zur Einreichung deiner Anfragen die oben angegebenen Kanäle. Wir empfehlen,
+
+Drittanbieter-Plattformen zu vermeiden, die von uns verlangen, über diese Plattformen zu antworten, da wir
+
+deine Identität dort möglicherweise nicht sicher verifizieren können.
 
 
 
-2\. Insbesondere dein Widerrufsrecht und dein Widerspruchsrecht
+2. Insbesondere dein Widerrufsrecht und dein Widerspruchsrecht
 
 Recht auf Widerruf einer Einwilligung (Art. 7 Abs. 3 DSGVO)
 
-Soweit wir deine personenbezogenen Daten auf Grundlage deiner Einwilligung verarbeiten, hast du das Recht,diese Einwilligung jederzeit zu widerrufen. Durch den Widerruf wird die Rechtmäßigkeit der aufgrund derEinwilligung bis zum Widerruf erfolgten Verarbeitung nicht berührt. Wir können deine personenbezogenenDaten weiterhin verarbeiten, soweit eine andere Rechtsgrundlage dies erlaubt oder erfordert.
+Soweit wir deine personenbezogenen Daten auf Grundlage deiner Einwilligung verarbeiten, hast du das Recht,
+
+diese Einwilligung jederzeit zu widerrufen. Durch den Widerruf wird die Rechtmäßigkeit der aufgrund der
+
+Einwilligung bis zum Widerruf erfolgten Verarbeitung nicht berührt. Wir können deine personenbezogenen
+
+Daten weiterhin verarbeiten, soweit eine andere Rechtsgrundlage dies erlaubt oder erfordert.
 
 
 
-Du kannst deine Einwilligung über die entsprechenden Einstellungen oder Funktionen in unserer App oderWeb-App widerrufen, sofern verfügbar.
+Du kannst deine Einwilligung über die entsprechenden Einstellungen oder Funktionen in unserer App oder
+
+Web-App widerrufen, sofern verfügbar.
 
 
 
 Widerspruchsrecht (Art. 21 Abs. 1 DSGVO)
 
-Du hast das Recht, aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit gegen dieVerarbeitung deiner personenbezogenen Daten, die aufgrund von Art. 6 Abs. 1 lit. e) oder Art. 6 Abs. 1 lit. f)DSGVO erfolgt, Widerspruch einzulegen; dies gilt auch für ein auf diese Bestimmungen gestütztes Profiling.
+Du hast das Recht, aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit gegen die
+
+Verarbeitung deiner personenbezogenen Daten, die aufgrund von Art. 6 Abs. 1 lit. e) oder Art. 6 Abs. 1 lit. f)
+
+DSGVO erfolgt, Widerspruch einzulegen; dies gilt auch für ein auf diese Bestimmungen gestütztes Profiling.
 
 
 
-Legst du Widerspruch ein, verarbeiten wir deine personenbezogenen Daten für die betreffenden Zwecke nichtmehr, es sei denn, wir können zwingende schutzwürdige Gründe für die Verarbeitung nachweisen, die deineInteressen, Rechte und Freiheiten überwiegen, oder die Verarbeitung dient der Geltendmachung, Ausübungoder Verteidigung von Rechtsansprüchen.
+Legst du Widerspruch ein, verarbeiten wir deine personenbezogenen Daten für die betreffenden Zwecke nicht
+
+mehr, es sei denn, wir können zwingende schutzwürdige Gründe für die Verarbeitung nachweisen, die deine
+
+Interessen, Rechte und Freiheiten überwiegen, oder die Verarbeitung dient der Geltendmachung, Ausübung
+
+oder Verteidigung von Rechtsansprüchen.
 
 
 
@@ -1398,11 +3710,17 @@ Du kannst dieses Recht über unser Webformular ausüben.
 
 Widerspruchsrecht gegen Direktwerbung (Art. 21 Abs. 2 DSGVO)
 
-Werden deine personenbezogenen Daten verarbeitet, um Direktwerbung zu betreiben, so hast du das Recht,jederzeit Widerspruch gegen die Verarbeitung deiner personenbezogenen Daten zum Zwecke derartigerWerbung einzulegen; dies gilt auch für das Profiling, soweit es mit solcher Direktwerbung in Verbindung steht.
+Werden deine personenbezogenen Daten verarbeitet, um Direktwerbung zu betreiben, so hast du das Recht,
+
+jederzeit Widerspruch gegen die Verarbeitung deiner personenbezogenen Daten zum Zwecke derartiger
+
+Werbung einzulegen; dies gilt auch für das Profiling, soweit es mit solcher Direktwerbung in Verbindung steht.
 
 
 
-Widersprichst du, werden deine personenbezogenen Daten nicht mehr für Zwecke der Direktwerbungverarbeitet.
+Widersprichst du, werden deine personenbezogenen Daten nicht mehr für Zwecke der Direktwerbung
+
+verarbeitet.
 
 
 
@@ -1410,13 +3728,23 @@ Du kannst dieses Recht über unser Webformular ausüben.
 
 
 
-3\. Rechte im Zusammenhang mit automatisierten Entscheidungen
+3. Rechte im Zusammenhang mit automatisierten Entscheidungen
 
-Wenn du einer ausschließlich auf einer automatisierten Verarbeitung – einschließlich Profiling – beruhendenEntscheidung unterworfen bist, die dir gegenüber rechtliche Wirkung entfaltet oder dich in ähnlicher Weiseerheblich beeinträchtigt, und eine solche Entscheidung gemäß Art. 22 Abs. 2 DSGVO zulässig ist, hast du dasRecht auf Erwirkung des Eingreifens einer Person, auf Darlegung des eigenen Standpunkts und auf Anfechtungder Entscheidung.
+Wenn du einer ausschließlich auf einer automatisierten Verarbeitung – einschließlich Profiling – beruhenden
+
+Entscheidung unterworfen bist, die dir gegenüber rechtliche Wirkung entfaltet oder dich in ähnlicher Weise
+
+erheblich beeinträchtigt, und eine solche Entscheidung gemäß Art. 22 Abs. 2 DSGVO zulässig ist, hast du das
+
+Recht auf Erwirkung des Eingreifens einer Person, auf Darlegung des eigenen Standpunkts und auf Anfechtung
+
+der Entscheidung.
 
 
 
-Dies bedeutet, dass du verlangen kannst, dass eine Person die Entscheidung überprüft, zusätzlicheInformationen oder Erläuterungen zu deinen Umständen vorbringen und das Ergebnis anfechten kannst.
+Dies bedeutet, dass du verlangen kannst, dass eine Person die Entscheidung überprüft, zusätzliche
+
+Informationen oder Erläuterungen zu deinen Umständen vorbringen und das Ergebnis anfechten kannst.
 
 
 
@@ -1426,14 +3754,44 @@ XVI. Lösch- und Aufbewahrungsfristen
 
 
 
-Grundsätzlich verarbeiten und speichern wir deine personenbezogenen Daten nur, solange es für die Erfüllungunserer vertraglichen und gesetzlichen Pflichten erforderlich ist. Das heißt, sind die Daten für die Erfüllungvertraglicher oder gesetzlicher Pflichten nicht mehr erforderlich, werden diese gelöscht. Das trifft auch dann zu,wenn dein Onboarding-Prozess für die Kontoeröffnung noch nicht abgeschlossen ist und die Bank unterdessendeine Daten aufgrund anstehender gesetzlicher oder sicherheitsrelevanter Verpflichtungen aufbewahren muss.Diese Vorschrift kommt jedoch nicht zur Anwendung, wenn die eingeschränkte Verarbeitung für die folgendenZwecke notwendig ist:
+Grundsätzlich verarbeiten und speichern wir deine personenbezogenen Daten nur, solange es für die Erfüllung
+
+unserer vertraglichen und gesetzlichen Pflichten erforderlich ist. Das heißt, sind die Daten für die Erfüllung
+
+vertraglicher oder gesetzlicher Pflichten nicht mehr erforderlich, werden diese gelöscht. Das trifft auch dann zu,
+
+wenn dein Onboarding-Prozess für die Kontoeröffnung noch nicht abgeschlossen ist und die Bank unterdessen
+
+deine Daten aufgrund anstehender gesetzlicher oder sicherheitsrelevanter Verpflichtungen aufbewahren muss.
+
+Diese Vorschrift kommt jedoch nicht zur Anwendung, wenn die eingeschränkte Verarbeitung für die folgenden
+
+Zwecke notwendig ist:
 
 
 
-● Einhaltung handels- und steuerrechtlicher Aufbewahrungsfristen, die sich aus folgenden Gesetzen undergänzenden Vorschriften ergeben: Handelsgesetzbuch, Abgabenordnung, Kreditwesengesetz,Geldwäschegesetz und Wertpapierhandelsgesetz. Die dort vorgegebenen Fristen zur Aufbewahrungbzw. Dokumentation betragen zwei bis zehn Jahre. Die jeweilige Rechtsgrundlage ist Art. 17 (3) b)DSGVO in Verbindung mit Art. 6 (1) c) DSGVO.
+● Einhaltung handels- und steuerrechtlicher Aufbewahrungsfristen, die sich aus folgenden Gesetzen und
 
-● Erhaltung von Beweismitteln im Rahmen der Verjährungsvorschriften. Nach den Vorschriften imBürgerlichen Gesetzbuch (BGB) können diese Verjährungsfristen bis zu 30 Jahre betragen, wobei dieregelmäßige Verjährungsfrist drei Jahre beträgt. Die jeweilige Rechtsgrundlage hierfür ist Art. 17 (3) e)DSGVO in Verbindung mit Art. 6 (1) f) DSGVO.
+ergänzenden Vorschriften ergeben: Handelsgesetzbuch, Abgabenordnung, Kreditwesengesetz,
+
+Geldwäschegesetz und Wertpapierhandelsgesetz. Die dort vorgegebenen Fristen zur Aufbewahrung
+
+bzw. Dokumentation betragen zwei bis zehn Jahre. Die jeweilige Rechtsgrundlage ist Art. 17 (3) b)
+
+DSGVO in Verbindung mit Art. 6 (1) c) DSGVO.
+
+● Erhaltung von Beweismitteln im Rahmen der Verjährungsvorschriften. Nach den Vorschriften im
+
+Bürgerlichen Gesetzbuch (BGB) können diese Verjährungsfristen bis zu 30 Jahre betragen, wobei die
+
+regelmäßige Verjährungsfrist drei Jahre beträgt. Die jeweilige Rechtsgrundlage hierfür ist Art. 17 (3) e)
+
+DSGVO in Verbindung mit Art. 6 (1) f) DSGVO.
 
 
 
-Ferner gilt, wenn deine Einwilligung die Rechtsgrundlage zur Verarbeitung deiner personenbezogenen Datenist, speichert N26 diese Daten so lange, wie du deine Einwilligung nicht widerrufst bzw. bis dein Kontogeschlossen wird, je nachdem, welches Ereignis später eintritt.
+Ferner gilt, wenn deine Einwilligung die Rechtsgrundlage zur Verarbeitung deiner personenbezogenen Daten
+
+ist, speichert N26 diese Daten so lange, wie du deine Einwilligung nicht widerrufst bzw. bis dein Konto
+
+geschlossen wird, je nachdem, welches Ereignis später eintritt.

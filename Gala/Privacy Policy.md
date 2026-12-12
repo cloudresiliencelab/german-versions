@@ -82,7 +82,7 @@ Hierfür werden die im Bestellprozess angegebenen und erhobenen Daten gem. Art. 
 
 Bis zu Ihrer Abmeldung vom oder Kündigung des Newsletters bleiben Ihre Daten gespeichert. Danach bewahren wir sie für eine Dauer von sechs Monaten auf, um ggf. bei Nachfragen durch Sie auskunftsfähig zu sein. Sofern es sich um einen bezahlten Newsletter handelt, bleiben die steuerrechtlich erforderlichen Informationen gem. § 147 AO bis zu sechs Jahren gespeichert.
 
-### 2.5 Newsletter-Tracking
+#### 2.4.3 Newsletter-Tracking
 
 Sofern Sie bei uns einen Newsletter abonnieren, würden wir gerne dessen Nutzung erfahren, um den Newsletter, unsere Produkte und Inhalte optimieren zu können.
 
@@ -90,13 +90,13 @@ Hierzu setzen wir sogenannte Pixel in den Newslettern ein, die messen, ob ein N
 
 Die so erhobenen Daten werten wir ausschließlich in Form anonymer Nutzerstatistiken aus, um genauere Erkenntnisse über die allgemeine Nutzung unserer Newsletter und die Attraktivität der jeweiligen Inhalte zu erwerben.
 
-### 2.6 Contentpass
+### 2.5 Contentpass
 
 Um Ihnen den Service aus 1. auf unserer Webseite anzuzeigen und damit anbieten können, verarbeitet contcentpass, in unserem Auftrag, zu Beginn Ihres Webseitenaufrufs Ihre IP-Adresse. Für die Registrierung sowie die Vertragsabwicklung des contentpass und die damit einhergehende Datenverarbeitung ist contentpass Verantwortlicher im Sinne der DS-GVO. Wir sind ausschließlich Verantwortlicher für die Verarbeitung Ihrer IP-Adresse. Für weitere Informationen bezüglich der Datenverarbeitung bei contentpass, lesen Sie bitte die dortigen [Datenschutzhinweise](https://www.contentpass.net/de/privacy).
 
 Grundlage für die Datenverarbeitung der IP-Adresse, im Rahmen unserer Auftragsverarbeitung mit contentpass, ist unser berechtigtes Interesse die die Möglichkeit zu bieten, unsere Webseite werbe- und tracking-frei aufrufen zu können und Ihr Interesse an der Nutzung unserer Webseite praktisch ohne Werbung und Tracking \[Art. 6 Abs. 1 S. 1 lit. f.) DS-GVO\]. Zudem erfüllen wir hiermit die rechtliche Verpflichtung, eine rechtskonforme Zustimmung in einwilligungsbedürftige Datenverarbeitungen einzuholen \[Art. 6 Abs. 1 lit. c) DSGVO\].
 
-### 2.7 Gewinnspiele
+### 2.6 Gewinnspiele
 
 Auf unserer Webseite haben Sie die Möglichkeit an Gewinnspielen teilzunehmen, die wir selbst oder in Zusammenarbeit mit einem oder mehreren Partnern veranstalten.
 
@@ -104,7 +104,7 @@ Bei Gewinnspielen gibt es grundsätzlich zwei Alternativen; Gewinnspiele, bei de
 
 Ihre Daten können von uns auch zu weiteren (personalisierten) Ansprachen genutzt werden, etwa per Mail, Telefon oder postalisch, sofern Sie bei der Teilnahme an einem Gewinnspiel hierzu eingewilligt haben. Hierfür werden Ihre Daten gem. Art. 6 (1) a DSGVO gespeichert und verwendet und Sie können Ihre Einwilligung in diese Art der Nutzung Ihrer Daten jederzeit durch einen formlosen Widerruf (mit einem Hinweis auf welches Gewinnspiel und welche Firma Sie sich beziehen) an die unten genannte Adresse beenden.
 
-### 2.8 Cookies
+### 2.7 Cookies
 
 Wie alle anderen Webseiten verwendet auch unsere Webseite Cookies. Cookies sind kleine Textdateien, die im Browser Ihres Rechners gespeichert werden und die ganz unterschiedliche Funktionen erfüllen und zu verschiedenen Zwecken Daten verarbeiten können.
 
@@ -116,17 +116,17 @@ In den folgenden Abschnitten geben wir Ihnen mehr Informationen zu den einzelnen
 
 **[Datenschutz-Einstellungen](javascript:window.gujService.consent.openModal\(\);)**
 
-#### 2.8.1 Informationen auf einem Gerät speichern und/oder abrufen
+#### 2.7.1 Informationen auf einem Gerät speichern und/oder abrufen
 
 Hierbei können Anbieter Informationen wie z. B. Cookies und Geräte-Kennungen zu den dem Nutzer angezeigten Verarbeitungszwecken auf dem Gerät speichern und abrufen. 
 
-#### 2.8.2 Einfache Anzeigen und Anzeigenmessung
+#### 2.7.2 Einfache Anzeigen und Anzeigenmessung
 
 Hierbei dürfen Anbieter einfache Anzeigen einblenden. Die Anzeigenleistung kann gemessen werden.
 
 Anbieter dürfen hierbei mit diesen Informationen kein personalisiertes Anzeigen-Profil für die Auswahl zukünftiger Anzeigen erstellen, ohne eine eigene Rechtsgrundlage für die Erstellung eines personalisierten Anzeigenprofils zu haben. 
 
-#### 2.8.3 Personalisiertes Anzeigenprofil und Einblendung
+#### 2.7.3 Personalisiertes Anzeigenprofil und Einblendung
 
 Hierbei können Anzeigen basierend auf einem Profil personalisiert werden. Es können Daten hinzugefügt werden, um Anzeigen besser zu personalisieren.
 
@@ -134,7 +134,7 @@ Um ein personalisiertes Anzeigen-Profil zu erstellen, können Anbieter Informati
 
 Für die Auswahl personalisierter Anzeigen können Anbieter personalisierte Anzeigen, basierend auf einem Nutzer-Profil oder anderen historischen Nutzungsdaten, einschließlich der früheren Aktivitäten, der Interessen, den Besuchen auf Webseiten oder der Verwendung von Anwendungen, des Standorts oder demografischen Informationen, auswählen. 
 
-#### 2.8.4 Personalisierte Inhalte, Inhaltemessung, Erkenntnisse über Zielgruppen und Produktentwicklung
+#### 2.7.4 Personalisierte Inhalte, Inhaltemessung, Erkenntnisse über Zielgruppen und Produktentwicklung
 
 Inhalte können basierend auf einem Profil personalisiert werden. Es können Daten hinzugefügt werden, um Inhalte besser zu personalisieren. Die Leistung von Inhalten kann gemessen werden. Erkenntnisse über Zielgruppen, die die Anzeigen und Inhalte gesehen haben, können abgeleitet werden. Daten können verwendet werden, um die Benutzerfreundlichkeit zu verbessern und Systeme und Software zu entwickeln. 
 
@@ -172,7 +172,7 @@ Um Produkte zu entwickeln und zu verbessern, können Anbieter Informationen verw
 
 Anbieter können keine Datenverarbeitungen durchführen, die in einem der anderen Verarbeitungszwecke definiert sind. 
 
-### 2.9 Nutzung von Identifikationsmethoden: netID
+### 2.8 Nutzung von Identifikationsmethoden: netID
 
 Wir erhalten von Ihrem netID Account-Anbieter den sog. netID Identifier, wenn Sie uns eine Zustimmung für die „Identifikation über netID“ erteilt haben. Hierüber können wir Sie beim Besuch unserer Angebote und Inhalte wiederzuerkennen.
 
@@ -186,15 +186,15 @@ Rechtsgrundlage für die Datenverarbeitung ist jeweils Art. 6 Abs. 1 lit. a DSGV
 
 Weitere Informationen können Sie in Ihrem [netID Privacy Center](https://broker.netid.de/privacycenter) einsehen. Dort können Sie auch jederzeit eine von Ihnen erteilte Einwilligung in die Übermittlung der netID an uns widerrufen. Nach Widerruf Ihrer Einwilligung erhalten wir nicht länger Ihren netID Identifier und löschen ihn aus unseren Datensätzen, soweit einer Löschung keine gesetzlichen Aufbewahrungspflichten entgegenstehen.
 
-#### 2.9.1 Was genau ist der netID Identifier?
+#### 2.8.1 Was genau ist der netID Identifier?
 
 Der netID Identifier ist eine eindeutige Kombination aus Ziffern und Buchstaben, die Ihnen von Ihrem netID Account-Anbieter zugewiesen wird. 
 
-#### 2.9.2 Wie wird Ihnen netID Identifier zugeordnet?
+#### 2.8.2 Wie wird Ihnen netID Identifier zugeordnet?
 
 Wir nutzen auf der Grundlage Ihrer Einwilligung Ihre netID ([https://netid.de](https://netid.de/)) um Sie auf unserem Online-Dienst zu identifizieren bzw. wiederzuerkennen und auf dieser Grundlage weitere Verarbeitungen durchzuführen. 
 
-#### 2.9.3 Wieso haben Sie einen netID Identifier?
+#### 2.8.3 Wieso haben Sie einen netID Identifier?
 
 Unabhängig von der Vorlage dieses netID Identifiers, entscheiden Sie selbst, ob wir diesen Identifier nutzen dürfen, um Sie auf unserem Webangebot zu identifizieren und Ihre netID für die weiter unten aufgelisteten Zwecke zu verwenden. 
 
@@ -202,13 +202,13 @@ Soweit Sie mit einem Account bei [netID](https://broker.netid.de/privacycenter) 
 
 Soweit Sie Ihren netID-Account über einen netID-Account Anbieter (z. B. als Nutzer mit einer E-Mail-Adresse bei WEB.DE oder GMX oder bei einer Registrierung bei 7Pass) erhalten und dort der Verarbeitung zugestimmt haben, können Sie sich im Rahmen der AGB bzw. Datenschutzhinweise des jeweiligen Anbieters über die entsprechende Verarbeitung Ihrer Daten informieren. 
 
-#### 2.9.4 Wozu verwenden wir den netID Identifier?
+#### 2.8.4 Wozu verwenden wir den netID Identifier?
 
 Sofern Sie eine Einwilligung für die „**Identifikation**“ über netID erteilt haben, erhalten wir von Ihrem netID Account-Anbieter den netID Identifier, um Sie beim Besuch unserer Angebote und Inhalte wieder zu erkennen. 
 
 Anhand dieser zentralen ID können wir Daten über Sie erfassen, zuordnen und verarbeiten. Welche Daten das sind und zu welchen Zwecken wir diese Daten verarbeiten, können Sie dem folgenden Abschnitt „Zu welchen konkreten Zwecken verwenden wir den netID Identifier“ entnehmen. Soweit wir Ihre Daten für einschlägige Zwecke aufführen verwenden, können Sie weitere Informationen hierüber zusätzlich auch in Ihrem netID Privacy Center ([https://broker.netid.de/privacycenter](https://broker.netid.de/privacycenter)) einsehen. 
 
-#### 2.9.5 Zu welchen konkreten Zwecken verwenden wir den netID Identifier?
+#### 2.8.5 Zu welchen konkreten Zwecken verwenden wir den netID Identifier?
 
 Soweit Sie hierzu auf einem separaten Einwilligungsdialog eingewilligt haben, verwenden wir den netID Identifier, damit wir Sie auf unseren Webangeboten wiedererkennen können, um Ihnen ein verbessertes Nutzungserlebnis zu ermöglichen und um Ihnen auf Basis eines Nutzerprofils Ihren Präferenzen und Interessen entsprechende Dienste bzw. Angebote anbieten und anzeigen zu können. Dazu senden wir Ihre netID auch an unsere Partner, die uns hierbei unterstützen und die Ihre netID ggf. mit anderen von Ihnen gesammelte Daten abgleichen und verknüpfen. Die Verarbeitung Ihrer Daten bei unseren Partnern geschieht dabei auf Grundlage Ihrer Einwilligungen in den Einstellungen zur Privatsphäre für die entsprechenden gelisteten Drittanbieter. Des Weiteren nutzen wir – gemäß dem Falle, dass Sie auf dem jeweiligen Online-Dienst über den separaten netID Einwilligungsdialog eine netID Einwilligung erteilt haben –- Ihren netID Identifier auch angebots-, anbieter-, und geräteübergreifend übergreifend über allen unter „Wer bekommt meine Daten“ aufgeführten RTL-Unternehmen.
 
@@ -216,27 +216,27 @@ Im Falle einer Ablehnung oder, wenn Sie im netID Einwilligungsdialog auf „Sch
 
 **Wichtig:** Soweit wir auf der Basis des netIDIdentifiers Nutzerprofile erstellen, fließen in diese Nutzerprofile **keine „sensiblen“ Daten** zur rassischen oder ethnischen Herkunft, politischen Überzeugungen, eventuellen Gewerkschaftszugehörigkeit, Gesundheit oder Sexualität ein. Diese Nutzerprofile werden auch nicht dazu verwendet, solche oder vergleichbare Erkenntnisse über Ihre Persönlichkeit zu gewinnen. 
 
-#### 2.9.6 Wie funktioniert das technisch?
+#### 2.8.6 Wie funktioniert das technisch?
 
 Wir erhalten den netID Identifier von Ihrem netID Account-Anbieter. Mehr Informationen zur technischen Umsetzung erhalten Sie bei diesem in Ihrem netID Privacy Center. 
 
-#### 2.9.7 Wer bekommt Ihre Daten?
+#### 2.8.7 Wer bekommt Ihre Daten?
 
 Wir geben Ihre Daten an die Chefkoch GmbH, die Ad Alliance GmbH sowie ggf. an weitere ausgewählte Dritte, denen Sie eine Einwilligung zur Verarbeitung von Daten gegeben haben, die netID in diesem Zusammenhang verwenden und mit denen wir vertragliche Vereinbarungen über die Nutzung der netID geschlossen haben, weiter. Voraussetzung für die Weitergabe an die oben aufgeführten Unternehmen ist, dass Sie für die jeweilig zugehörigen Online-Dienst eine netID Einwilligung erteilt haben. 
 
-#### 2.9.8 Wie lange wird der netID Identifier gespeichert?
+#### 2.8.8 Wie lange wird der netID Identifier gespeichert?
 
 Der netID Identifier wird von uns aus bestehenden Datensätzen grundsätzlich gelöscht, wenn Sie Ihre Einwilligung zur Identifikation widerrufen. Wir werden den netID Identifier aus bestehenden Datensätzen regelmäßig auch dann löschen, wenn Sie unsere Online-Dienste, auf denen der netID Identifier zum Einsatz kommt, länger als 36 Monate nicht genutzt haben. Eine Speicherung des netID Identifier über die in den vorangegangenen Sätzen genannten Zeitpunkte hinaus erfolgt nur dann, soweit wir aus rechtlichen Gründen berechtigt oder verpflichtet sind, den netID Identifier weiter zu speichern. 
 
-#### 2.9.9 Welche Widerrufsmöglichkeiten haben Sie?
+#### 2.8.9 Welche Widerrufsmöglichkeiten haben Sie?
 
 Sie können Ihre Einwilligung für die Verwendung des netID Identifier durch uns jederzeit widerrufen. Sie können einen Widerruf in Ihrem netID Privacy Center ([https://broker.netid.de/privacycenter](https://broker.netid.de/privacycenter)) vornehmen. 
 
-#### 2.9.10 Welche Folgen hat ein Widerruf der Einwilligung?
+#### 2.8.10 Welche Folgen hat ein Widerruf der Einwilligung?
 
 Nach einem Widerruf werden wir bei Ihrem Besuch unserer Angebote nicht länger Ihren netID Identifier erhalten. Außerdem löschen wir den netID Identifier aus unseren Datensätzen, soweit wir nicht aus anderen rechtlichen Gründen berechtigt oder verpflichtet sind, den netID Identifier weiter zu speichern. 
 
-### 2.10 Nutzungs- und Reichweitenmessung für die AGF Marktstudie
+### 2.9 Nutzungs- und Reichweitenmessung für die AGF Marktstudie
 
 Die Seitenaufrufe unseres Angebotes und die Nutzung der Videoangebote werden zur Ermittlung von Reichweitenkennzahlen verwendet, welche durch die AGF Videoforschung GmbH im Rahmen einer Marktstudie veröffentlicht werden und darüber hinaus uns zu internen Analysezwecken dienen.
 
@@ -262,7 +262,7 @@ Ihre Datenschutzrechte können Sie sowohl bei uns wie unter Ziffer 1 näher besc
 
 Ausschließlich die Nutzungsdaten der Panellisten können anhand einer Zuordnung der dynamisch erzeugten Zufallskennung zur ihrer Teilnehmerkennung einer bestimmten Person zugeordnet werden. Panellisten haben zu diesem Zweck eine spezielle Software auf ihrem Endgerät installiert und mit dem Betreiber des Messsystems, der Nielsen Media Germany GmbH, eine Vereinbarung geschlossen. Dieser Teil der Verarbeitung geschieht auf Rechtsgrundlage eines Vertrags gemäß Art. 6 Abs. A lit. b) DSGVO. Wir, sowie die FUNKE Women, People & Family GmbH, haben keinen Zugriff auf die Daten der Studienteilnehmer oder deren Zuordnung zu Nutzungsdaten. Panellisten finden die zu dieser Verarbeitung gehörende Datenschutzerklärung in ihrem Teilnehmerportal.
 
-### 2.11 Anzeigen von Fremdinhalten (Soziale Netzwerke, Videos)
+### 2.10 Anzeigen von Fremdinhalten (Soziale Netzwerke, Videos)
 
 Auf unserer Webseite binden wir regelmäßig auch Inhalte von Drittanbietern ein - z.B. aus „sozialen“ Netzwerken wie Youtube, X oder Instagram. Um diese Inhalte auf unseren Angeboten einbetten und anzeigen zu können ist es technisch erforderlich, Ihre IP-Adresse an den Betreiber des jeweiligen Dienstes weiterzugeben (genaueres unter Ziffer 3. unten).
 
@@ -334,6 +334,34 @@ Wenn du eingewilligt hast, dass Riddle eingesetzt werden darf, ist die Rechtsgru
 Von unserer Seite besteht zudem ein berechtigtes Interesse, Riddle zu verwenden, um unser Online-Service zu optimieren. Die dafür entsprechende Rechtsgrundlage ist **Art. 6 Abs. 1 lit. f DSGVO (Berechtigte Interessen)**. Wir setzen Riddle gleichwohl nur ein, soweit du eine Einwilligung erteilt haben.
 
 Wenn du mehr über den Datenschutz des Online-Quiz-Dienstes erfahren willst, empfehlen wir dir die Datenschutzerklärung des Unternehmens unter [https://www.riddle.com/legal/privacy](https://www.riddle.com/legal/privacy)
+
+### 2.14 Videoplayer von TargetVideo
+
+TargetVideo ist ein wachsendes Unternehmen für die Produktion digitaler und audiovisueller Medieninhalte und einer der führenden Video-Publisher in Deutschland. Wir nutzen den Videoplayer von TargetVideo zur Ausspielung unserer Videos.
+
+[Datenschutzerklärung](https://target-video.com/privacy-policy/ "https://target-video.com/privacy-policy/")
+
+**Kategorien verarbeiteter Daten**
+
+ZeitstempelIPUser-AgentSpracheBesuchte WebseiteZeitzoneGerätemerkmaleUngefähre Standort-Daten
+
+**Zwecke der Datenverarbeitung**
+
+*   Speichern von oder Zugriff auf Informationen auf einem Endgerät (Einwilligung (DSGVO 6.1.a))
+*   Messung der Performance von Inhalten (Einwilligung (DSGVO 6.1.a))
+*   Entwicklung und Verbesserung der Angebote (Einwilligung (DSGVO 6.1.a))
+
+**Rechtsgrundlage für die Datenverarbeitung**
+
+*   Einwilligung (DSGVO 6.1.a)
+
+**Aufbewahrungsfristen**
+
+*   1 Jahr - Alle Zwecke
+
+**Cookies, die in Ihrem Browser gesetzt werden**
+
+Ablaufzeit: Sitzung (verwendet neben Cookies auch andere Zugriffsmethoden. Die Cookie-Laufzeit kann bei jeder Anfrage aktualisiert/verlängert werden)
 
 3\. Welche Daten verwenden wir von Ihnen (Datenarten)?
 ------------------------------------------------------

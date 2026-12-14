@@ -273,18 +273,13 @@ Wir legen großen Wert auf die Einhaltung der Datenschutzgrundverordnung (nachfo
 
 #### Wer ist verantwortlich für die Datenverarbeitung?
 
-Beim Einsatz von BodyCams im Zug ist der jeweilige Betreiber des Zuges verantwortlich. Die DB Fernverkehr AG betreibt und betreut mit ihren Personalen die Fernverkehrszüge auf den Gleisen der DB und verarbeitet hierbei Ihre Daten als Verantwortliche.
+Beim Einsatz von BodyCams im Zug ist der jeweilige Betreiber des Zuges verantwortlich.    
+Für die nachfolgend beschriebene Verarbeitung Ihrer personenbezogenen Daten ist die DB   
+Fernverkehr AG verantwortlich.
 
-Sollten Sie Fragen oder Anregungen zum Datenschutz haben, kontaktieren Sie bitte:
+**DB Fernverkehr AG**, Europa-Allee 78–84, 60486 Frankfurt am Main
 
-DB Fernverkehr AG  
-Europa-Allee 78-84  
-60486 Frankfurt
-
-Die bestellte Datenschutzbeauftragte der DB Fernverkehr AG ist Frau Dr. Marein Müller, Potsdamer Platz 2, 10785 Berlin. 
-
-Das Team Datenschutz der DB Fernverkehr AG erreichen Sie unter:  
-[fv-datenschutz@deutschebahn.com](mailto:fv-datenschutz@deutschebahn.com) (Stichwort: BodyCam)
+Datenschutzbeauftragte der DB Fernverkehr AG ist die Konzerndatenschutzbeauftragte der Deutschen Bahn AG. Bei Fragen zum Datenschutz kontaktieren Sie bitte [fv-datenschutz@deutschebahn.com](mailto:fv-datenschutz@deutschebahn.com) mit dem Stichwort "BodyCam".
 
 #### Welche Grundsätze gelten bei der Verarbeitung von personenbezogenen Daten?
 
@@ -308,7 +303,7 @@ Die Videoaufzeichnung dient der Abwehr und Reduktion von Gewalttaten, der Beweis
 
 Die DB Fernverkehr AG führt keine Auswertung der Aufnahmen durch und kann die aufgezeichneten Daten nicht einsehen. Ausschließlich die Bundespolizei kann auf gespeicherte Videoaufzeichnungen zugreifen, falls eine entsprechende Strafanzeige vorliegt und die Aufnahmen als Beweismittel genutzt werden.
 
-Eine Tonaufnahme findet nicht statt.
+Die Videoaufzeichnung umfasst Bild- und Tonaufnahmen.
 
 Die Videoaufzeichnungen werden verschlüsselt gespeichert, auf geschützte Server übertragen und durch Sicherungsmaßnahmen vor unberechtigtem Zugriff oder Einsichtnahme geschützt.
 
@@ -331,7 +326,7 @@ Anlassbezogen können Videoaufzeichnungen auf Anforderung an Ermittlungsbehörde
 *   Sie können Auskunft darüber verlangen, welche Daten über Sie gespeichert sind, sofern Ereignisdaten vorliegen, mit denen Sie identifiziert werden können.
 *   Sie können Berichtigung, Löschung und Einschränkung der Verarbeitung (Sperrung) Ihrer personenbezogenen Daten verlangen, solange dies gesetzlich zulässig ist.
 *   Sie können der Datenverarbeitung aus Gründen, die sich aus Ihrer besonderen Situation ergeben, widersprechen, wenn die Datenverarbeitung aufgrund unserer berechtigten Interessen erfolgt oder für die Wahrnehmung einer öffentlichen Aufgabe erforderlich ist.
-*   Sie haben das Recht, eine Beschwerde bei der zuständigen Datenschutzaufsichtsbehörde einzulegen: Der Hessische Beauftragte für Datenschutz und Informationsfreiheit, Gustav-Stresemann-Ring 1, 65189 Wiesbaden
+*   Sie haben das Recht, eine Beschwerde bei der zuständigen Datenschutzaufsichtsbehörde einzulegen: Der Hessische Beauftragte für Datenschutz und Informationsfreiheit, Wilhelmstraße 7, 65185 Wiesbaden
 
 Für die Ausübung Ihrer Rechte wenden Sie sich bitte an:
 
@@ -346,7 +341,7 @@ oder per E-Mail an: [fv-datenschutz@deutschebahn.com](mailto:fv-datenschutz@deu
 
 Wir passen den Datenschutzhinweis an veränderte Funktionalitäten oder geänderte Rechtslagen an. Daher empfehlen wir, den Datenschutzhinweis in regelmäßigen Abständen zur Kenntnis zu nehmen. 
 
-Stand: Juli 2026
+Stand: Dezember 2026
 
 Datenschutzhinweise im Servicecenter Fahrgastrechte (SC FGR)
 ------------------------------------------------------------

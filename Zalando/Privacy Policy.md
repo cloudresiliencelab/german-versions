@@ -2,9 +2,9 @@ Zalando
 Privacy Notice
 ========================
 
-[PDF-Version](https://mosaic02.ztat.net/cnt/contentful-apps/uploads/d614acec-74cb-4f61-aaca-83c2ebcc408a.pdf)
+[PDF-Version](https://mosaic02.ztat.net/cnt/contentful-apps/uploads/9fe44881-d2bc-424a-bdce-f4576fdc82e9.pdf)
 
-As at: 10/2026
+As at: 12/2026
 
 This Privacy Notice gives you an overview of how Zalando processes your data. It applies to all websites, apps and other benefits and services offered by Zalando.
 
@@ -1221,6 +1221,7 @@ The service providers for collection services in Denmark are:
 
 *   Myntro Collect A/S, Frederiks plads 36, 3, 8000 Århus
 *   Lowell Danmark A/S, Langmarksvej 57D, 8700 Horsens
+*   coeo Inkasso A/S, Amagerfælledvej 106, 2300 København
 
 ### 17.11 Italy
 

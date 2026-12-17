@@ -416,9 +416,7 @@ Wir betreiben [Server auf der ganzen Welt](https://policies.google.com/privacy?h
 Sobald wir formale schriftliche Beschwerden erhalten, nehmen wir mit der Person, die die Beschwerde eingereicht hat, Kontakt auf. Wir arbeiten mit den jeweils zuständigen Regulierungsbehörden einschließlich der lokalen Datenschutzaufsichtsbehörden zusammen, um alle Beschwerden bezüglich der Übermittlung Ihrer Daten beizulegen, die wir nicht direkt mit Ihnen klären können.
 
 Anforderungen in Europa
-
-
--------------------------
+-----------------------
 
 ### So können Sie Ihre Rechte ausüben und Google kontaktieren
 

@@ -1,7 +1,5 @@
 Nutzungsbedingungen für Webseiten und Apps der DB Fernverkehr AG
 
-Dies sind die Nutzungsbedingungen für alle von der DB Fernverkehr AG betriebenen Webseiten und Apps.
-
 Allgemeines
 -----------
 
@@ -13,6 +11,26 @@ Inhalte
 -------
 
 Die Inhalte dieser Webseiten/Apps werden mit größtmöglicher Sorgfalt erstellt. Die DB Fernverkehr AG übernimmt jedoch keine Gewähr für die Richtigkeit, Vollständigkeit und Aktualität der bereitgestellten Inhalte. 
+
+Meldung von Inhalten
+--------------------
+
+Wenn rechtliche Bedenken in Bezug auf einen Inhalt von bahn.de (einschließlich int.bahn.de) oder der App DB Navigator bestehen, kann dies unter dem folgenden Link gemeldet werden: 
+
+[Inhalt melden](https://www.bahn.de/kontakt/rechtsverstoss-melden)
+
+Gegen Entscheidungen bei Meldungen können Nutzende eine zertifizierte außergerichtliche Streitbeilegungsstelle anrufen. Sofern Nutzende durch eine Entscheidung in ihren Rechten verletzt sind, z.B. weil sie ein eigenes Recht geltend machen, können sie ihre Rechte beim zuständigen Gericht und ggf. einer zuständigen außergerichtlichen Stelle geltend machen. 
+
+Die DB Fernverkehr AG ist berechtigt, die Bearbeitung von Meldungen von Nutzenden zu angeblich rechtswidrigen Inhalten für einen angemessenen Zeitraum oder endgültig auszusetzen, wenn die meldende Person in der Vergangenheit häufig offensichtlich unbegründete Meldungen eingereicht hat. Die DB Fernverkehr AG ist berechtigt, die Bearbeitung von Beschwerden für einen angemessenen Zeitraum oder endgültig auszusetzen, wenn die beschwerdeführende Person in der Vergangenheit häufig offensichtlich unbegründete Beschwerden eingereicht hat. Vor einer Aussetzung spricht die DB Fernverkehr AG eine Warnung aus, soweit dies dem Zweck der Aussetzung nicht entgegensteht. 
+
+Die DB Fernverkehr AG ist bereit, bei Streitigkeiten mit zertifizierten außergerichtlichen Streitbeilegungsstellen im Sinne des Art. 21 Abs. 3 Digital Service Act (Verordnung (EU) 2022/2065) zusammenzuarbeiten.
+
+*   [Weitere Information zum Digital Services Act](https://www.dsc.bund.de/DSC/DE/5Streitb/dokument.html)
+
+Angebotsdarstellung
+-------------------
+
+Die Darstellung von Mobilitätsangeboten verschiedener Anbieter erfolgt algorithmus-basiert und beruht auf situativen sowie personenbezogenen Parametern wie insbesondere, aber nicht abschließend Start/Stand- bzw. Zielort des Nutzers, Länge und Dauer der vom Nutzenden gesuchten Verbindung/Route, Verfügbarkeit von Mobilitätsangeboten im Umfeld der vom Nutzenden gesuchten Route sowie anhand der individuellen Voreinstellungen des jeweiligen Nutzenden. Der eingesetzte Algorithmus wählt die zur Verfügung stehenden Mobilitätsangebote aus mit dem Ziel, einen größtmöglichen Nutzen für die jeweilige Person zu schaffen.
 
 Verfügbarkeit
 -------------
@@ -84,7 +102,6 @@ Weitere Bedingungen
 -------------------
 
 *   [Besondere Bedingungen für Buchungen auf Webseiten / in Apps](https://www.bahn.de/nutzungsbedingungen/besondere-nutzungsbedingungen-buchungen-webseiten-apps)
-*   [Besondere Nutzungsbedingungen für den DB Navigator](https://www.bahn.de/nutzungsbedingungen/besondere-nutzungsbedingungen-db-navigator)
 *   [Besondere Nutzungsbedingungen für ein privates DB Kundenkonto](https://www.bahn.de/nutzungsbedingungen/nutzungsbedingungen-kundenkonto)
 *   [Besondere Nutzungsbedingungen für ein geschäftliches DB Kundenkonto](https://www.bahn.de/bahnbusiness/nutzungsbedingungen-geschaeftskunden)
 *   [Besondere Nutzungsbedingungen für das Testen des KI-Chatbots DB Kiana](https://www.bahn.de/nutzungsbedingungen/besondere-nutzungsbedingungen-db-kiana)
@@ -92,4 +109,4 @@ Weitere Bedingungen
 Stand der Nutzungsbedingungen
 -----------------------------
 
-September 2025
+Dezember 2026

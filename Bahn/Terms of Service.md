@@ -40,15 +40,19 @@ Die DB Fernverkehr AG wird sich bemühen, die Webseiten/Apps mit ihren Funktione
 Zulässige Nutzung
 -----------------
 
-Die Webseiten / Apps dürfen ausschließlich für die folgenden Zwecke genutzt werden: (1.) Aufruf und Anzeigen der Webseiten / Apps und der dort verfügbar gemachten Informationen, Karten und sonstigen Inhalte, insbesondere zum Prüfen von Informationen zu An- und Abfahrtszeiten und Mobilitätsdienstleistungen, (2.) Vornahme rechtmäßiger Buchungen und Reservierungen und (3.) Nutzung weiterer Funktionen, die auf den Webseiten / in den Apps verfügbar gemacht werden. 
+Die Webseiten/Apps dürfen ausschließlich für die folgenden Zwecke genutzt werden: (1.) Aufruf und Anzeigen der Webseiten/Apps und der dort verfügbar gemachten Informationen, Karten und sonstigen Inhalte, insbesondere zum Prüfen von Informationen zu An- und Abfahrtszeiten und Mobilitätsdienstleistungen, (2.) Vornahme rechtmäßiger Buchungen und Reservierungen und (3.) Nutzung weiterer Funktionen, die auf den Webseiten / in den Apps verfügbar gemacht werden. 
 
-Jede andere Nutzung der Webseiten / Apps ohne vorherige schriftliche Zustimmung der DB Fernverkehr AG ist untersagt. 
+Jede andere Nutzung der Webseiten/Apps ohne vorherige schriftliche Zustimmung der DB Fernverkehr AG ist untersagt. 
 
-Die Vervielfältigung, Bearbeitung, Verbreitung, öffentliche Wiedergabe oder jede sonstige Form der Nutzung von Inhalten der Webseiten / Apps zu gewerblichen Zwecken ist unzulässig. Ebenso untersagt ist die Verwendung automatisierter Systeme oder automatisierter Software zur Extraktion von Inhalten der Webseiten / Apps. Auch ist jeder Zugriff auf Inhalte der Webseiten / Apps unzulässig, der nicht über die Benutzeroberfläche der Webseiten / Apps erfolgt. 
+Die Vervielfältigung, Bearbeitung, Verbreitung, öffentliche Wiedergabe oder jede sonstige Form der Nutzung von Inhalten der Webseiten/Apps zu gewerblichen Zwecken ist unzulässig. Ebenso untersagt ist die Verwendung automatisierter Systeme oder automatisierter Software zur Extraktion von Inhalten der Webseiten/Apps. Auch ist jeder Zugriff auf Inhalte der Webseiten / Apps unzulässig, der nicht über die Benutzeroberfläche der Webseiten/Apps erfolgt. 
 
-Es sind sämtliche Maßnahmen zu unterlassen, die störend in die Funktion der Webseiten / Apps eingreifen können. Dazu gehören auch solche, die eine übermäßige oder unzumutbare Belastung der Webseiten / Apps und/oder der dahinterliegenden Infrastruktur zur Folge haben können. 
+Der automatisierte Zugriff und/oder die automatisierte Bedienung der Webseiten/Apps zur Durchführung von Buchungen, Stornierungen oder anderen Kundeninteraktionen durch externe Software, Bots, KI-Agenten oder vergleichbare Systeme (nachfolgend "automatisierte Systeme") ist nicht gestattet. Dies gilt auch, wenn das automatisierte System im Auftrag oder mit Zustimmung eines Nutzers handelt, über die reguläre Benutzeroberfläche zugreift und/oder Zugangsdaten des Nutzers verwendet. DB Fernverkehr AG behält sich vor, Buchungsanfragen, Stornierungen oder andere Kundeninteraktionen durch automatisierte Systeme zu blockieren. Untersagt sind ferner automatisierte Massenzugriffe und die Umgehung technischer Schutzmaßnahmen, z.B. von Maßnahmen, die prüfen, ob ein Mensch handelt, oder die den Zugriff durch automatisierte Systeme blockieren.
 
-Unbeschadet der Geltendmachung sonstiger Rechte behält sich die DB Fernverkehr AG vor, den Zugang zu ihren Webseiten / Apps jederzeit zu sperren, wenn gegen diese Nutzungsbedingungen verstoßen wird. 
+Ausgenommen sind von der DB Fernverkehr AG ausdrücklich freigegebene automatisierte Systeme sowie Nutzungen aufgrund gesonderter vertraglicher Zugangs- oder Vertriebsvereinbarungen. Zwingende gesetzliche Zugangsrechte bleiben unberührt.
+
+Es sind sämtliche Maßnahmen zu unterlassen, die störend in die Funktion der Webseiten/Apps eingreifen können. Dazu gehören auch solche, die eine übermäßige oder unzumutbare Belastung der Webseiten/Apps und/oder der dahinterliegenden Infrastruktur zur Folge haben können. 
+
+Unbeschadet der Geltendmachung sonstiger Rechte behält sich die DB Fernverkehr AG vor, den Zugang zu ihren Webseiten/Apps jederzeit zu sperren, wenn gegen diese Nutzungsbedingungen verstoßen wird. 
 
 Geistiges Eigentum
 ------------------

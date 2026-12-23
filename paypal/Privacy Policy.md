@@ -6,7 +6,7 @@ PayPal-Datenschutzerklärung
 
 PayPal-Datenschutzerklärung
 
-Letzte Aktualisierung 12. Oktober 2026
+Letzte Aktualisierung 14. Dezember 2026
 
 Übersicht
 ---------
@@ -111,7 +111,7 @@ Wir geben personenbezogene Daten über Sie an Dienstanbieter und Dritte weiter, 
 
 **Wir können personenbezogene Daten an die folgenden Kategorien von Dienstanbietern weitergeben:**
 
-*   **Dienstanbieter**. Wir können personenbezogene Daten an unsere Dienstanbieter weitergeben, die in unserem Namen und Auftrag handeln, um von uns an sie ausgelagerte Dienstleistungen zu erbringen, wie z.B. Anbieter von Leistungen im Zusammenhang mit KI, Betrugsverhinderung, Rechnungsinkasso, Versand, Zahlungsverarbeitung, Marketing, Forschung, Compliance, Prüfungen, Corporate Governance, Kommunikation, technischen und/oder Design-Leistungen, IT-Entwicklung, Wartung, Hosting und Kundenservice. Diese Dienstanbieter werden von uns vertraglich verpflichtet, Ihre Daten nur für die Dienstleistungen zu verwenden, die sie für uns erbringen, und nicht zu ihrem eigenen Nutzen. Gemäß den geltenden Datenschutzgesetzen finden Sie je nach Land/Region, in dem/der Sie wohnen, einen Link zu diesen [**Drittanbietern**](https://www.paypal.com/kr/legalhub/row-third-parties-list), unter dem auch der Zweck der Weitergabe, die Arten der weitergegebenen Daten und weitere Informationen angegeben sind.
+*   **Dienstanbieter**. Wir können personenbezogene Daten an unsere Dienstanbieter weitergeben, die in unserem Namen und Auftrag handeln, um von uns an sie ausgelagerte Dienstleistungen zu erbringen, wie z.B. Anbieter von Leistungen im Zusammenhang mit KI, Betrugsverhinderung, Rechnungsinkasso, Versand, Zahlungsverarbeitung, Marketing, Forschung, Compliance, Prüfungen, Corporate Governance, Kommunikation, technischen und/oder Design-Leistungen, IT-Entwicklung, Wartung, Hosting und Kundenservice. Diese Dienstanbieter werden von uns vertraglich verpflichtet, Ihre Daten nur für die Dienstleistungen zu verwenden, die sie für uns erbringen, und nicht zu ihrem eigenen Nutzen.
 
 **Wir können personenbezogene Daten auch an die folgenden Kategorien von Dritten weitergeben:**
 
@@ -141,6 +141,8 @@ Wenn Sie PayPal-Kunde sind, können wir personenbezogene Daten über Sie auch an
 *   **Käufer in Verbindung mit einer Unternehmensübertragung**. Wir können personenbezogene Daten im Zusammenhang mit einer Unternehmensübertragung an einen Käufer weitergeben. Wenn wir beispielsweise an einer Fusion, einem Kauf oder einem Verkauf der Gesamtheit unseres Unternehmens oder unserer Vermögenswerte oder Teilen davon, einschließlich Forderungen und Verbindlichkeiten, beteiligt sind, können wir die Sie betreffenden personenbezogenen Daten unter Beachtung relevanter Datenschutzbestimmungen an einen Kaufinteressenten oder Käufer des Unternehmens oder der Vermögenswerte weitergeben. Wenn PayPal oder ein wesentlicher Teil des Vermögens von PayPal von einem Dritten erworben werden, können gleichfalls personenbezogene Daten an diesen Dritten weitergegeben werden.
 
 Wir können Sie betreffende sensible personenbezogene Daten weitergeben, soweit dies zur Ausübung berechtigter Geschäftstätigkeiten angemessen ist und Sie Ihre Einwilligung dazu erteilt haben oder dies rechtlich zulässig ist. Weitere Informationen für Personen in den Vereinigten Staaten finden Sie unter [**"Verkauf” und "Weitergabe” von personenbezogenen Daten**](#sale-sharing).
+
+In einigen Ländern sind wir verpflichtet, Ihnen Informationen zu den namentlich genannten Dienstleistern zur Verfügung zu stellen, an die wir personenbezogene Daten von Ihnen weitergeben. Diese Liste finden Sie hier: [**Drittanbieter**](https://www.paypal.com/kr/legalhub/row-third-parties-list). Derzeit stellen wir diese Informationen für Südkorea und Brasilien bereit.  
 
 Wie lange wir Ihre personenbezogenen Daten speichern
 ----------------------------------------------------

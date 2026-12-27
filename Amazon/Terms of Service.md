@@ -127,7 +127,7 @@ To the extent the liability of Amazon is excluded or limited, such exclusion or 
 13 APPLICABLE LAW
 -----------------
 
-These conditions are governed by and construed in accordance with the laws of the Grand Duchy of Luxembourg, and the application of the United Nations Convention of Contracts for the International Sale of Goods is expressly excluded. We both agree to submit to the non-exclusive jurisdiction of the courts of the district of Luxembourg City, which means that you may bring a claim to enforce your consumer protection rights in connection with these Conditions of Use in Luxembourg or in the EU country in which you live. We prefer to solve your requests in direct contact with you and therefore do not participate in alternative consumer dispute resolution proceedings. If you would like to bring a matter to our attention, please [contact us](https://www.amazon.de/-/en/kontakt).
+These conditions are governed by and construed in accordance with the laws of the Grand Duchy of Luxembourg, and the application of the United Nations Convention of Contracts for the International Sale of Goods is expressly excluded. We both agree to submit to the non-exclusive jurisdiction of the courts of the district of Luxembourg City, which means that you may bring a claim to enforce your consumer protection rights in connection with these Conditions of Use in Luxembourg or in the EU country in which you live. We prefer to solve your requests in direct contact with you and therefore do not participate in alternative consumer dispute resolution proceedings. If you would like to bring a matter to our attention, please [contact us](https://www.amazon.de/kontakt).
 
 14 EXPORT CONTROLS
 ------------------

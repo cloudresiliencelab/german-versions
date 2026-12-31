@@ -1,3 +1,7 @@
+Anhören
+
+Teilen [BILD bevorzugen](https://www.google.com/preferences/source?q=bild.de)
+
 [TTS-Player überspringen↵](#in-content-skip-link-target-v-0-0)
 
 [Artikel weiterlesen](#in-content-skip-link-target-v-0-0)

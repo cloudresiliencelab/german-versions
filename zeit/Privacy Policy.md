@@ -201,7 +201,7 @@ Sie bleiben zeitlich unbegrenzt öffentlich einsehbar, selbst wenn ein Nutzerkon
 
 ### Kommentarprüfung
 
-Um unseren gesetzlichen Pflichten nachzukommen, prüfen wir die Kommentare auf zeit.de vor Veröffentlichung auf rechtswidrige Inhalte (mit KI) und kontrollieren diese zusätzlich nach Eingang von Hinweisen auf rechtswidrige Inhalte und Verstöße gegen unsere AGB. Dabei werden verschiedene Nutzerdaten und öffentlich einsehbare Angaben verarbeitet.
+Um unseren gesetzlichen Pflichten nachzukommen, prüfen wir die Kommentare auf zeit.de vor Veröffentlichung automatisiert mit KI auf Rechtskonformität und kontrollieren diese zusätzlich nach Eingang von Hinweisen auf rechtswidrige Inhalte und Verstöße gegen unsere AGB. Dabei werden verschiedene Nutzerdaten und öffentlich einsehbare Angaben verarbeitet.
 
 Die beschriebene Datenverarbeitung ist zur Wahrung unserer berechtigten Interessen gesetzlich erlaubt (Art.6 Abs.1 f) DSGVO). Wir sind dazu verpflichtet, rechtswidrige Inhalte zu entfernen und die Rechte anderer Nutzer zu wahren. Auch möchten wir Personen, die andere in ihren Rechten verletzen, keinen Raum zur Verbreitung von Inhalten geben. Die Verarbeitung geschieht automatisch durch uns.
 
